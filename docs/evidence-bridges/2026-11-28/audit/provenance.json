@@ -71,5 +71,11 @@
     "normalized_creation_date_not_work_date": "2026-11-27T00:00:00Z"
   },
   "new_execution_times": "receipts/reproduction.json and receipts/historical-riesz-rerun.json",
-  "git_dates_policy": "New commits use actual execution-time metadata; no backdating."
+  "git_dates_policy": "New commits use actual execution-time metadata; no backdating.",
+  "review_source_commit": {
+    "revision": "7dc7f9763995cd1dda73aa9147722957fd684fdf",
+    "author_date": "2026-11-28T11:18:57-05:00",
+    "committer_date": "2026-11-28T11:18:57-05:00",
+    "first_publication_date": null
+  }
 }

@@ -10,7 +10,7 @@ warning: evidence_bridges.tex:307: Underfull \hbox (badness 10000) in paragraph 
 warning: evidence_bridges.tex:307: Underfull \hbox (badness 10000) in paragraph at lines 306--307
 warning: evidence_bridges.tex:308: Underfull \hbox (badness 10000) in paragraph at lines 307--308
 warning: evidence_bridges.tex:308: Underfull \hbox (badness 10000) in paragraph at lines 307--308
-note: Rerunning TeX because "evidence_bridges.aux" changed ...
+note: Rerunning TeX because "evidence_bridges.out" changed ...
 warning: evidence_bridges.tex:146: Underfull \hbox (badness 2351) in paragraph at lines 145--146
 warning: evidence_bridges.tex:173: Underfull \hbox (badness 1406) in paragraph at lines 170--173
 warning: evidence_bridges.tex:180: Underfull \hbox (badness 3514) in paragraph at lines 179--180
@@ -23,6 +23,6 @@ warning: evidence_bridges.tex:308: Underfull \hbox (badness 10000) in paragraph 
 warning: evidence_bridges.tex:308: Underfull \hbox (badness 10000) in paragraph at lines 307--308
 warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
 note: Running xdvipdfmx ...
-note: Writing `build/evidence_bridges.log` (17.30859375 KiB)
 note: Writing `build/evidence_bridges.pdf` (130.2314453125 KiB)
+note: Writing `build/evidence_bridges.log` (17.30859375 KiB)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

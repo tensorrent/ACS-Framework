@@ -1,7 +1,9 @@
 {
-  "started_utc": "2026-11-28T16:17:22.805769+00:00",
-  "finished_utc": "2026-11-28T16:17:35.768666+00:00",
-  "source_revision_at_run": "e21c487591941155dc80ad2c23e94b6b5a6c7a6d",
+  "started_utc": "2026-11-28T16:20:48.429592+00:00",
+  "finished_utc": "2026-11-28T16:21:01.455045+00:00",
+  "source_revision_at_run": "7dc7f9763995cd1dda73aa9147722957fd684fdf",
+  "source_tree_dirty": true,
+  "identity_note": "Input hashes bind the tested working files; HEAD alone is not the identity of uncommitted changes.",
   "input_sha256": {
     "code/audit_pdf.py": "a04d4fea0825272e329e4b8069dfb8f321392aa2feda6a236f3161cf5980c7d4",
     "code/corpus_index.py": "295fc184b6ca568480e9bc5a5732f8224e93449bc4484d1db8296f4d33b8d6c5",
@@ -10,14 +12,14 @@
     "code/independent_audit.py": "6cb433038eafbab4a61851a5e77ca1738c9020d04dc271ca037b9b90f78b2b7c",
     "code/make_figures.py": "b0b28031aa0de0a19d85a789daeb36a75ed0df1d57cd7cf19238311c8ab86384",
     "code/rational_riesz.py": "6ae6702ae6074a0ff4221654cfc0fa80da175fed26c1d47461a494da5485e484",
-    "code/reproduce.py": "ea705f27469123815dc074cf2d1b1cdbd5c152be883e996aa9f0b1864742f6b5",
+    "code/reproduce.py": "c1833791eeb9dffcbccdb1d910b8cc62207ea1080de8dd66a38dfcf2bf1ac493",
     "code/run_experiments.py": "92fbdd17d777b10cc9629b0a8dfb69b9127718a8432becd1551ad528a89eaeb4",
     "tests/test_corpus_index.py": "1250b7906f2e22322c2ccfc0eb28327162c225c65a2dd73a7aa451f7344bc1e7",
     "tests/test_dag_reuse.py": "abb55513c79037eea6558a4f03c6b699da37c0ee835e27883fa39ff7a65ea2c3",
     "tests/test_rational_riesz.py": "aa51caaa7f7bce0c722e7cade1e00ef655e3b3a6cd4c3c33a4abbc9e7a95b716",
     "tests/test_review_controls.py": "a7e41347a5b1dbf071feb98b324864a9a4febfd02c11639bf9661a4000049811",
     "manuscript/evidence_bridges.tex": "cbedc172c89f4c1c780dabd23e2a73a955e408462a7781c7b00e70445eb5fcd2",
-    "acs-addenda/README.md": "ea125711b48ecc805b53e8cefdc82ff26c01fc86dae92b0bb1cf84def4f71cad",
+    "acs-addenda/README.md": "ddfd458eb225a30eebdb21563fe17dbdebd0e2ea921e31da362514eab7c60c59",
     "acs-addenda/corpus-crosswalk.json": "d5ff8ab3c5a9b28073a61e4a247a9b93d06b4e74e24719027a63e3f82f34f700",
     "acs-addenda/reuse-addendum.md": "fc033e4381484bf620a4098bccc4344606a88381dd7eb83f1735b10a4d322e47",
     "acs-addenda/riesz-addendum.md": "1351d1fca2e53818cc1ee7289a5f8858b12d683492a83d46259d42bbad764621"
@@ -41,7 +43,7 @@
     "receipts/rational-riesz.json": "d46999a84db60f08e6896580864c634a299ad63d6f47132f1ea63ec9b1d8cfa5",
     "receipts/dag-experiments.json": "922df3cfa1685caf787d17d22819d33f91f4802571fa2890be3b2139140c292d",
     "receipts/independent-audit.json": "a1feb67c56ff103296a277f969eff60cfa1be9fa10b0b35c86707c8476eda0eb",
-    "manuscript/evidence_bridges.pdf": "a7ca2d205d5ed896874abaf9b4c525b86bb395dd1ceb49e28ce3e07be7684a2b"
+    "manuscript/evidence_bridges.pdf": "974b1bd40d9303c5c548827acac74c8c6fce39b52d122bba24e7f28bdb58db4c"
   },
   "runs": [
     {
@@ -57,7 +59,7 @@
         "-v"
       ],
       "exit": 0,
-      "log_sha256": "b499715c415d17b3c43995b6cde3e83b3aa794001bfbde09acb3d913eb08a34a"
+      "log_sha256": "9fbb8a535480d2d3e8016302ffd54b124275707fbcbfc12c05a6f41f7b23e053"
     },
     {
       "target": "corpus-index",
@@ -125,7 +127,7 @@
         "manuscript/evidence_bridges.tex"
       ],
       "exit": 0,
-      "log_sha256": "c88e363e9a57e2539dea181deeb82cb80c22f18863ec3da65a141ed93d8db729"
+      "log_sha256": "e3cb7a45dc3b5168e85657a31b0544a156964524c6834e78fcabeb514f1626d0"
     },
     {
       "target": "pdfinfo",
@@ -134,7 +136,7 @@
         "build/evidence_bridges.pdf"
       ],
       "exit": 0,
-      "log_sha256": "f6d07bd5bbc176f33ab2c430eca81c4fafd0f0c518c4ec3d1eee4d95ec82a83c"
+      "log_sha256": "65aaa50eca5c5b6c0682570aa0817f30f264bdfdec93ff396fb7023de3ac9be8"
     },
     {
       "target": "pdftotext",
@@ -155,7 +157,7 @@
         "code/audit_pdf.py"
       ],
       "exit": 0,
-      "log_sha256": "52bea3800765c78871815c6d76f37ddc8b483d80a75dc1feb80907980cea3d68"
+      "log_sha256": "f60877dec8a90cf83712673cfed3ddb7186402cb03e79c049c66b3b3a2f72b4e"
     }
   ],
   "engine_sha256": "b95afa1ec8015359b735765e8801508c3e965f540cef5ed097a8609e095b77dc",

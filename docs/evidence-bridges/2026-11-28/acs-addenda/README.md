@@ -8,4 +8,4 @@ New material: [artifact-specific use policy](../RIGHTS.md). No license is grante
 - [Reviewed family-scope crosswalk](corpus-crosswalk.json); every other indexed manuscript remains unreviewed.
 - [Full IEEE-style reviewed manuscript source](../manuscript/evidence_bridges.tex).
 
-These are companions, not edits to the frozen canonical manuscripts. The integration patch adds a navigation entry to the existing paper catalog and frontier README, plus a separately noticed reviewed directory. The root reviewer must confirm the exact public payload before any push; no submission or deployment is performed here.
+These are companions, not edits to the frozen canonical manuscripts. The integration patch adds a navigation entry to the existing paper catalog and documentation README, plus a separately noticed reviewed directory. The root reviewer must confirm the exact public payload before any push; no submission or deployment is performed here.

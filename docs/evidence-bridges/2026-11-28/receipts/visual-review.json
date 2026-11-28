@@ -1,0 +1,25 @@
+{
+  "reviewed_date": "2026-11-28",
+  "pdf_sha256": "974b1bd40d9303c5c548827acac74c8c6fce39b52d122bba24e7f28bdb58db4c",
+  "pages": 7,
+  "method": "All seven pages inspected as rendered page pairs; final build page PNG hashes equal the inspected images.",
+  "checks": [
+    "Title and abstract fit",
+    "Equations and numbers fit both columns",
+    "Two figures and legends legible without clipping",
+    "Table aligns and values match receipt assertions",
+    "All 17 references resolved and visible",
+    "Acknowledgment and review headers visible"
+  ],
+  "unresolved_visual_defects": [],
+  "retained_layout_warnings": "Nine underfull hbox warnings; inspected without clipped content.",
+  "render_sha256": {
+    "page-6.png": "1d509aa589008ead51bd7101fd14fd5fd7294b857e7654037b55d4460d4faa03",
+    "page-3.png": "d380ca20ce2d3dca585286d33134fb0fe2ca8dab451a16e535fc6effd1d05733",
+    "page-1.png": "4cb93b5718e2e258fc055ad694c701e2da5e085888d24b72690956390104aa8b",
+    "page-5.png": "07a74065d2f7422e017b6fda6fc74f659c5c1d6e0179dd23faa391dcdf053daf",
+    "page-4.png": "fd98a3636daa26cca661e7b8fa567cba08f74e4c71da184204a71bc691959520",
+    "page-7.png": "b1f175113df4f636a2f04a7e9b42bb9b246aebfb22984d125973a52898019087",
+    "page-2.png": "b1cfd06cafa2ccd5766fec6794b2bfdc6f80fd0191b473f5b778f70e5e1f4c34"
+  }
+}

@@ -1,0 +1,706 @@
+{
+  "schema_version": 1,
+  "version": "0.2.0-review",
+  "prepared_utc": "2026-11-28T16:21:39.962675+00:00",
+  "base_revision": "bd6ee7896a42e6ec2eec27232769ff3b07d0e3fd",
+  "tested_source_revision": "7dc7f9763995cd1dda73aa9147722957fd684fdf",
+  "first_publication_date": null,
+  "title": "Scoped Evidence and Reusable Computation: Centered Riesz Bounds, Finite Tensor Contractions, and Auditable Mathematical Corpora",
+  "metadata": "release-metadata.json",
+  "citation": "CITATION.cff",
+  "self_exclusions": [
+    "docs/evidence-bridges/2026-11-28/SHA256SUMS",
+    "docs/evidence-bridges/2026-11-28/release-manifest.json"
+  ],
+  "files": [
+    {
+      "path": "docs/README.md",
+      "bytes": 4562,
+      "sha256": "e8b5056f990d420801f56c99b2dc9b3382be958e193fe53da7ebcdcb0a6be44e",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/.gitignore",
+      "bytes": 26,
+      "sha256": "6cf68f361ed9af9c89f8304b81604d87347c3d38348e90f1e5bef55ea8fa99a5",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/CITATION.cff",
+      "bytes": 522,
+      "sha256": "6766f57df7ad8bcc183cc335fc41c1d78c31c27c8f95b297e5df481f568cf3f3",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/OPENAI-APACHE-2.0.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "third-party Apache-2.0 license text retained"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/README.md",
+      "bytes": 3208,
+      "sha256": "62e2012007ae9d9226faaff06c9400828bdbfee48f91257607a71c0ccb6fe6ef",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/RIGHTS.md",
+      "bytes": 5236,
+      "sha256": "b0c2dafd85831606823a2014785bf21fe7a09451976dc04f620bfc9c963154c1",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/THIRD-PARTY-NOTICES.md",
+      "bytes": 813,
+      "sha256": "c3ecb888d3f8ef061af1249781f79ba40cf68f2d22ea85b79c2d295b3b34f7e1",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/acs-addenda/README.md",
+      "bytes": 957,
+      "sha256": "ddfd458eb225a30eebdb21563fe17dbdebd0e2ea921e31da362514eab7c60c59",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/acs-addenda/corpus-crosswalk.json",
+      "bytes": 1985,
+      "sha256": "d5ff8ab3c5a9b28073a61e4a247a9b93d06b4e74e24719027a63e3f82f34f700",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/acs-addenda/reuse-addendum.md",
+      "bytes": 2998,
+      "sha256": "fc033e4381484bf620a4098bccc4344606a88381dd7eb83f1735b10a4d322e47",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/acs-addenda/riesz-addendum.md",
+      "bytes": 3168,
+      "sha256": "1351d1fca2e53818cc1ee7289a5f8858b12d683492a83d46259d42bbad764621",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/ARCHIVE-DRAFT.md",
+      "bytes": 1091,
+      "sha256": "b2d9dd814204853b2ecc75d33be082041ab9bfabb2f340c266337c71e2aa99c2",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/CHANGELOG.md",
+      "bytes": 1316,
+      "sha256": "5782771955dc9e856ba7f2dd0603bebc639e844e372107239e0ee6ab570b533a",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/IEEE-GUIDANCE.md",
+      "bytes": 3046,
+      "sha256": "651e4c2cf08a240ff39407600df9034498d89202f2126ff5a6333e586c6bb9e1",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/RELATED-WORK.md",
+      "bytes": 3418,
+      "sha256": "84ca6c9729f29788d15f870049855a9cc5024e9e038070749faa5a272745efd8",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/REVIEW-REPORT.md",
+      "bytes": 5172,
+      "sha256": "69528b34e5e782becf73c4c81d56aba9bb0b3f4c76977cce3c631b1104dadc2f",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/claims.json",
+      "bytes": 4705,
+      "sha256": "1dbd7ba4aab22fc67111de67dff32a79a4c7d12f4083c04b1b1fbde707cec9c6",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/provenance.json",
+      "bytes": 3711,
+      "sha256": "1136c58a10e09c11b514ad6578c9bd7bab982a4cb12ff1147117045c38837f9e",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/audit/source-traceability.json",
+      "bytes": 7847,
+      "sha256": "87b13644d23bfb6c6381f52aa65a585bb5f8094b9ccf34b66cc9209115c474c9",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/audit_pdf.py",
+      "bytes": 1986,
+      "sha256": "a04d4fea0825272e329e4b8069dfb8f321392aa2feda6a236f3161cf5980c7d4",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/corpus_index.py",
+      "bytes": 6539,
+      "sha256": "295fc184b6ca568480e9bc5a5732f8224e93449bc4484d1db8296f4d33b8d6c5",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/dag_reuse.py",
+      "bytes": 5727,
+      "sha256": "fbb5f6bc895f58e9a76996fd07ba0d5533af8c71b1646db9f9b4fd0063058c43",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/fetch_corpus_inputs.py",
+      "bytes": 731,
+      "sha256": "f158fc86fd5337c2760a8bfc0fdbe38eff57d9f210ac66c8dd144561a7b9510d",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/independent_audit.py",
+      "bytes": 2935,
+      "sha256": "6cb433038eafbab4a61851a5e77ca1738c9020d04dc271ca037b9b90f78b2b7c",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/make_figures.py",
+      "bytes": 4350,
+      "sha256": "b0b28031aa0de0a19d85a789daeb36a75ed0df1d57cd7cf19238311c8ab86384",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/rational_riesz.py",
+      "bytes": 5548,
+      "sha256": "6ae6702ae6074a0ff4221654cfc0fa80da175fed26c1d47461a494da5485e484",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/reproduce.py",
+      "bytes": 3953,
+      "sha256": "c1833791eeb9dffcbccdb1d910b8cc62207ea1080de8dd66a38dfcf2bf1ac493",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/code/run_experiments.py",
+      "bytes": 1946,
+      "sha256": "92fbdd17d777b10cc9629b0a8dfb69b9127718a8432becd1551ad528a89eaeb4",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/README.md",
+      "bytes": 1818,
+      "sha256": "002139560a17251a578ac1d7ba23c10a4e4596206b69066343283f58b3473f99",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/index.csv",
+      "bytes": 327751,
+      "sha256": "79a30a4cad44858f39faf67950ef58874fd986fc4d2702cf1f706c83cc157bb7",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/index.json",
+      "bytes": 1900529,
+      "sha256": "aecd35472adf20bf8827fc62662993da1f4ae743f49132406062ac0097a86b0c",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/input-sources.json",
+      "bytes": 999,
+      "sha256": "b8d2cfab1fef818353761e931a2bc2146766ce3f4de112d72e1c0cc231972a9a",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/summary.json",
+      "bytes": 764,
+      "sha256": "cdb16951d3f253fdad1b1e6e83c1cb0513b4f2b0d8b93ba73df7557aecb12fee",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/trees/pdf-tree-current.json",
+      "bytes": 87829,
+      "sha256": "77bb785af2548546072c4a5ed4273491923ddf3af5535d82e4e200aaf2a83d08",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/trees/pdf-tree-historical.json",
+      "bytes": 86925,
+      "sha256": "97e2163d9b362dcaa8f8c68c43f80bd91fa46b47f19f6468a9381f7baac644db",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/corpus/withdrawals.json",
+      "bytes": 2189,
+      "sha256": "9453195ebc61d991236f294a57aeae2eba7ba2aa163f05be8cd6d35acc45fd9b",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "OpenAI-derived metadata under retained Apache-2.0 terms; new annotations subject to RIGHTS.md; no proof bodies"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/figures/manifest.json",
+      "bytes": 2051,
+      "sha256": "fd08d91bbab5ff2bbe31edb87c056aa89b06c1fdb38a02ce07028f6b2f8b0302",
+      "version": "0.2.0-review",
+      "archive_track": "shared-figure",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/figures/reuse-counts.csv",
+      "bytes": 303,
+      "sha256": "a41ec188b554c4b0edaaacbe6ae2a35f448bea11d10ae7d488785e75d4f9b832",
+      "version": "0.2.0-review",
+      "archive_track": "shared-figure",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/figures/reuse-counts.pdf",
+      "bytes": 14273,
+      "sha256": "ab20e6b9f25374cedb1a47aa904070063b2071ac90b36318a11d906ff929979d",
+      "version": "0.2.0-review",
+      "archive_track": "shared-figure",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/figures/reuse-counts.svg",
+      "bytes": 50692,
+      "sha256": "7b6eb8d9aabb95bc5a91b3d7cd67a2590254db9cee062dab1869d11fb71127d4",
+      "version": "0.2.0-review",
+      "archive_track": "shared-figure",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/figures/riesz-margins.csv",
+      "bytes": 5786,
+      "sha256": "21b1be364cb14af9c3cd666dc717689926d72a0c8efe90fd68748aade844ce6f",
+      "version": "0.2.0-review",
+      "archive_track": "shared-figure",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/figures/riesz-margins.pdf",
+      "bytes": 14509,
+      "sha256": "21cda656e44c6eff5c5277bc10e222fcb24364703be6a84154fbdfbbbcbbc355",
+      "version": "0.2.0-review",
+      "archive_track": "shared-figure",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/figures/riesz-margins.svg",
+      "bytes": 44691,
+      "sha256": "58d914ef3ebfa84b334107655298c8661553406fb8b7b020d54bd4d16d4c8b76",
+      "version": "0.2.0-review",
+      "archive_track": "shared-figure",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/manuscript/evidence_bridges.pdf",
+      "bytes": 133357,
+      "sha256": "974b1bd40d9303c5c548827acac74c8c6fce39b52d122bba24e7f28bdb58db4c",
+      "version": "0.2.0-review",
+      "archive_track": "manuscript",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/manuscript/evidence_bridges.tex",
+      "bytes": 39912,
+      "sha256": "cbedc172c89f4c1c780dabd23e2a73a955e408462a7781c7b00e70445eb5fcd2",
+      "version": "0.2.0-review",
+      "archive_track": "manuscript",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/browser-verification.json",
+      "bytes": 1066,
+      "sha256": "6b64131262ca05ff7845e7a12f65ea461a69ac01e8bc48d2e4addd487cfe4699",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/corpus-index.log",
+      "bytes": 764,
+      "sha256": "cdb16951d3f253fdad1b1e6e83c1cb0513b4f2b0d8b93ba73df7557aecb12fee",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/dag-experiments.json",
+      "bytes": 22591,
+      "sha256": "922df3cfa1685caf787d17d22819d33f91f4802571fa2890be3b2139140c292d",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/dag-experiments.log",
+      "bytes": 592,
+      "sha256": "8145725aec57ed9e6e59a6b79f2a29690612fc7ded45e2d57d05edec2cfc4c05",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/figures.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/historical-riesz-rerun.json",
+      "bytes": 1051,
+      "sha256": "466d5302e086b4c3f2d24be2eaf5f1f778e02551f8344b78bfae296b6e437640",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/historical-riesz-rerun.log",
+      "bytes": 438,
+      "sha256": "f0a7c42524d590b9e068f1d361400bea8bbf55ab014da80d82965e95c20c6c57",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/independent-audit.json",
+      "bytes": 660,
+      "sha256": "a1feb67c56ff103296a277f969eff60cfa1be9fa10b0b35c86707c8476eda0eb",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/independent-audit.log",
+      "bytes": 660,
+      "sha256": "a1feb67c56ff103296a277f969eff60cfa1be9fa10b0b35c86707c8476eda0eb",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/manuscript-build.log",
+      "bytes": 2415,
+      "sha256": "e3cb7a45dc3b5168e85657a31b0544a156964524c6834e78fcabeb514f1626d0",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/pdf-audit.log",
+      "bytes": 382,
+      "sha256": "f60877dec8a90cf83712673cfed3ddb7186402cb03e79c049c66b3b3a2f72b4e",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/pdf-quality.json",
+      "bytes": 1031,
+      "sha256": "d123204b30f4062d2915bc10756605487d7ac51d32726a246f9792b6852aa6b1",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/pdfinfo.log",
+      "bytes": 427,
+      "sha256": "65aaa50eca5c5b6c0682570aa0817f30f264bdfdec93ff396fb7023de3ac9be8",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/pdftotext.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/rational-riesz.json",
+      "bytes": 29779,
+      "sha256": "d46999a84db60f08e6896580864c634a299ad63d6f47132f1ea63ec9b1d8cfa5",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/rational-riesz.log",
+      "bytes": 408,
+      "sha256": "277cb9fbfa5d6ec9886fdd109bd97e2911561d54926cb408965333816816c758",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/reproduction.json",
+      "bytes": 7146,
+      "sha256": "84d8c2cc471cdf47099f5409ce5cc14496cfeaeb5050e414f0588a0219f1dc83",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/site-and-baseline.json",
+      "bytes": 1889,
+      "sha256": "3e625fecca255143e4189fcd699e6da04403db51949740cc134ce1d0a64a9155",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/tectonic-cache-sha256.json",
+      "bytes": 61668,
+      "sha256": "b1b4064c077f272122d69e6641bf454c0c6123438ddc3ee3fd418f54e3b81ef2",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/tests.log",
+      "bytes": 2466,
+      "sha256": "9fbb8a535480d2d3e8016302ffd54b124275707fbcbfc12c05a6f41f7b23e053",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/receipts/visual-review.json",
+      "bytes": 1316,
+      "sha256": "87cb0af70b4a04be21951bddf77d83e699d4c37b3d76b1be7063aef13dc24f76",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/release-metadata.json",
+      "bytes": 2442,
+      "sha256": "6c20829b54ebc5d3df74b05d4788e9662f225737ae4eece04e3c7a207e4a3af6",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/requirements-review.txt",
+      "bytes": 75,
+      "sha256": "960b26ced94bcc8c14acbae51b49ff5cb80a69b208bcbb26cfdec56c94307486",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/tests/test_corpus_index.py",
+      "bytes": 1685,
+      "sha256": "1250b7906f2e22322c2ccfc0eb28327162c225c65a2dd73a7aa451f7344bc1e7",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/tests/test_dag_reuse.py",
+      "bytes": 2884,
+      "sha256": "abb55513c79037eea6558a4f03c6b699da37c0ee835e27883fa39ff7a65ea2c3",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/tests/test_rational_riesz.py",
+      "bytes": 1646,
+      "sha256": "aa51caaa7f7bce0c722e7cade1e00ef655e3b3a6cd4c3c33a4abbc9e7a95b716",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "docs/evidence-bridges/2026-11-28/tests/test_review_controls.py",
+      "bytes": 2385,
+      "sha256": "a7e41347a5b1dbf071feb98b324864a9a4febfd02c11639bf9661a4000049811",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "papers/README.md",
+      "bytes": 10935,
+      "sha256": "f897ebea0b443c7d42eefff5f1ba900e9f34c3317083bfb6d89b2297587741eb",
+      "version": "0.2.0-review",
+      "archive_track": "evidence-code",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    },
+    {
+      "path": "scripts/build_site.py",
+      "bytes": 6548,
+      "sha256": "e2af85dbc7346e489c776fcdb6d062e88f44b3ddf3b4ce9005db73590770d351",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    },
+    {
+      "path": "scripts/sync_evidence_bridges.py",
+      "bytes": 4412,
+      "sha256": "586ab2471ac9d989847e55d724f94da13fa58168696187891d162c83aa9d1d73",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "site/app.js",
+      "bytes": 24286,
+      "sha256": "3bdd1eefbaa4dc0f128b267a285b5008d86cd61c0786a4f81d4daa3b08a53d61",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    },
+    {
+      "path": "site/assets/evidence-bridges/reuse-counts.csv",
+      "bytes": 303,
+      "sha256": "a41ec188b554c4b0edaaacbe6ae2a35f448bea11d10ae7d488785e75d4f9b832",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "site/assets/evidence-bridges/reuse-counts.svg",
+      "bytes": 50692,
+      "sha256": "7b6eb8d9aabb95bc5a91b3d7cd67a2590254db9cee062dab1869d11fb71127d4",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "site/assets/evidence-bridges/riesz-margins.csv",
+      "bytes": 5786,
+      "sha256": "21b1be364cb14af9c3cd666dc717689926d72a0c8efe90fd68748aade844ce6f",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "site/assets/evidence-bridges/riesz-margins.svg",
+      "bytes": 44691,
+      "sha256": "58d914ef3ebfa84b334107655298c8661553406fb8b7b020d54bd4d16d4c8b76",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "site/assets/manifest.json",
+      "bytes": 1252,
+      "sha256": "a240a49f8373362e8479ee16c613e51970ffbc073244e9af34945387de55ebf9",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    },
+    {
+      "path": "site/data/evidence-bridges.json",
+      "bytes": 6643,
+      "sha256": "e83a3f6bd38c9c5966d09341e2faa7f1445ac721e95756cf548b14ae655dde92",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
+    },
+    {
+      "path": "site/index.html",
+      "bytes": 37833,
+      "sha256": "d64dc5141796fadc0457d8761f86f40553844b09effa014aae936f7a8536cb53",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    },
+    {
+      "path": "site/styles.css",
+      "bytes": 19374,
+      "sha256": "b1824f07357d526c807da4a4eefc60bbb216342841097ad0e18a0a7659e86b0a",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    },
+    {
+      "path": "site/tests/smoke.mjs",
+      "bytes": 5457,
+      "sha256": "76d5cb1c7d1a357c81b79d519e1cba4b33f1415b250a67267b12e5fad51149ef",
+      "version": "0.2.0-review",
+      "archive_track": "site-integration",
+      "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
+    }
+  ],
+  "remote_git_mutations": 0,
+  "publication_or_archive_uploads": 0,
+  "unresolved_gates": [
+    "Browser execution blocked before launch; official download HTTP 403 and installed launcher missing executable",
+    "Root exact-payload review before any push",
+    "Bradley Wallace contribution/authorship confirmation before submission",
+    "Venue-specific format and rights agreement not selected or executed"
+  ],
+  "scope": "Inventory of new/changed reviewed files only, not the full preexisting repository."
+}

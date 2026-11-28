@@ -70,6 +70,17 @@ def copy_tree(output):
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(path, target)
     shutil.copy2(ROOT / 'papers' / 'catalog.json', output / 'data' / 'catalog.json')
+    reviewed = SITE / 'data/evidence-bridges.json'
+    if reviewed.exists():
+        for rel in json.loads(reviewed.read_text())['files']:
+            source = (ROOT / rel).resolve()
+            allowed = (ROOT / 'docs/evidence-bridges/2026-11-28').resolve()
+            if not source.is_relative_to(allowed) or not source.is_file():
+                raise ValueError('Invalid reviewed evidence export: ' + rel)
+            target = output / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+
     for path in sorted((ROOT / 'visualizations').glob('*.html')):
         target = output / path.relative_to(ROOT)
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -127,6 +138,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=ROOT / 'build/site')
     args = parser.parse_args()
+    from sync_evidence_bridges import sync
+    sync(check=True)
     problems = check_vendor()
     manifest_problems, assets = check_manifest()
     problems += manifest_problems

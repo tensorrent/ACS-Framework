@@ -1,0 +1,12 @@
+{
+  "source_revision": "5e63f92db0fb0642899692d057509ca6698fbb45",
+  "source_path": "docs/frontier/2026-11-22-paper-b-followup/check_riesz_finite_window.py",
+  "source_sha256": "84042842b72cd1844a064cd30742732e2d8746e1e09408a48ba7e9246ea61e5d",
+  "engine": "Python 3.12.14 / mpmath 1.3.0 iv",
+  "started_utc": "2026-11-28T16:10:12.261192+00:00",
+  "finished_utc": "2026-11-28T16:10:17.141181+00:00",
+  "exit": 0,
+  "output": "interval precision 35 prime-power count 9700 gaps 9700 tangent pieces 9700 splits 0\nmost permissive upper enclosure for H (mpi('-0.041879907227788203995705660733299679956', '-0.041879907227788203995705660733299679956'), 2.0, 3.0)\nleast endpoint lower enclosure for K (mpi('0.040813179536630909577230068922555461059', '0.040813179536630909577230068922555461059'), 2)\ncertified two-sided over closed [2,100000]; no claim outside the window\n",
+  "scope": "unchanged historical mpmath.iv arm [2,100000]; not an exact-rational certificate",
+  "log_sha256": "f0a7c42524d590b9e068f1d361400bea8bbf55ab014da80d82965e95c20c6c57"
+}

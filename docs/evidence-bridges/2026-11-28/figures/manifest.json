@@ -1,0 +1,37 @@
+{
+  "generator": "code/make_figures.py",
+  "figures": [
+    {
+      "id": "riesz-margins",
+      "caption": "Positive interval margins for all 35 prime-power gaps on [2,100]. Each marker summarizes an entire gap through concavity, not a sampled bound. The endpoint identity and separate near-one cover extend the rational certificate to [1,100].",
+      "alt": "Two positive margin series for 35 gaps: negative H upper bound and K lower bound; every value lies above zero. No values outside [2,100] are plotted.",
+      "pdf": "riesz-margins.pdf",
+      "svg": "riesz-margins.svg",
+      "csv": "riesz-margins.csv",
+      "inputs_sha256": {
+        "receipts/rational-riesz.json": "d46999a84db60f08e6896580864c634a299ad63d6f47132f1ea63ec9b1d8cfa5"
+      },
+      "sha256": {
+        "svg": "58d914ef3ebfa84b334107655298c8661553406fb8b7b020d54bd4d16d4c8b76",
+        "pdf": "21cda656e44c6eff5c5277bc10e222fcb24364703be6a84154fbdfbbbcbbc355",
+        "csv": "21b1be364cb14af9c3cd666dc717689926d72a0c8efe90fd68748aade844ce6f"
+      }
+    },
+    {
+      "id": "reuse-counts",
+      "caption": "Exact finite node counts from representative seed-zero grid and progression runs. Warm runs avoid arithmetic recomputation; metadata traversal remains. These counts are not wall-clock speedups or asymptotic lower bounds.",
+      "alt": "Two stacked bar charts: 487 grid nodes and 1703 progression nodes each. Fresh and schema-change runs recompute all nodes; warm runs reuse all; entry changes reuse 95 and 1441 nodes respectively.",
+      "pdf": "reuse-counts.pdf",
+      "svg": "reuse-counts.svg",
+      "csv": "reuse-counts.csv",
+      "inputs_sha256": {
+        "receipts/dag-experiments.json": "922df3cfa1685caf787d17d22819d33f91f4802571fa2890be3b2139140c292d"
+      },
+      "sha256": {
+        "svg": "7b6eb8d9aabb95bc5a91b3d7cd67a2590254db9cee062dab1869d11fb71127d4",
+        "pdf": "ab20e6b9f25374cedb1a47aa904070063b2071ac90b36318a11d906ff929979d",
+        "csv": "a41ec188b554c4b0edaaacbe6ae2a35f448bea11d10ae7d488785e75d4f9b832"
+      }
+    }
+  ]
+}

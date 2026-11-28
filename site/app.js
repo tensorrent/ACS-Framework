@@ -504,10 +504,11 @@ function initScenes() {
 
 async function initDataExplorers() {
   try {
-    const [claimsRes, catalogRes, timelineRes] = await Promise.all([
+    const [claimsRes, catalogRes, timelineRes, evidenceRes] = await Promise.all([
       fetch('./data/claims.json'),
       fetch('./data/catalog.json'),
       fetch('./data/timeline.json'),
+      fetch('./data/evidence-bridges.json'),
     ]);
     const claimsData = await claimsRes.json();
     const catalogData = await catalogRes.json();
@@ -516,6 +517,7 @@ async function initDataExplorers() {
     renderClaimsExplorer(claimsData.claims || []);
     renderCatalogExplorer(catalogData.papers || []);
     renderTimeline(timelineData.events || []);
+    renderReviewedEvidence(await evidenceRes.json());
   } catch (err) {
     console.warn('Data explorer initialization warning:', err);
   }
@@ -668,3 +670,26 @@ window.addEventListener('DOMContentLoaded', () => {
   initScenes();
   initDataExplorers();
 });
+
+
+function renderReviewedEvidence(data) {
+  const host = document.getElementById('reviewed-evidence-content');
+  if (!host) return;
+  const summary = document.createElement('p');
+  summary.textContent = `${data.status}. Reviewed ${data.review_date}. ${data.summary}`;
+  host.append(summary);
+  const links = document.createElement('p');
+  for (const [label, field] of [['Manuscript PDF','pdf'],['LaTeX source','tex'],['Corpus index','index'],['Review report','audit'],['Provenance','provenance'],['Use policy','rights']]) {
+    const a = document.createElement('a'); a.href = data[field]; a.textContent = label; a.className = 'btn-link'; links.append(a, document.createTextNode(' '));
+  }
+  host.append(links);
+  const grid = document.createElement('div'); grid.className = 'evidence-figure-grid';
+  for (const item of data.figures) {
+    const figure = document.createElement('figure');
+    const img = document.createElement('img'); img.src = item.figure; img.alt = item.alt; img.loading = 'lazy';
+    const caption = document.createElement('figcaption'); caption.textContent = item.caption;
+    const link = document.createElement('a'); link.href = item.data; link.textContent = 'Download the raw CSV';
+    figure.append(img, caption, link); grid.append(figure);
+  }
+  host.append(grid);
+}

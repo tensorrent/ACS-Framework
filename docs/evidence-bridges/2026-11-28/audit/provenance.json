@@ -1,0 +1,75 @@
+{
+  "version": "0.2.0-review",
+  "review_date": "2026-11-28",
+  "first_publication_date": null,
+  "first_publication_status": "not published by this review; fill only after an evidenced public event",
+  "earliest_retained_draft_evidence": "2026-11-27",
+  "first_research_date": null,
+  "date_rule": "File names, normalized ZIP/PDF timestamps and Git dates are not inferred first-work or first-publication dates. Unknown means unknown.",
+  "repository_commits": [
+    {
+      "label": "public-main",
+      "revision": "bd6ee7896a42e6ec2eec27232769ff3b07d0e3fd",
+      "author_date": "2026-10-30T11:09:28-04:00",
+      "committer_date": "2026-10-30T11:09:28-04:00",
+      "subject": "Add full llm.txt and llms.txt structured corpus for AI/LLM ingestion",
+      "first_publication_date": null,
+      "first_work_date": null
+    },
+    {
+      "label": "earlier-riesz-closeout",
+      "revision": "5e63f92db0fb0642899692d057509ca6698fbb45",
+      "author_date": "2026-11-22T16:40:51-05:00",
+      "committer_date": "2026-11-22T16:40:51-05:00",
+      "subject": "Reconcile eight post-release ACS manuscript source checksums",
+      "first_publication_date": null,
+      "first_work_date": null
+    },
+    {
+      "label": "null-boundary-comparison",
+      "revision": "ad2bf789a63b994b9bb5f58b494663f05bdf569a",
+      "author_date": "2026-11-26T19:07:50-05:00",
+      "committer_date": "2026-11-26T19:07:50-05:00",
+      "subject": "Add dated Paper B null-boundary comparison and exact controls",
+      "first_publication_date": null,
+      "first_work_date": null
+    }
+  ],
+  "prior_private_patch_metadata": [
+    {
+      "revision": "51da805f5775ae96bb579cd599136061b5afa96a",
+      "author_date_rfc2822": "Fri, 27 Nov 2026 16:52:24 -0500",
+      "committer_date": null,
+      "committer_date_status": "unknown; format-patch does not preserve it",
+      "evidence_sha256": "502efdd1f0f13a2679d884c5621cccd9b6d4bd6310bcfac71697588195185117"
+    },
+    {
+      "revision": "3ee31dd933ab7ce363337b333f581a466e9f3683",
+      "author_date_rfc2822": "Fri, 27 Nov 2026 16:52:24 -0500",
+      "committer_date": null,
+      "committer_date_status": "unknown; format-patch does not preserve it",
+      "evidence_sha256": "9a855b4f7eed007ca00fd66c159c5d3b666f0e02e088929ec84f7e521880d87c"
+    },
+    {
+      "revision": "6259de7ee5412513951a7776fe9241198ff65a6b",
+      "author_date_rfc2822": "Fri, 27 Nov 2026 16:54:15 -0500",
+      "committer_date": null,
+      "committer_date_status": "unknown; format-patch does not preserve it",
+      "evidence_sha256": "1e51d6dc0d0dc4319b3c6a8057b39cc5363a6ee1c1ef75121e2550ad8ae92c82"
+    }
+  ],
+  "prior_archive": {
+    "name": "ACS-Private-Review-2026-11-27-v1.zip",
+    "sha256": "b5592d79843b5d771ec9158f01ce5aedf405642b1707994bac15112c9efad098",
+    "library_created_utc": "2026-11-27T21:56:19.927776Z",
+    "manifest_files_verified": 102
+  },
+  "prior_pdf_variants": {
+    "archive_sha256": "e7cfdfa7b64ba130700d68452c8b0c04be469a73f127eff27dab33b44f1853da",
+    "separate_library_sha256": "41fc339554449543b64477a4f3dff73ede8a19b31284918d0e9ff2df6b004104",
+    "comparison": "Six pages each; all extracted page text equal; PDF bytes differ. No byte-identity or render-equivalence claim.",
+    "normalized_creation_date_not_work_date": "2026-11-27T00:00:00Z"
+  },
+  "new_execution_times": "receipts/reproduction.json and receipts/historical-riesz-rerun.json",
+  "git_dates_policy": "New commits use actual execution-time metadata; no backdating."
+}

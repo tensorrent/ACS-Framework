@@ -1,0 +1,166 @@
+{
+  "started_utc": "2026-11-28T16:17:22.805769+00:00",
+  "finished_utc": "2026-11-28T16:17:35.768666+00:00",
+  "source_revision_at_run": "e21c487591941155dc80ad2c23e94b6b5a6c7a6d",
+  "input_sha256": {
+    "code/audit_pdf.py": "a04d4fea0825272e329e4b8069dfb8f321392aa2feda6a236f3161cf5980c7d4",
+    "code/corpus_index.py": "295fc184b6ca568480e9bc5a5732f8224e93449bc4484d1db8296f4d33b8d6c5",
+    "code/dag_reuse.py": "fbb5f6bc895f58e9a76996fd07ba0d5533af8c71b1646db9f9b4fd0063058c43",
+    "code/fetch_corpus_inputs.py": "f158fc86fd5337c2760a8bfc0fdbe38eff57d9f210ac66c8dd144561a7b9510d",
+    "code/independent_audit.py": "6cb433038eafbab4a61851a5e77ca1738c9020d04dc271ca037b9b90f78b2b7c",
+    "code/make_figures.py": "b0b28031aa0de0a19d85a789daeb36a75ed0df1d57cd7cf19238311c8ab86384",
+    "code/rational_riesz.py": "6ae6702ae6074a0ff4221654cfc0fa80da175fed26c1d47461a494da5485e484",
+    "code/reproduce.py": "ea705f27469123815dc074cf2d1b1cdbd5c152be883e996aa9f0b1864742f6b5",
+    "code/run_experiments.py": "92fbdd17d777b10cc9629b0a8dfb69b9127718a8432becd1551ad528a89eaeb4",
+    "tests/test_corpus_index.py": "1250b7906f2e22322c2ccfc0eb28327162c225c65a2dd73a7aa451f7344bc1e7",
+    "tests/test_dag_reuse.py": "abb55513c79037eea6558a4f03c6b699da37c0ee835e27883fa39ff7a65ea2c3",
+    "tests/test_rational_riesz.py": "aa51caaa7f7bce0c722e7cade1e00ef655e3b3a6cd4c3c33a4abbc9e7a95b716",
+    "tests/test_review_controls.py": "a7e41347a5b1dbf071feb98b324864a9a4febfd02c11639bf9661a4000049811",
+    "manuscript/evidence_bridges.tex": "cbedc172c89f4c1c780dabd23e2a73a955e408462a7781c7b00e70445eb5fcd2",
+    "acs-addenda/README.md": "ea125711b48ecc805b53e8cefdc82ff26c01fc86dae92b0bb1cf84def4f71cad",
+    "acs-addenda/corpus-crosswalk.json": "d5ff8ab3c5a9b28073a61e4a247a9b93d06b4e74e24719027a63e3f82f34f700",
+    "acs-addenda/reuse-addendum.md": "fc033e4381484bf620a4098bccc4344606a88381dd7eb83f1735b10a4d322e47",
+    "acs-addenda/riesz-addendum.md": "1351d1fca2e53818cc1ee7289a5f8858b12d683492a83d46259d42bbad764621"
+  },
+  "output_sha256": {
+    "figures/manifest.json": "fd08d91bbab5ff2bbe31edb87c056aa89b06c1fdb38a02ce07028f6b2f8b0302",
+    "figures/reuse-counts.csv": "a41ec188b554c4b0edaaacbe6ae2a35f448bea11d10ae7d488785e75d4f9b832",
+    "figures/reuse-counts.pdf": "ab20e6b9f25374cedb1a47aa904070063b2071ac90b36318a11d906ff929979d",
+    "figures/reuse-counts.svg": "7b6eb8d9aabb95bc5a91b3d7cd67a2590254db9cee062dab1869d11fb71127d4",
+    "figures/riesz-margins.csv": "21b1be364cb14af9c3cd666dc717689926d72a0c8efe90fd68748aade844ce6f",
+    "figures/riesz-margins.pdf": "21cda656e44c6eff5c5277bc10e222fcb24364703be6a84154fbdfbbbcbbc355",
+    "figures/riesz-margins.svg": "58d914ef3ebfa84b334107655298c8661553406fb8b7b020d54bd4d16d4c8b76",
+    "corpus/README.md": "002139560a17251a578ac1d7ba23c10a4e4596206b69066343283f58b3473f99",
+    "corpus/index.csv": "79a30a4cad44858f39faf67950ef58874fd986fc4d2702cf1f706c83cc157bb7",
+    "corpus/index.json": "aecd35472adf20bf8827fc62662993da1f4ae743f49132406062ac0097a86b0c",
+    "corpus/input-sources.json": "b8d2cfab1fef818353761e931a2bc2146766ce3f4de112d72e1c0cc231972a9a",
+    "corpus/summary.json": "cdb16951d3f253fdad1b1e6e83c1cb0513b4f2b0d8b93ba73df7557aecb12fee",
+    "corpus/trees/pdf-tree-current.json": "77bb785af2548546072c4a5ed4273491923ddf3af5535d82e4e200aaf2a83d08",
+    "corpus/trees/pdf-tree-historical.json": "97e2163d9b362dcaa8f8c68c43f80bd91fa46b47f19f6468a9381f7baac644db",
+    "corpus/withdrawals.json": "9453195ebc61d991236f294a57aeae2eba7ba2aa163f05be8cd6d35acc45fd9b",
+    "receipts/rational-riesz.json": "d46999a84db60f08e6896580864c634a299ad63d6f47132f1ea63ec9b1d8cfa5",
+    "receipts/dag-experiments.json": "922df3cfa1685caf787d17d22819d33f91f4802571fa2890be3b2139140c292d",
+    "receipts/independent-audit.json": "a1feb67c56ff103296a277f969eff60cfa1be9fa10b0b35c86707c8476eda0eb",
+    "manuscript/evidence_bridges.pdf": "a7ca2d205d5ed896874abaf9b4c525b86bb395dd1ceb49e28ce3e07be7684a2b"
+  },
+  "runs": [
+    {
+      "target": "tests",
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit": 0,
+      "log_sha256": "b499715c415d17b3c43995b6cde3e83b3aa794001bfbde09acb3d913eb08a34a"
+    },
+    {
+      "target": "corpus-index",
+      "argv": [
+        "python",
+        "-B",
+        "code/corpus_index.py"
+      ],
+      "exit": 0,
+      "log_sha256": "cdb16951d3f253fdad1b1e6e83c1cb0513b4f2b0d8b93ba73df7557aecb12fee"
+    },
+    {
+      "target": "rational-riesz",
+      "argv": [
+        "python",
+        "-B",
+        "code/rational_riesz.py",
+        "--output",
+        "receipts/rational-riesz.json"
+      ],
+      "exit": 0,
+      "log_sha256": "277cb9fbfa5d6ec9886fdd109bd97e2911561d54926cb408965333816816c758"
+    },
+    {
+      "target": "dag-experiments",
+      "argv": [
+        "python",
+        "-B",
+        "code/run_experiments.py"
+      ],
+      "exit": 0,
+      "log_sha256": "8145725aec57ed9e6e59a6b79f2a29690612fc7ded45e2d57d05edec2cfc4c05"
+    },
+    {
+      "target": "independent-audit",
+      "argv": [
+        "python",
+        "-B",
+        "code/independent_audit.py"
+      ],
+      "exit": 0,
+      "log_sha256": "a1feb67c56ff103296a277f969eff60cfa1be9fa10b0b35c86707c8476eda0eb"
+    },
+    {
+      "target": "figures",
+      "argv": [
+        "python",
+        "-B",
+        "code/make_figures.py"
+      ],
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "target": "manuscript-build",
+      "argv": [
+        "tectonic",
+        "--bundle",
+        "https://data1.fullyjustified.net/tlextras-2022.0r0.tar",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "build",
+        "--only-cached",
+        "manuscript/evidence_bridges.tex"
+      ],
+      "exit": 0,
+      "log_sha256": "c88e363e9a57e2539dea181deeb82cb80c22f18863ec3da65a141ed93d8db729"
+    },
+    {
+      "target": "pdfinfo",
+      "argv": [
+        "pdfinfo",
+        "build/evidence_bridges.pdf"
+      ],
+      "exit": 0,
+      "log_sha256": "f6d07bd5bbc176f33ab2c430eca81c4fafd0f0c518c4ec3d1eee4d95ec82a83c"
+    },
+    {
+      "target": "pdftotext",
+      "argv": [
+        "pdftotext",
+        "-layout",
+        "build/evidence_bridges.pdf",
+        "build/evidence_bridges.txt"
+      ],
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "target": "pdf-audit",
+      "argv": [
+        "python",
+        "-B",
+        "code/audit_pdf.py"
+      ],
+      "exit": 0,
+      "log_sha256": "52bea3800765c78871815c6d76f37ddc8b483d80a75dc1feb80907980cea3d68"
+    }
+  ],
+  "engine_sha256": "b95afa1ec8015359b735765e8801508c3e965f540cef5ed097a8609e095b77dc",
+  "bundle_url": "https://data1.fullyjustified.net/tlextras-2022.0r0.tar",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "proof_checker_verdict": "not_run",
+  "remote_mutations": 0
+}

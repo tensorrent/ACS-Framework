@@ -1,0 +1,311 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[journal,10pt]{IEEEtran}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,url,graphicx}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\RH}{\mathrm{RH}}
+\newcommand{\Lam}{\Lambda}
+\newcommand{\Evidence}{\mathsf{Evidence}}
+\newcommand{\ctx}{\mathsf{ctx}}
+\newcommand{\key}{\mathsf{key}}
+\newcommand{\dom}{\mathsf{dom}}
+\newcommand{\val}{\mathsf{val}}
+\hyphenation{manu-script manu-scripts}
+\title{Scoped Evidence and Reusable Computation:\\Centered Riesz Bounds, Finite Tensor Contractions,\\and Auditable Mathematical Corpora}
+\author{Bradley Wallace\thanks{Review draft, 28 November 2026, revising the evidenced 27 November draft. IEEE-style formatting does not indicate submission, acceptance, endorsement, or transfer of rights. Human author review remains required; see the acknowledgment and artifact-specific rights notice.}}
+\markboth{REVIEW DRAFT --- NOT SUBMITTED}{Wallace: Scoped Evidence and Reusable Computation}
+\begin{document}
+\maketitle
+\begin{abstract}
+Mathematical releases combine manuscripts, formal statements, proof artifacts, and execution records whose evidential scopes differ. We examine connections between a centered Riesz expression in the Asymmetric Codependent Systems research program and finite sum-product computations associated with grid tensors and arithmetic progressions. We reconstruct the explicit formula and its sharp bound conditional on the Riemann hypothesis. An exact rational interval implementation certifies the arithmetic inequality from one through one hundred, including the endpoint and a continuous near-endpoint cover, without zero data or that hypothesis. A finite content-keyed reuse invariant identifies the assumptions under which cached subgraphs agree with fresh evaluation. Small integer-grid and progression examples agree with independent enumeration; changed-schema and poisoned-cache controls expose the limits of reuse. A second audit checks symbolic derivatives, independently factored prime-power coverage, and high-precision numerical diagnostics. These calculations establish neither asymptotic circuit lower bounds nor proof-checker acceptance. Separately attributed external statements, a versioned metadata index with explicit withdrawal notices, and claim-level provenance keep mathematical assumptions distinct from finite evidence. The contribution extends an existing verification record and provides reproducible review controls; it is not a new proof of the Riemann hypothesis or a priority claim for general memoization.
+\end{abstract}
+\begin{IEEEkeywords}
+explicit formula, Riesz mean, interval arithmetic, incremental computation, tensor contraction, reproducibility, arithmetic circuits
+\end{IEEEkeywords}
+
+\section{Introduction}
+A successful numerical calculation does not establish a universal theorem, and a formalization catalog does not report the result of a local kernel run. These distinctions become operationally important when a research workflow reuses earlier computations. A cached value can be exactly the value previously computed while failing to correspond to the current statement, arithmetic domain, or input interpretation. A finite-domain calculation can remain valid while its intended all-scale implication is unavailable.
+
+The Asymmetric Codependent Systems (ACS) research record supplies a useful test case. Its centered arithmetic Riesz expression has a spectral interpretation under explicit hypotheses. A separate finite interval computation can test the arithmetic expression without assuming those hypotheses. The same program also records synthetic spectral perturbations and infinite-filter neighborhoods. Those experiments address different parameter classes and cannot be substituted for the arithmetic statement. Recent released work on grid state polynomials and arithmetic progressions supplies a second test case: small exact sum-product instances admit substantial reuse, while their asymptotic symbolic complexity is a different question.
+
+This paper develops three contributions. The mathematical contribution is a transparent reconstruction of the centered Riesz argument together with a rational interval extension covering the endpoint $x=1$ and the neighborhood below two. The computational contribution is a finite reuse contract with a proof of denotational correctness, an exact count of cache misses, and independent falsification controls. The research-engineering contribution keeps hypotheses, finite observations, catalog declarations, and external proof checks distinct. No new RH proof, circuit lower bound, or general memoization algorithm is claimed.
+
+\section{Source Identity and Evidence Scope}
+\subsection{Pinned sources and review boundary}
+The inspected OpenAI repository is pinned at \texttt{3344da59}, with historical comparison at \texttt{4eaee875}. Full 40-character identities and SHA-256 hashes appear in the reproduction package. The Anthropic artifact is pinned at \texttt{db8472ee}. Earlier ACS comparison records identify local snapshots \texttt{5e63f92d} and \texttt{ad2bf789}. This reviewed change starts directly from observed public head \texttt{bd6ee789}; it imports neither private commit ancestry nor vendor manuscript bodies. These identifiers are revision evidence, not dates of research or first publication.
+
+\subsection{OpenAI: grids, progressions, and selected statements}
+For a graph $G=(V,E)$ and alphabet $[q]$, the grid source defines a state polynomial of the form
+\begin{equation}\label{eq:state}
+ Z_{G,q}(X)=\sum_{a\in[q]^E}\prod_{v\in V}X_{v,a|_{E(v)}}.
+\end{equation}
+The released paths/trees/grids paper states arithmetic-hierarchy separations and a superpolynomial grid lower bound, with unrestricted reuse and cancellation in its circuit model \cite{oai-grid,oai-models}. That model counts binary arithmetic operations and permits affine leaves. Its degree-component border model is expressed through Zariski closure. The selected formalization scope must be read separately: the explicit quantitative grid exponent is outside that selected scope \cite{oai-scope}. Our tests instantiate \eqref{eq:state} with numerical integer tables, $q=2$, and grid side at most three. They do not implement the symbolic family with growing alphabet or establish any asymptotic assertion.
+
+The progression source states a quasipolynomial quantitative bound and a divergent-reciprocal-sum consequence. Its selected Lean scope covers the latter implication, not the quantitative estimate \cite{oai-ap,oai-ap-scope}. We use only finite three-term progression counts as a second arithmetic circuit fixture. Counting such configurations correctly at several values of $N$ cannot establish an infinite-density theorem.
+
+\subsection{Anthropic: exact and border arithmetic statements}
+The inspected Anthropic README and statement file concern Hamiltonian-cycle circuit lower bounds over fields and permanent lower bounds outside characteristic two, together with exact and approximate VP/VNP consequences \cite{anthropic,anthropic-statement}. Its approximation relation uses Laurent-series coefficients with prescribed constant terms and absence of negative powers in the output. Circuit size counts constants and variable leaves as well as operations. These conventions differ from the OpenAI presentation; numerical gate counts should not be compared before reconciling the definitions. Neither release is a Boolean $\mathrm P$ versus $\mathrm{NP}$ result. The artifact reports its own checking procedure and disclaims human mathematical review. We inspected its statement and configuration, but did not replay its proof checker. No local acceptance of \texttt{Solution} is established by this study.
+
+\subsection{RH artifacts and independently reported checking}
+Alp\"oge's announcement describes an AI-assisted RH/GRH artifact \cite{alpoge}. Sutherland's verification pages, in the snapshots dated 27 November 2026, report completed checks of the original and shorter artifacts \cite{sutherland,sutherland-short}. The reported checked statements include RH and Dirichlet $L$-function GRH over all stated moduli and characters. We do not broaden that scope to general Dedekind, Hecke, or automorphic GRH. The shorter source snapshot is identified by \texttt{72fead10}; checker runs and kernel versions are external evidence, not local executions. In particular, one memory-limited run mentioned on the page has no verdict; other listed completed runs supply the reported acceptance. The present work neither repeats those large checks nor derives their correctness from a shared-looking Riesz expression.
+
+\subsection{An evidence record is not a proof}
+We use the conceptual record
+\begin{equation}\label{eq:receipt}
+ \Evidence=(I,S,H,E,O,V),
+\end{equation}
+where $I$ is input identity, $S$ statement/schema identity, $H$ hypotheses and domain, $E$ execution method, $O$ output identity, and $V$ verdict with provenance. A receipt can establish that a named program produced named bytes under a named environment. A mathematical proof must additionally justify that those bytes imply its stated conclusion. A proof-checker verdict requires an actual successful check against a specified statement and trust base. These fields are separate even if a user interface displays a single success indicator.
+
+\section{The Centered ACS Riesz Expression}
+\subsection{Definitions and exact centering}
+Let $\Lam$ be the von Mangoldt function, with $\Lam(p^k)=\log p$ for primes $p$ and integers $k\geq1$, and zero otherwise. For $x\geq1$, define
+\begin{align}
+ P(x)&=\sum_{n\leq x}\Lam(n)\left(\frac{x}{n}-1\right),\label{eq:P}\\
+ Q(x)&=\sum_{k\geq1}\frac{x^{-2k}}{2k(2k+1)},\label{eq:Q}\\
+ F(\log x)&=x^{-1/2}\bigl[P(x)-x(\log x-1-\gamma_E)\nonumber\\[-2pt]
+ &\hspace{41mm}-\log(2\pi)+Q(x)\bigr].\label{eq:F}
+\end{align}
+At a prime power $n=x$, its new summand is zero, so $P$ is continuous. The term ``prime-only'' in the earlier ACS arithmetic check meant absence of zero-table input; it did not mean omission of prime powers. We use ``prime-power arithmetic'' to avoid that ambiguity.
+
+For $x>1$, summing the elementary series gives
+\begin{align}\label{eq:qclosed}
+ Q(x)=1&-\frac{1+x}{2}\log(1+1/x)\nonumber\\
+       &+\frac{x-1}{2}\log(1-1/x).
+\end{align}
+The continuous value at one is $Q(1)=1-\log2$. Therefore, without any RH assumption,
+\begin{equation}\label{eq:B}
+ F(0)=B:=2+\gamma_E-\log(4\pi)
+       \simeq0.0461914179322.
+\end{equation}
+A centering change affects this identity and the proposed bound. It must therefore change the schema of every dependent certificate.
+
+\subsection{Explicit formula and conditional bound}
+We use the classical analytic continuation, functional equation, and zero-counting properties of $\zeta$, with sums indexed by distinct nontrivial zero locations and each multiplicity $m_\rho$ included exactly once. The counting function $N(T)$ counts multiplicities. The zero-counting estimate $N(T)=O(T\log T)$ is sufficient for the convergence below \cite{dlmf-zeros}. These are mathematical inputs to the derivation, not outcomes of our finite tests.
+
+\begin{proposition}[Centered explicit formula]\label{prop:explicit}
+For $u\geq0$, writing each nontrivial zero as $\rho$ with multiplicity $m_\rho$, one has
+\begin{equation}\label{eq:spectral}
+ F(u)=\sum_\rho\frac{m_\rho e^{(\rho-1/2)u}}{\rho(1-\rho)}.
+\end{equation}
+The sum is absolutely and locally uniformly convergent in $u$.
+\end{proposition}
+\begin{proof}
+For $c>1$, the Mellin kernel for \eqref{eq:P} is
+\[
+ -\frac{\zeta'(s)}{\zeta(s)}\frac{x^s}{s(s-1)}.
+\]
+Indeed, the inverse Mellin transform of $y^s/[s(s-1)]$ equals $y-1$ for $y\geq1$ and zero for $0<y\leq1$, with the common endpoint value zero. The absolutely convergent Dirichlet series on $\Re s=c$ then yields \eqref{eq:P}. In a truncated contour shift with horizontal sides avoiding zeros, the pole at one contributes $x(\log x-1-\gamma_E)$, the pole at zero contributes $\log(2\pi)$, and the trivial zeros contribute $-Q(x)$. A nontrivial zero contributes $m_\rho x^\rho/[\rho(1-\rho)]$. The standard zero-avoiding contour limit is justified by the logarithmic-derivative bounds and the extra quadratic denominator. Rearranging gives \eqref{eq:spectral} for $x>1$.
+
+On a compact $u$ interval, the exponential factors are uniformly bounded because $0<\Re\rho<1$. Apart from finitely many low zeros, denominators have magnitude comparable to $|\Im\rho|^2$. Partial summation with $N(T)=O(T\log T)$ proves absolute, locally uniform convergence. The continuity of \eqref{eq:F} at $x=1$ supplies the endpoint formula.
+\end{proof}
+
+\begin{theorem}[Sharp conditional centered bound]\label{thm:riesz}
+Assume RH for the Riemann zeta function. Pairing distinct zero locations $1/2\pm i\gamma$ with $\gamma>0$ and common multiplicity $m_\gamma$ gives
+\begin{equation}\label{eq:cos}
+ F(u)=\sum_{\gamma>0}a_\gamma\cos(\gamma u),\qquad
+ a_\gamma=\frac{2m_\gamma}{1/4+\gamma^2}>0.
+\end{equation}
+For all $u\geq0$, $|F(u)|\leq B$, with equality at $u=0$. For any cutoff $T$, the uniform error after retaining $\gamma\leq T$ is exactly
+\begin{equation}\label{eq:tail}
+ \sup_{u\geq0}\left|\sum_{\gamma>T}a_\gamma\cos(\gamma u)\right|
+ =B-\sum_{0<\gamma\leq T}a_\gamma
+ =O(\log T/T).
+\end{equation}
+\end{theorem}
+\begin{proof}
+RH turns each paired denominator into $1/4+\gamma^2$ and its exponentials into conjugate unit phases. Absolute convergence allows pairing and evaluation at zero. Equations \eqref{eq:B} and \eqref{eq:cos} imply $\sum a_\gamma=B$. The triangle inequality yields the bound; at zero all terms are positive and aligned. The same argument applied to the tail gives both its upper bound and equality at zero. Partial summation of the zero-counting estimate gives the final asymptotic estimate.
+\end{proof}
+
+Positivity is conditional. The unconditioned identity at $u=0$ does not make off-line spectral coefficients positive. Nor does \eqref{eq:cos} imply $F(u)\geq0$: a cosine sum with positive weights can be negative. The denominator's quadratic decay is essential. One cannot transplant the absolute-tail argument to an unsmoothed series whose coefficient magnitudes behave like $1/|\gamma|$.
+
+\begin{proposition}[An all-scale distinction]\label{prop:converse}
+Under the analytic framework of Proposition~\ref{prop:explicit}, boundedness of $F(u)$ on $u\geq0$ implies RH. Thus an all-scale two-sided bound is qualitatively different from any finite-window certificate.
+\end{proposition}
+\begin{proof}
+If $F$ is bounded, its Laplace transform is analytic on $\Re z>0$. For $\Re z>1/2$, put $s=z+1/2$ and integrate the arithmetic expression term by term. The transform is
+\begin{align}\label{eq:laplace}
+ -\frac{\zeta'(s)}{\zeta(s)s(s-1)}
+ &-\frac{1}{(s-1)^2}+\frac{1+\gamma_E}{s-1}
+ -\frac{\log(2\pi)}{s}\nonumber\\
+ &+\sum_{k\geq1}\frac{1}{2k(2k+1)(s+2k)}.
+\end{align}
+The elementary pole at $s=1$ is canceled by the displayed centering terms. At a nontrivial zero $\rho$ with $\Re\rho>1/2$, the first term has a nonzero simple-pole coefficient, and the remaining terms are analytic. Meromorphic continuation of \eqref{eq:laplace} therefore conflicts with analyticity of the Laplace transform at $z=\rho-1/2$. There are no such zeros; functional-equation symmetry excludes zeros to the left of $1/2$ as well.
+\end{proof}
+This proof addresses two-sided boundedness. It is not presented as a proof of any stronger one-sided criterion from numerical data.
+
+\section{A Finite Arithmetic Extension and Its Falsifier}
+\subsection{Concavity between prime powers}
+Define $H(x)=\sqrt{x}(F(\log x)-B)$ and $K(x)=\sqrt{x}(F(\log x)+B)$. Between consecutive prime powers,
+\[
+ P(x)=Ax-V,\quad A=\sum_{n\leq a}\frac{\Lam(n)}{n},\quad
+ V=\sum_{n\leq a}\Lam(n),
+\]
+where $a$ is the left endpoint. Direct differentiation gives
+\begin{align}
+ H''(x)&=-\frac1x+\frac1{x^2(x^2-1)}+\frac B{4x^{3/2}},\label{eq:hpp}\\
+ K''(x)&=-\frac1x+\frac1{x^2(x^2-1)}-\frac B{4x^{3/2}}.\label{eq:kpp}
+\end{align}
+For $x\geq2$ and $0<B<1$, both are negative: the positive rational term is at most $1/(6x)$ and the positive square-root term in \eqref{eq:hpp} is at most $1/(4\sqrt2 x)$. Hence a midpoint tangent bounds $H$ above throughout each gap, while the smaller endpoint value bounds $K$ below. This tests a continuum of points, not merely a numerical mesh. At a prime power the vanishing new ramp term preserves continuity, so gap certificates join.
+
+\subsection{The endpoint at one}
+The closed expression for $Q$ contains $(x-1)\log(1-1/x)$, which has a removable endpoint value but an unbounded derivative. We handle it analytically. Set $\delta=1/64$. For $1<x\leq1+\delta$, before the first prime-power contribution,
+\begin{align}
+ H'(x)&=-\log x+\gamma_E+\frac1x
+ -\frac12\log\frac{x+1}{x-1}-\frac B{2\sqrt{x}}\nonumber\\
+ &\leq1+\gamma_E-\frac12\log\frac{2+\delta}{\delta}<0.\label{eq:nearone}
+\end{align}
+Together with $H(1)=0$, this proves the upper bound there. For the lower bound, the function $y\log(y/(1+y))$ decreases from zero for $y>0$. Its value on $[0,\delta]$ therefore lies between its endpoint value and zero. Substitution in \eqref{eq:qclosed} gives a finite interval lower bound for $K$, which the rational program verifies is positive. The rest of $[1+\delta,2]$ is covered by 128 closed rational cells with direct outward interval evaluation. Every cell has $H<0<K$.
+
+\subsection{Exact enclosure implementation}
+The independent implementation uses Python integers and rational fractions. Every operation encloses its result outward on the grid $2^{-96}\mathbb Z$. Logarithms are reduced by powers of two to arguments in $[1,2]$ and evaluated by 24 terms of
+\[
+ \log y=2\sum_{j\geq0}\frac{t^{2j+1}}{2j+1},\qquad t=\frac{y-1}{y+1}.
+\]
+The discarded absolute remainder is at most
+$2|t|^{49}/[49(1-t^2)]$. Square roots use integer square root with scale $2^{70}$ and adjacent rational endpoints. Machin's identity, with alternating-series remainders, encloses $\pi$. For $\gamma_E$, the positive-real digamma expansion gives an enclosure between
+\[
+ H_{64}-\log64-\frac1{128}+\frac1{12\cdot64^2}-\frac1{120\cdot64^4}
+\]
+and that value plus $1/(252\cdot64^6)$; the first-omitted-term remainder rule is the analytic input \cite{dlmf-gamma}. Trial division enumerates prime powers independently of the historical sieve implementation. No floating-point value enters a certificate comparison. High-precision floating-point spot checks are additional diagnostics, not the basis of the enclosure proof.
+
+\begin{theorem}[Finite certificate, with explicit computational trust]\label{thm:finite}
+The supplied rational interval program certifies $|F(\log x)|\leq B$ on $1\leq x\leq100$. Its certificate consists of the exact endpoint identity, the near-one derivative and lower-bound enclosures, 128 interval cells, and 35 prime-power gaps. The conclusion assumes correct execution of the supplied integer/rational operations and the analytic enclosure bounds just stated; it is not a Lean-kernel theorem.
+\end{theorem}
+\begin{proof}
+Each stored rational upper bound for $H$ is negative and each lower bound for $K$ is positive, except the exact equality $H(1)=0$. The cells cover $[65/64,2]$ without gaps. The ordered prime-power intervals cover $[2,100]$ without gaps. Equations \eqref{eq:hpp}--\eqref{eq:nearone} lift those finite inequalities to their respective continuous intervals. Their union is the claimed domain.
+\end{proof}
+
+As a falsifier, we omit the contribution $\Lam(4)=\log2$ while preserving the proposed bound. The certificate then fails in the interval from 3 to 5. This control detects the erroneous interpretation of ``prime-only'' as exclusion of higher prime powers. The historical, unchanged \texttt{mpmath.iv} entry point separately certifies $[2,100000]$ at 35 decimal digits with 9700 tangent pieces and no subdivisions \cite{acs-riesz,acs-riesz-check}. Its earlier execution receipt is independently retained; the present review reruns the unchanged entry point from the available ACS source. Its wider domain and numerical trust base are recorded separately from the rational certificate. The present extension below two can be joined to that older domain, but does not make the whole wider interval independently rational-certified.
+
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{../figures/riesz-margins.pdf}
+\caption{Certified unnormalized margins on all 35 prime-power gaps from two through one hundred. Markers represent interval bounds, not samples; the endpoint and near-one cover are separate. Raw values: \texttt{figures/riesz-margins.csv}.}\label{fig:riesz}
+\end{figure}
+
+\section{A Finite Reuse Theorem}
+\subsection{Contracts and evaluator}
+A directed acyclic graph (DAG) has directed dependency edges and no directed cycles. A fixture here means one explicitly specified finite test input, and an oracle means a separate evaluation algorithm used for comparison, not an infallible authority. Consider a finite acyclic graph with immutable leaves and ordered child lists. Each operation is a deterministic, total function on a declared domain; our fixtures use integer addition and multiplication, or their reductions modulo 101. A node descriptor contains the complete context, operation, ordered child keys, and leaf payload where applicable. The context includes arithmetic, schema, and evidence-generation version. We define its key as the SHA-256 digest of a canonical serialization of that descriptor.
+
+The implementation compares stored descriptors on a key match and rejects a detected descriptor collision. The mathematical argument treats keys as injective on the descriptors used in the run. Hash collision resistance is an engineering premise, not a theorem that SHA-256 is injective. A stored value also has a byte digest; this detects accidental corruption but is not an independent mathematical check of the value.
+
+\begin{definition}[Coherent cache]
+A cache is coherent for a collection of node descriptors if each retained descriptor has the declared semantics and its stored value equals the fresh evaluation of that descriptor under the complete context.
+\end{definition}
+Coherence includes provenance: a value computed by a faulty evaluator is not made correct by writing a matching digest. Undeclared dependence on a file, random seed, arithmetic precision, variable ordering, or statement convention violates context completeness.
+
+\begin{theorem}[Conservative content-keyed reuse]\label{thm:reuse}
+Let $G$ satisfy the preceding assumptions, with reachable-key set $R$ and coherent initial cache $C$. Evaluate reachable nodes in topological order, reusing a cached value on an exact descriptor match and computing otherwise. Then the root value equals a fresh evaluation. If the evaluator visits every reachable key once, the numbers of operation-or-leaf evaluations and cache hits are respectively
+\begin{equation}\label{eq:misses}
+ M=|R\setminus\dom C|,\qquad J=|R\cap\dom C|.
+\end{equation}
+Changing a globally included schema tag makes all keys new under the injectivity premise. Changing a leaf can invalidate only that leaf and its ancestors; unchanged subgraphs remain reusable.
+\end{theorem}
+\begin{proof}
+Induct on a topological order. A reused node has the correct fresh value by coherence and descriptor equality. A newly evaluated leaf has its specified value. At a newly evaluated internal node, all children already equal their fresh values by induction; applying the same deterministic function yields the fresh parent value. Thus the root agrees. Each visited key either belongs to the initial cache or does not, giving \eqref{eq:misses}. A global context change changes every descriptor. A leaf change propagates through child keys only to ancestors; descriptors outside that ancestry retain all their fields. These statements concern syntactic identity, not semantic equivalence between differently written expressions.
+\end{proof}
+
+The key-set formula is conservative. Different programs with equal values can have different keys. A semantically inert input change can cause substantial recomputation. A warm run still builds or traverses graph metadata and verifies descriptors; zero arithmetic misses does not imply zero time or memory. Nor is the finite count $M$ an asymptotic circuit lower bound. The theorem belongs to the established tradition of incremental build systems and dependency tracking \cite{build-systems}. Our contribution is its explicit application to evidence scopes and falsifiers in this particular mathematical workflow.
+
+\subsection{Grid and progression bridges}
+Equation \eqref{eq:state} naturally yields a sum-product DAG. We eliminate edge labels one at a time, multiplying incident factors and summing over the eliminated label. The independent oracle enumerates every complete edge labeling and multiplies the corresponding vertex entries. These paths implement the same finite polynomial evaluation by different decompositions. For a side-three grid, the oracle visits $2^{12}=4096$ labelings. Four fixed integer-table seeds are used at each of grid sides two and three.
+
+For a bit vector $b_1,\ldots,b_N$, the analogous three-term progression count is
+\begin{equation}\label{eq:ap}
+ A_3(b)=\sum_{\substack{d\geq1,\ a\geq1\\a+2d\leq N}}b_a b_{a+d}b_{a+2d}.
+\end{equation}
+The independent oracle chooses triples of selected positions and checks equal spacing. This provides a second domain for the same reuse theorem, while keeping the infinite progression result out of the execution verdict. It also checks that reusing a mechanism across domains need not conflate the mathematical statements.
+
+\section{Results and Negative Controls}
+\begin{table}[t]
+\caption{Representative exact finite runs (seed zero for grids). All roots match the independent oracle. Misses include leaves.}
+\label{tab:reuse}
+\centering\small
+\begin{tabular}{llrrr}
+\toprule Fixture & Scenario & Nodes & Hits & Misses\\\midrule
+Grid $2\times2$ & Fresh &47&0&47\\
+ & Warm &47&47&0\\
+ & Changed entry &47&27&20\\
+ & Changed schema &47&0&47\\
+Grid $3\times3$ & Fresh &487&0&487\\
+ & Warm &487&487&0\\
+ & Changed entry &487&95&392\\
+ & Changed schema &487&0&487\\
+AP, $N=48$ & Fresh &1703&0&1703\\
+ & Warm &1703&1703&0\\
+ & Changed bit &1703&1441&262\\
+ & Changed schema &1703&0&1703\\\bottomrule
+\end{tabular}
+\end{table}
+The experiment ledger contains 44 runs: eight grid instances in four reuse scenarios, and three AP sizes in four scenarios. Table~\ref{tab:reuse} and Fig.~\ref{fig:reuse} show representative counts. Figure~\ref{fig:riesz} displays the separate certified interval margins. The seed-zero grid roots change from 4403 to 4653 at side two and from 704006583 to 761186905 at side three. The $N=48$ AP count changes from 18 to 22. Some smaller AP mutations leave the numeric root unchanged while still causing recomputation, illustrating the distinction between semantic equality and identical dependency structure.
+
+All 25 automated tests pass. The additional review rejects nonintegral DAG leaves, invalid interval limits, and reversed intervals narrower than the rounding grid, and checks withdrawal labels. Independent symbolic differentiation confirms the curvature identity; factorization checks the exact gap cover. A separate 90-digit calculation at 792 points and a 90-term correction series provide numerical diagnostics, not a continuum proof. Beyond the tabulated scenarios, they compare reversed grid-elimination order, modular versus integer arithmetic, different leaf labels with equal values, and descriptor-collision rejection. A corrupted cached value with an unchanged digest is rejected. A deliberately wrong value with a recomputed matching digest is accepted by the cache but disagrees with independent fresh evaluation. The latter is an expected negative control: it demonstrates that hash consistency does not imply cache coherence or proof validity. The evaluator also rejects a request to label its finite execution as \texttt{kernel-verified}.
+
+The rational Riesz tests verify coverage, all certificate signs, the missing-prime-power falsifier, outward rounding, domain-error rejection, and independent high-precision diagnostics for elementary constants and functions. The imported corpus tests exercise balanced parentheses, inline headings, aliases, path traversal rejection, completeness against both pinned trees, and deterministic output. These tests support specified implementation contracts; their count is not a quantitative confidence measure for the external mathematical claims.
+
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{../figures/reuse-counts.pdf}
+\caption{Finite node reuse in the two representative fixtures. Counts include leaves and exclude no claimed arithmetic work, but graph traversal still occurs. They measure neither elapsed-time speedup nor asymptotic complexity. Raw values: \texttt{figures/reuse-counts.csv}.}\label{fig:reuse}
+\end{figure}
+
+\section{ACS Addenda and Non-Implications}
+\subsection{Finite prime arithmetic versus infinite filtering}
+The new Riesz addendum attaches to the existing Paper B follow-up and keeps three claims separate. First, the centered cosine bound is an all-scale statement conditional on RH. Second, the arithmetic interval certificate establishes a finite-domain inequality without zeros or RH input. Third, the tracked sparse-spectral experiments concern model-dependent perturbations and filter neighborhoods \cite{acs-filter}.
+
+The inspected filter documentation describes a finite low-zero model, selected synthetic carriers, and a continuous parameter neighborhood. Its infinite convolution kernel has the form
+\[
+ M(z)=\prod_{j\geq1}\frac{\sinh(az/j^2)}{az/j^2},
+\]
+with finite evaluation and an analytic remainder in the cited implementation. Those claims depend on their chosen parameters, zero-table assumptions, admissible perturbation class, and tail bounds. Later stronger count caps can exclude a prior synthetic collision from the stronger class while leaving it a valid counterexample in the original coarse class. We do not rerun that full study here or infer a statement about actual off-line zeros from its synthetic witnesses. A kernel that suppresses one specified neighborhood does not establish a global zero-free theorem.
+
+\subsection{Reuse as a bridge between certificates}
+The reuse theorem suggests a disciplined certificate graph. A prime-power table, a centering convention, an interval precision policy, and a gap proof rule are separate dependencies. An unchanged local arithmetic input may reuse its deterministic intermediate values, while a changed proof rule must invalidate any verdict that depends on it. Such a graph can reduce finite repeated work, but cannot replace the mathematical justification of the rule. The present implementation demonstrates this design with exact sum-product fixtures; it does not yet implement a production ACS proof-certificate cache. That extension requires an explicit schema for rational interval inclusion and a checker of the certificate predicates.
+
+The same separation clarifies prospective automated evidence ingestion. A cached contraction result, a Lean statement object, a comparator target, and an accepted proof must have distinct types. The prior OpenAI comparator attempt was blocked before comparison by the available execution environment: the systemd user-bus invocation failed and the Landlock capability was inadequate. Those blockers were not bypassed. No comparator verdict is manufactured from catalog membership or from our finite execution tests.
+
+\subsection{A scoped corpus integration}
+The metadata-only companion index records 721 mapped manuscripts and 373 family headings at the historical pin, versus 730 and 375 at the current pin; the respective preprints PDF trees contain 778 and 788 files. Catalog source entries, declarations, aliases, and exact-path changes are separate measures. Every unreviewed entry is labeled; four reviewed family-scope crosswalks cover prime/zeta, AP, forced Navier--Stokes, and grid/tensor relations. The forced-flow relation concerns explicit forcing and observers, not an unforced regularity theorem. Three withdrawn proofs are labeled explicitly, with the notice date separated from the history-entry date. The reported ``751'' count is not substituted for an official count. This index is a source-navigation artifact, not corpus proof verification \cite{oai-corpus}.
+
+\section{Reproduction, Limitations, and Review Conditions}
+The reviewed package contains the \LaTeX{} source, compiled PDF, deterministic index importer, exact fixture evaluator, rational certificate program, tests, machine-readable receipts, pinned source metadata, and review patches. The entry point \texttt{code/reproduce.py} runs the local tests and finite experiments, regenerates the index and certificate, and records executable versions and output hashes. The wider ACS interval script is run unchanged from the separately preserved local source; its exact input hash and outcome are recorded, while that earlier source is not duplicated in this package. The reproduction entry point does not mutate remote repositories or ingest manuscript bodies.
+
+The PDF is compiled with pinned Tectonic 0.17.0 using the official \texttt{tlextras-2022.0r0.tar} bundle identity recorded in the build receipt. A local copy of the compatible cache isolates this manuscript from the completed 35-paper build. A successful PDF build establishes typesetting success only. Source compilation, reference resolution, text extraction, and rendered-page inspection are separately recorded.
+
+The principal limitations are explicit. The external proofs were not replayed locally. The mathematical explicit-formula derivation uses established analytic inputs; it is not formalized in a proof assistant here. The rational certificate trusts the Python runtime and supplied elementary enclosure implementation. The finite grids are small fixed-alphabet numerical instances; no extrapolated speedup or complexity class is claimed. Cache coherence is a premise, and the poisoned-cache control shows its necessity. The scope statements use available tracked records; unavailable background material is not used as evidence. An independent referee should review the derivations and certificate checker before treating this draft as a scholarly result.
+
+The artifact-specific notice permits public review visibility without granting a general use license. The requested permission paths and statutory-rights qualifications are recorded separately. Existing third-party terms remain intact, and no venue agreement is executed.
+
+\section{Conclusion}
+Exact finite state sums admit reusable subgraphs under a coherent-cache premise. The centered ACS Riesz expression admits a continuous finite interval certificate, including the endpoint at one, without the all-scale spectral premise. The supplied falsifiers and source identities make both contributions reviewable. Neither numerical reuse nor a bounded interval supplies an asymptotic lower bound or an RH proof.
+
+\section*{Acknowledgment and AI-use disclosure}
+OpenAI Codex assisted the original draft and this review with research synthesis, proposed mathematical derivations, article text, Python implementation, tests, and audit documentation across Sections I--IX. The two figures are deterministic plots of recorded outputs generated by the supplied Python script, not generative images. The retained record identifies the tool as Codex but does not independently establish the underlying model version; no version is invented here. Bradley Wallace must confirm the final contribution account, authorship responsibilities, and mathematical conclusions before submission. No funding, affiliation, or reviewer endorsement is asserted.
+
+\begin{thebibliography}{30}
+\bibitem{oai-grid} OpenAI, ``Paths, trees, and grids separate Valiant's hierarchy: introduction,'' commit 3344da59, 2026. Accessed: Nov. 28, 2026. [Online]. Available: \url{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/build/intro.tex}
+\bibitem{oai-models} OpenAI, ``Arithmetic computational models,'' commit 3344da59, 2026. Accessed: Nov. 28, 2026. [Online]. Available: \url{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/build/models.tex}
+\bibitem{oai-scope} OpenAI, ``Euclidean tensor geometry: selected formalization scope,'' commit 3344da59, 2026. Accessed: Nov. 28, 2026. [Online]. Available: \url{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md}
+\bibitem{oai-ap} OpenAI, ``Quasipolynomial bounds for arithmetic progressions,'' commit 3344da59, 2026. Accessed: Nov. 28, 2026. [Online]. Available: \url{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/main.tex}
+\bibitem{oai-ap-scope} OpenAI, ``Reciprocal-sum conjecture: selected formalization scope,'' commit 3344da59, 2026. Accessed: Nov. 28, 2026. [Online]. Available: \url{https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/159.md}
+\bibitem{anthropic} Anthropic, ``VP versus VNP,'' README, commit db8472ee, 2026. [Online]. Available: \url{https://github.com/anthropics/formal-math/blob/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp/README.md}
+\bibitem{anthropic-statement} Anthropic, ``Formal lower-bound statements,'' Statement.lean, commit db8472ee, 2026. [Online]. Available: \url{https://github.com/anthropics/formal-math/blob/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp/Statement.lean}
+\bibitem{alpoge} L. Alp\"oge, announcement concerning an AI-assisted RH/GRH artifact, Nov. 2026. Snapshot hash and retrieval receipt supplied. \url{https://alpo.ge/remark.pdf}
+\bibitem{sutherland} A. V. Sutherland, ``Verification of the GRH proof,'' snapshot updated Nov. 27, 2026. \url{https://math.mit.edu/~drew/grh/}
+\bibitem{sutherland-short} A. V. Sutherland, shorter GRH artifact verification report, snapshot Nov. 27, 2026; readable source commit 72fead10. \url{https://math.mit.edu/~drew/shortgrh/}
+\bibitem{dlmf-zeros} NIST, Digital Library of Mathematical Functions, Sec. 25.10, ``Zeros.'' \url{https://dlmf.nist.gov/25.10}
+\bibitem{dlmf-gamma} NIST, Digital Library of Mathematical Functions, Sec. 5.11(ii), ``Error Bounds and Exponential Improvement.'' \url{https://dlmf.nist.gov/5.11}
+\bibitem{acs-riesz} B. Wallace, ACS Paper B follow-up, ``Riesz closeout,'' Nov. 22, 2026; \texttt{ACS\_RIESZ\_CLOSEOUT\_2026-11-22.md}, local source commit 5e63f92d; unpublished comparison record.
+\bibitem{acs-riesz-check} B. Wallace, ``Finite Riesz window checker,'' \texttt{check\_riesz\_finite\_window.py}, local source commit 5e63f92d, 2026; input hash and rerun receipt supplied.
+\bibitem{acs-filter} B. Wallace, ACS sparse-spectral study, \texttt{code/sparse\_spectral\_20261121/README.md} and \texttt{original/tuned\_neighborhood\_iv.py}, local source commit 5e63f92d, 2026; inspected comparison records, not a fresh full filter replay.
+\bibitem{build-systems} A. Mokhov, N. Mitchell, and S. Peyton Jones, ``Build systems \`a la carte,'' \emph{Proc. ACM Program. Lang.}, vol. 2, no. ICFP, Art. no. 79, pp. 1--29, 2018, doi: 10.1145/3236774.
+\bibitem{oai-corpus} OpenAI, \texttt{CONTENTS.md} and \texttt{lean/formalization.yaml}, commits 4eaee875 and 3344da59, 2026. Pinned snapshots, complete index, source hashes, and count reconciliation supplied with this manuscript.
+\end{thebibliography}
+\end{document}

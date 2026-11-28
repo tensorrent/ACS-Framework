@@ -1,0 +1,17 @@
+{
+  "domain": [
+    1,
+    100
+  ],
+  "endpoint_one": "F(0)=B exactly",
+  "near_one_delta": "1/64",
+  "near_one_interval_cells": 128,
+  "prime_power_gaps": 35,
+  "log_terms": 24,
+  "interval_outward_grid": 79228162514264337593543950336,
+  "sqrt_scale": 1180591620717411303424,
+  "gamma_EM_n": 64,
+  "negative_controls": {
+    "omit_Lambda4": "('gap', 3, 5, 0.016656278754103096, -0.11682396332396372)"
+  }
+}

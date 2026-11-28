@@ -49,3 +49,7 @@ Start with the [action-identifiability paper](../papers/updates/ACS_Action_Ident
 - [Historical verification guide](README_verification_suite.md), [efficiency report](EFFICIENCY_BENCHMARK_REPORT.md), and [historical cross-repository glossary](Cross_Repo_Glossary_Extract.md).
 
 The publication's frozen evidence is preserved in place. New indexes point into it; they do not rewrite original receipts, failures, or source snapshots.
+
+## Reviewed evidence extension — 28 November 2026
+
+[Centered Riesz bounds, finite reuse, and metadata review](evidence-bridges/2026-11-28/README.md). A separately noticed review draft with bounded computations and source traceability; the canonical manuscripts and existing licenses are unchanged.

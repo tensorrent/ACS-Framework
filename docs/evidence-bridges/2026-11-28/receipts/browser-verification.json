@@ -1,0 +1,27 @@
+{
+  "node_syntax_checks_exit": 0,
+  "files": [
+    "site/app.js",
+    "site/tests/smoke.mjs"
+  ],
+  "runtime": {
+    "status": "blocked before browser launch; not passed",
+    "default_runtime": {
+      "node": "24.22.3",
+      "playwright": "1.62.1",
+      "chromium_revision": "1234",
+      "reason": "Expected Chromium shell absent; official Playwright download returned HTTP 403 Site Unavailable."
+    },
+    "installed_chromium_arm": {
+      "exit": 1,
+      "reason": "/usr/bin/chromium launcher exists but its /usr/lib/chromium/chromium executable is missing."
+    },
+    "ci_versions": "Existing workflow pins Node 26.13.0 and Playwright 1.64.1; this exact CI environment was not reproduced locally.",
+    "no_bypass": true
+  },
+  "raw_private_log_sha256": {
+    "site-smoke.log": "00980a2f3c067c09f7e561232bec9197ecaba810fff2b540dd570af5db01f60a",
+    "browser-install.log": "2c0e84e5819a41b9dd81cb617d438a9b15d7162efc339713e1f17c6afb90df4c",
+    "site-smoke-installed-chromium.log": "a7632a9d50b5ad9e1784f3b46a3157cfe2df12b0ed80a2a65ea0b5ef5f8e6958"
+  }
+}

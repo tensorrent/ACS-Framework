@@ -1,0 +1,49 @@
+{
+  "base_revision": "bd6ee7896a42e6ec2eec27232769ff3b07d0e3fd",
+  "baseline_integrity_exit": 1,
+  "review_integrity_exit": 1,
+  "same_preexisting_failures": true,
+  "failures": [
+    "manifest mismatch: papers/ACS_Deterministic_AI_Stack_PDR.tex",
+    "manifest mismatch: papers/Form_Function_and_Asymmetry.tex",
+    "manifest mismatch: papers/core_trilogy/Holographic_Spectral_Inversion.tex",
+    "manifest mismatch: papers/core_trilogy/Palatini_Gauge_Attractor.tex",
+    "manifest mismatch: papers/core_trilogy/Riemann_Spectral_Critical_Line.tex",
+    "manifest mismatch: papers/core_trilogy/Spectral_Witness_Refinement.tex",
+    "manifest mismatch: papers/updates/ACS_Action_Identifiability.tex",
+    "manifest mismatch: papers/updates/ACS_Condensate_Carrier_Boundary.tex"
+  ],
+  "protected_paper_tex_pdf_and_license_count": 98,
+  "protected_bytes_unchanged": true,
+  "navigation": {
+    "navigation_pages": 7,
+    "local_links": 226,
+    "external_links_not_fetched": 23,
+    "canonical_papers": 35,
+    "evidence_reports": 21,
+    "failures": []
+  },
+  "site_build": {
+    "assets": 5,
+    "external_links_not_fetched": 1,
+    "problems": [],
+    "passed": true
+  },
+  "corpus_minimal_input_rebuild_equal": true,
+  "remote_mutations": 0,
+  "browser_smoke": {
+    "status": "blocked before browser launch; not passed",
+    "default_runtime": {
+      "node": "24.22.3",
+      "playwright": "1.62.1",
+      "chromium_revision": "1234",
+      "reason": "Expected Chromium shell absent; official Playwright download returned HTTP 403 Site Unavailable."
+    },
+    "installed_chromium_arm": {
+      "exit": 1,
+      "reason": "/usr/bin/chromium launcher exists but its /usr/lib/chromium/chromium executable is missing."
+    },
+    "ci_versions": "Existing workflow pins Node 26.13.0 and Playwright 1.64.1; this exact CI environment was not reproduced locally.",
+    "no_bypass": true
+  }
+}

@@ -1,0 +1,9 @@
+kind,n,scenario,nodes,hits,misses,value
+grid,3,fresh,487,0,487,704006583
+grid,3,warm,487,487,0,704006583
+grid,3,overlap,487,95,392,761186905
+grid,3,changed-schema,487,0,487,761186905
+AP,48,fresh,1703,0,1703,18
+AP,48,warm,1703,1703,0,18
+AP,48,overlap,1703,1441,262,22
+AP,48,changed-schema,1703,0,1703,22

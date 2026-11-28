@@ -1,0 +1,30 @@
+test_balanced_inline_and_alias (test_corpus_index.CorpusTests.test_balanced_inline_and_alias) ... ok
+test_complete_counts_and_scope (test_corpus_index.CorpusTests.test_complete_counts_and_scope) ... ok
+test_determinism (test_corpus_index.CorpusTests.test_determinism) ... ok
+test_reject_unbalanced_and_traversal (test_corpus_index.CorpusTests.test_reject_unbalanced_and_traversal) ... ok
+test_ap_counts (test_dag_reuse.ReuseTests.test_ap_counts) ... ok
+test_arithmetic_and_elimination_order (test_dag_reuse.ReuseTests.test_arithmetic_and_elimination_order) ... ok
+test_corrupt_cache (test_dag_reuse.ReuseTests.test_corrupt_cache) ... ok
+test_descriptor_collision (test_dag_reuse.ReuseTests.test_descriptor_collision) ... ok
+test_exact_grids (test_dag_reuse.ReuseTests.test_exact_grids) ... ok
+test_rehashed_poison_is_not_proof (test_dag_reuse.ReuseTests.test_rehashed_poison_is_not_proof) ... ok
+test_reject_evidence_promotion (test_dag_reuse.ReuseTests.test_reject_evidence_promotion) ... ok
+test_same_value_is_not_same_contract (test_dag_reuse.ReuseTests.test_same_value_is_not_same_contract) ... ok
+test_warm_overlap_and_schema (test_dag_reuse.ReuseTests.test_warm_overlap_and_schema) ... ok
+test_full_cover (test_rational_riesz.RieszTests.test_full_cover) ... ok
+test_independent_numeric_diagnostics (test_rational_riesz.RieszTests.test_independent_numeric_diagnostics) ... ok
+test_missing_prime_power_fails (test_rational_riesz.RieszTests.test_missing_prime_power_fails) ... ok
+test_outward_rounding (test_rational_riesz.RieszTests.test_outward_rounding) ... ok
+test_claim_evidence_exists (test_review_controls.ReviewControls.test_claim_evidence_exists) ... ok
+test_figures_preserve_exact_margins (test_review_controls.ReviewControls.test_figures_preserve_exact_margins) ... ok
+test_invalid_window (test_review_controls.ReviewControls.test_invalid_window) ... ok
+test_no_vendor_text_in_index (test_review_controls.ReviewControls.test_no_vendor_text_in_index) ... ok
+test_nonintegral_leaf (test_review_controls.ReviewControls.test_nonintegral_leaf) ... ok
+test_reversed_subgrid_interval (test_review_controls.ReviewControls.test_reversed_subgrid_interval) ... ok
+test_table_matches_recorded_runs (test_review_controls.ReviewControls.test_table_matches_recorded_runs) ... ok
+test_withdrawal_scope (test_review_controls.ReviewControls.test_withdrawal_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.621s
+
+OK

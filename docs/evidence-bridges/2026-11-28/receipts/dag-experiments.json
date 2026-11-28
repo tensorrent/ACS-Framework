@@ -1,0 +1,818 @@
+{
+  "scope": "Finite exact numeric evaluation, not proof verification or asymptotic complexity",
+  "grid_edge_alphabet": 2,
+  "rows": [
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 0,
+      "scenario": "fresh",
+      "value": 4403,
+      "value_sha256": "64405ee1d117aafaa886aff7694832950f1aaf79f62fb9843d5ee4504b3c5362",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "a6d5de63b92cb206b771c183b658c1b96737c5bfb80b30d72940caa7c32f6bd7",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 0,
+      "scenario": "warm",
+      "value": 4403,
+      "value_sha256": "64405ee1d117aafaa886aff7694832950f1aaf79f62fb9843d5ee4504b3c5362",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 47,
+      "misses": 0,
+      "root": "a6d5de63b92cb206b771c183b658c1b96737c5bfb80b30d72940caa7c32f6bd7",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 0,
+      "scenario": "overlap",
+      "value": 4653,
+      "value_sha256": "9669cd41358f14175a8953c5475b9c48b75916464e4cb93e8f93b1952abd09ce",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 27,
+      "misses": 20,
+      "root": "830efe660695c4231853ecedc4fd00b791d22f9e1073afb76275ddbd39d17af6",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 0,
+      "scenario": "changed-schema",
+      "value": 4653,
+      "value_sha256": "9669cd41358f14175a8953c5475b9c48b75916464e4cb93e8f93b1952abd09ce",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "694f7da47c350f437b3616877a9d6648b482a78ff2420d02ce74e24a24870555",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 1,
+      "scenario": "fresh",
+      "value": 2166,
+      "value_sha256": "7bccba2d3a3f262c49961b3c63e8128240c44670acf206827a0a949da356eb6d",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "d4539fcb1904538cdd99593e2fcdb88b22434deaec0c13998d12df821465a4df",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 1,
+      "scenario": "warm",
+      "value": 2166,
+      "value_sha256": "7bccba2d3a3f262c49961b3c63e8128240c44670acf206827a0a949da356eb6d",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 47,
+      "misses": 0,
+      "root": "d4539fcb1904538cdd99593e2fcdb88b22434deaec0c13998d12df821465a4df",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 1,
+      "scenario": "overlap",
+      "value": 2265,
+      "value_sha256": "10fc5d072454fbc12fce89009daa7a3fa271782b332f91f9b207a4704107b61f",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 27,
+      "misses": 20,
+      "root": "f24023df55c493fab93b68c5fd713a9cab8234fc8ae6d9ed7c0e66c7ea45b1ae",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 1,
+      "scenario": "changed-schema",
+      "value": 2265,
+      "value_sha256": "10fc5d072454fbc12fce89009daa7a3fa271782b332f91f9b207a4704107b61f",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "78bfebaeead6693b0e0925a3ee6d74883bf05d5c176b06c4087e3de0e12334b8",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 7,
+      "scenario": "fresh",
+      "value": 4403,
+      "value_sha256": "64405ee1d117aafaa886aff7694832950f1aaf79f62fb9843d5ee4504b3c5362",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "a6d5de63b92cb206b771c183b658c1b96737c5bfb80b30d72940caa7c32f6bd7",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 7,
+      "scenario": "warm",
+      "value": 4403,
+      "value_sha256": "64405ee1d117aafaa886aff7694832950f1aaf79f62fb9843d5ee4504b3c5362",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 47,
+      "misses": 0,
+      "root": "a6d5de63b92cb206b771c183b658c1b96737c5bfb80b30d72940caa7c32f6bd7",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 7,
+      "scenario": "overlap",
+      "value": 4653,
+      "value_sha256": "9669cd41358f14175a8953c5475b9c48b75916464e4cb93e8f93b1952abd09ce",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 27,
+      "misses": 20,
+      "root": "830efe660695c4231853ecedc4fd00b791d22f9e1073afb76275ddbd39d17af6",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 7,
+      "scenario": "changed-schema",
+      "value": 4653,
+      "value_sha256": "9669cd41358f14175a8953c5475b9c48b75916464e4cb93e8f93b1952abd09ce",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "694f7da47c350f437b3616877a9d6648b482a78ff2420d02ce74e24a24870555",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 19,
+      "scenario": "fresh",
+      "value": 2416,
+      "value_sha256": "0edcd7f37d75330b1d55b3353fecdd73dcb60796669ba7f1a45c0985874d883f",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "3eb89c1595b0155b68073bd6dc7b63295ff6d101bd0f7560f06f195e4c5fc6a7",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 19,
+      "scenario": "warm",
+      "value": 2416,
+      "value_sha256": "0edcd7f37d75330b1d55b3353fecdd73dcb60796669ba7f1a45c0985874d883f",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 47,
+      "misses": 0,
+      "root": "3eb89c1595b0155b68073bd6dc7b63295ff6d101bd0f7560f06f195e4c5fc6a7",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 19,
+      "scenario": "overlap",
+      "value": 2578,
+      "value_sha256": "b1ac3a14adbfd6d9c4c4641a18c04de2b5370726980041058edfa926a49a9fb5",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 27,
+      "misses": 20,
+      "root": "8dfe230fccebbf92c4417c69029a0e665173bdcce0db36e3338745716c61a3cb",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 2,
+      "seed": 19,
+      "scenario": "changed-schema",
+      "value": 2578,
+      "value_sha256": "b1ac3a14adbfd6d9c4c4641a18c04de2b5370726980041058edfa926a49a9fb5",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 47,
+      "hits": 0,
+      "misses": 47,
+      "root": "71f5a84a634f2e90ffdee35e1814e874390c9168443eb661f43708e5c4272b48",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 0,
+      "scenario": "fresh",
+      "value": 704006583,
+      "value_sha256": "491dcfd97f78ef91c6767bf8eb34209fa7a6153f758bb5ce62592435423517d0",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "14ca0eefca3e5a00fc3f873e6d5df8671b5194fb04f209193291b511617a7a48",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 0,
+      "scenario": "warm",
+      "value": 704006583,
+      "value_sha256": "491dcfd97f78ef91c6767bf8eb34209fa7a6153f758bb5ce62592435423517d0",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 487,
+      "misses": 0,
+      "root": "14ca0eefca3e5a00fc3f873e6d5df8671b5194fb04f209193291b511617a7a48",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 0,
+      "scenario": "overlap",
+      "value": 761186905,
+      "value_sha256": "91d9ba9a7beddd16cfa884202c3e1e4d26eb4183c89e0192ef4e9369200e2955",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 95,
+      "misses": 392,
+      "root": "107e548e6d0fd31558d02960c644852255d7c21262592faec70b0d7ec0524230",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 0,
+      "scenario": "changed-schema",
+      "value": 761186905,
+      "value_sha256": "91d9ba9a7beddd16cfa884202c3e1e4d26eb4183c89e0192ef4e9369200e2955",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "ddbd1d19c023c6f6b28c7c0f5181a0b55a504bdbe908a6dda7070034b539eeb4",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 1,
+      "scenario": "fresh",
+      "value": 657696002,
+      "value_sha256": "dcb8371b40802f692abd171523a7e46fabc9968277cd6ff42deaa09e6b9683a4",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "9b04820de98ad63714bde3645bf49a5a577d2fe823740460841b4dd5b008cb60",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 1,
+      "scenario": "warm",
+      "value": 657696002,
+      "value_sha256": "dcb8371b40802f692abd171523a7e46fabc9968277cd6ff42deaa09e6b9683a4",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 487,
+      "misses": 0,
+      "root": "9b04820de98ad63714bde3645bf49a5a577d2fe823740460841b4dd5b008cb60",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 1,
+      "scenario": "overlap",
+      "value": 696007371,
+      "value_sha256": "3f32e33cfc54e69737bd3d32a77de8ba240e7ca25d71a0ae0c4416059f8ad618",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 95,
+      "misses": 392,
+      "root": "67cd13a3c144143ce28c8f88bccf40a47a8c506ec46d15d1a6bc97ab61e9975d",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 1,
+      "scenario": "changed-schema",
+      "value": 696007371,
+      "value_sha256": "3f32e33cfc54e69737bd3d32a77de8ba240e7ca25d71a0ae0c4416059f8ad618",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "3833eb72c62c4e2506d6d54ecef613aeaccd52ec464a1ed157d287e0a170a1b2",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 7,
+      "scenario": "fresh",
+      "value": 704006583,
+      "value_sha256": "491dcfd97f78ef91c6767bf8eb34209fa7a6153f758bb5ce62592435423517d0",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "14ca0eefca3e5a00fc3f873e6d5df8671b5194fb04f209193291b511617a7a48",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 7,
+      "scenario": "warm",
+      "value": 704006583,
+      "value_sha256": "491dcfd97f78ef91c6767bf8eb34209fa7a6153f758bb5ce62592435423517d0",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 487,
+      "misses": 0,
+      "root": "14ca0eefca3e5a00fc3f873e6d5df8671b5194fb04f209193291b511617a7a48",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 7,
+      "scenario": "overlap",
+      "value": 761186905,
+      "value_sha256": "91d9ba9a7beddd16cfa884202c3e1e4d26eb4183c89e0192ef4e9369200e2955",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 95,
+      "misses": 392,
+      "root": "107e548e6d0fd31558d02960c644852255d7c21262592faec70b0d7ec0524230",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 7,
+      "scenario": "changed-schema",
+      "value": 761186905,
+      "value_sha256": "91d9ba9a7beddd16cfa884202c3e1e4d26eb4183c89e0192ef4e9369200e2955",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "ddbd1d19c023c6f6b28c7c0f5181a0b55a504bdbe908a6dda7070034b539eeb4",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 19,
+      "scenario": "fresh",
+      "value": 1031544344,
+      "value_sha256": "28e8d1b333efed4a34ca90e03f138d2891f0622b2840b811172988fcf97959cf",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "3fdebdf437617285e292de65e948c6ae90a1a0c6e56e5c9a5b4e01ba66b0ba70",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 19,
+      "scenario": "warm",
+      "value": 1031544344,
+      "value_sha256": "28e8d1b333efed4a34ca90e03f138d2891f0622b2840b811172988fcf97959cf",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 487,
+      "misses": 0,
+      "root": "3fdebdf437617285e292de65e948c6ae90a1a0c6e56e5c9a5b4e01ba66b0ba70",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 19,
+      "scenario": "overlap",
+      "value": 1100948131,
+      "value_sha256": "6d7edb65d177a3b3eea9f8c66a95a6028eaab9cbe0418f3e2714e57843d55718",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 95,
+      "misses": 392,
+      "root": "c85a0171857a0dcc3e48ffd29d6a3782c62ea29da91bbf6b44050e92006fb880",
+      "context": [
+        "ordered-binary-edge-tables-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "grid",
+      "n": 3,
+      "seed": 19,
+      "scenario": "changed-schema",
+      "value": 1100948131,
+      "value_sha256": "6d7edb65d177a3b3eea9f8c66a95a6028eaab9cbe0418f3e2714e57843d55718",
+      "oracle": "direct exhaustive edge labels",
+      "oracle_equal": true,
+      "nodes": 487,
+      "hits": 0,
+      "misses": 487,
+      "root": "a3b7ebe98803733c38fc0d9eb1674d7c00e6d46de2821774f1682a09c24cccd2",
+      "context": [
+        "ordered-binary-edge-tables-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 12,
+      "scenario": "fresh",
+      "value": 0,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 101,
+      "hits": 0,
+      "misses": 101,
+      "root": "6de8f41bf2813f9c1b4c8f997292b6c176cf6bbd2dd618fe98b42a2aeb936881",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 12,
+      "scenario": "warm",
+      "value": 0,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 101,
+      "hits": 101,
+      "misses": 0,
+      "root": "6de8f41bf2813f9c1b4c8f997292b6c176cf6bbd2dd618fe98b42a2aeb936881",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 12,
+      "scenario": "overlap",
+      "value": 0,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 101,
+      "hits": 62,
+      "misses": 39,
+      "root": "d0d655c4e3975bb7e81d16790314e46aaa93e57ac64af459099f0d31cb17e378",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 12,
+      "scenario": "changed-schema",
+      "value": 0,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 101,
+      "hits": 0,
+      "misses": 101,
+      "root": "ae562d51904046e29e423a0b1532b93b85c8d8572f1a9e0e1fca751b16504ffc",
+      "context": [
+        "integer-AP-positive-step-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 24,
+      "scenario": "fresh",
+      "value": 3,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 419,
+      "hits": 0,
+      "misses": 419,
+      "root": "514b9b0a0cb91a0dcb39091323fb3a5b9fee37bb1c6a1af2e1655cc94d29726a",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 24,
+      "scenario": "warm",
+      "value": 3,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 419,
+      "hits": 419,
+      "misses": 0,
+      "root": "514b9b0a0cb91a0dcb39091323fb3a5b9fee37bb1c6a1af2e1655cc94d29726a",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 24,
+      "scenario": "overlap",
+      "value": 3,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 419,
+      "hits": 314,
+      "misses": 105,
+      "root": "774b822e7a3d48d2e9b06e83246a817b14f22dddc9775c83e153630d962f1e90",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 24,
+      "scenario": "changed-schema",
+      "value": 3,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 419,
+      "hits": 0,
+      "misses": 419,
+      "root": "89cc8841c663e6c7dfafa2216139c6f934e82809e8f04b762a648b597a213118",
+      "context": [
+        "integer-AP-positive-step-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 48,
+      "scenario": "fresh",
+      "value": 18,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 1703,
+      "hits": 0,
+      "misses": 1703,
+      "root": "9a1052edcd5c2986df72517688d19012838448009f8ceecb4636fb2aee23b908",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 48,
+      "scenario": "warm",
+      "value": 18,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 1703,
+      "hits": 1703,
+      "misses": 0,
+      "root": "9a1052edcd5c2986df72517688d19012838448009f8ceecb4636fb2aee23b908",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 48,
+      "scenario": "overlap",
+      "value": 22,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 1703,
+      "hits": 1441,
+      "misses": 262,
+      "root": "35b9182ad8fe81a374c61a711dec1da02750b87e412707fa524fadb0527979c0",
+      "context": [
+        "integer-AP-positive-step-v1",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    },
+    {
+      "kind": "AP",
+      "n": 48,
+      "scenario": "changed-schema",
+      "value": 22,
+      "oracle": "independent combinations",
+      "oracle_equal": true,
+      "nodes": 1703,
+      "hits": 0,
+      "misses": 1703,
+      "root": "68aa8ab7950a7015c3581eb45273e2ea8a985b6d4aeb0ffd6f08e3d002137c5c",
+      "context": [
+        "integer-AP-positive-step-v2",
+        "integer-v1",
+        "exact-fixture-v1"
+      ]
+    }
+  ]
+}

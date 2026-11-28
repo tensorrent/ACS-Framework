@@ -953,3 +953,9 @@ code, pre, .mono {
   max-width: 100%;
   margin: 0.4rem 0 !important;
 }
+
+/* Receipt-driven figures for the dated review; vector plots keep explicit white contrast. */
+.evidence-figure-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1.5rem;margin-top:1.5rem;}
+.evidence-figure-grid figure {margin:0;min-width:0;}
+.evidence-figure-grid img {display:block;width:100%;height:auto;background:white;border-radius:8px;}
+.evidence-figure-grid figcaption {margin:.8rem 0;line-height:1.5;}

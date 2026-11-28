@@ -88,3 +88,7 @@ The author navigates dyslexia and ADHD. To bridge the friction of traditional li
 The author interacted with this multi-model ensemble primarily through **voice-to-text / speech interfaces** for conversational intake of literature, real-time transcription, and iterative formulation of his own ideas. Crucially, the models were deployed in structured adversarial combination, cross-examining each other's derivations, code implementations, and mathematical proofs. All conceptual origins reside exclusively with the human author; the AI ensemble acted strictly as a cognitive prosthesis, transcription engine, and verification harness.
 
 Authorship and [paper licensing](LICENSE-PAPERS.md) remain unchanged.
+
+## Reviewed evidence extension — 28 November 2026
+
+[Centered Riesz bounds, finite reuse, and metadata review](../docs/evidence-bridges/2026-11-28/README.md). A separately noticed review draft with bounded computations and source traceability; the canonical manuscripts and existing licenses are unchanged.

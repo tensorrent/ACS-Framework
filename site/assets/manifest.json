@@ -17,6 +17,18 @@
       "output": "critical-seam.svg",
       "generator": "blender/generate_scene_assets.py",
       "sha256": "cf51186a647ea20dc99826c9c60ee98630416540299cb7370cece6464fee95ee"
+    },
+    {
+      "id": "reviewed-evidence-riesz-margins",
+      "output": "evidence-bridges/riesz-margins.svg",
+      "generator": "../docs/evidence-bridges/2026-11-28/code/make_figures.py",
+      "sha256": "58d914ef3ebfa84b334107655298c8661553406fb8b7b020d54bd4d16d4c8b76"
+    },
+    {
+      "id": "reviewed-evidence-reuse-counts",
+      "output": "evidence-bridges/reuse-counts.svg",
+      "generator": "../docs/evidence-bridges/2026-11-28/code/make_figures.py",
+      "sha256": "7b6eb8d9aabb95bc5a91b3d7cd67a2590254db9cee062dab1869d11fb71127d4"
     }
   ]
 }

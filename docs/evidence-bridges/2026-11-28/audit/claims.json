@@ -1,0 +1,138 @@
+[
+  {
+    "id": "explicit",
+    "anchor": "prop:explicit",
+    "premises": "Classical zeta continuation, functional equation, zero-avoiding contour/log-derivative estimates, N(T)=O(T log T). Distinct locations weighted once by multiplicity.",
+    "verification": "Analytic derivation; not a formal proof-assistant result.",
+    "citations": [
+      "dlmf-zeros",
+      "acs-riesz"
+    ],
+    "evidence": [
+      "manuscript/evidence_bridges.tex"
+    ],
+    "limit": "Contour argument relies on classical analytic inputs, not the finite tests."
+  },
+  {
+    "id": "conditional-bound",
+    "anchor": "thm:riesz",
+    "premises": "RH plus explicit formula. Positive cosine weights sum to B at zero.",
+    "verification": "Proof in manuscript; exact tail supremum attained at u=0.",
+    "citations": [
+      "dlmf-zeros"
+    ],
+    "evidence": [
+      "manuscript/evidence_bridges.tex"
+    ],
+    "limit": "No unconditional all-scale bound or positivity of F."
+  },
+  {
+    "id": "converse",
+    "anchor": "prop:converse",
+    "premises": "Same analytic framework; two-sided bounded F on all nonnegative u.",
+    "verification": "Laplace-transform pole obstruction derived in manuscript.",
+    "citations": [
+      "acs-riesz"
+    ],
+    "evidence": [
+      "manuscript/evidence_bridges.tex"
+    ],
+    "limit": "A finite interval cannot satisfy the all-scale premise."
+  },
+  {
+    "id": "rational-window",
+    "anchor": "thm:finite",
+    "premises": "Correct rational/integer execution and stated log, sqrt, pi, digamma enclosures; analytic concavity/near-one arguments.",
+    "verification": "Exact signs and continuous cover on [1,100].",
+    "citations": [
+      "dlmf-gamma"
+    ],
+    "evidence": [
+      "code/rational_riesz.py",
+      "tests/test_rational_riesz.py",
+      "receipts/rational-riesz.json",
+      "code/independent_audit.py",
+      "receipts/independent-audit.json"
+    ],
+    "limit": "Omitting Lambda(4) fails on (3,5). Independent 792-point diagnostics do not prove continuity."
+  },
+  {
+    "id": "historical-window",
+    "anchor": "historical checker paragraph",
+    "premises": "Unchanged mpmath.iv implementation at 35 digits; different numerical trust base.",
+    "verification": "Actual rerun on [2,100000], separate from new rational certificate.",
+    "citations": [
+      "acs-riesz-check"
+    ],
+    "evidence": [
+      "receipts/historical-riesz-rerun.json"
+    ],
+    "limit": "Not a rational certification of the wider domain; historical source not duplicated."
+  },
+  {
+    "id": "reuse",
+    "anchor": "thm:reuse",
+    "premises": "Finite acyclic deterministic DAG, complete context, descriptor collision checks, coherent initial cache.",
+    "verification": "Induction plus exact set-difference count of arithmetic misses.",
+    "citations": [
+      "build-systems"
+    ],
+    "evidence": [
+      "code/dag_reuse.py",
+      "tests/test_dag_reuse.py",
+      "receipts/dag-experiments.json"
+    ],
+    "limit": "Rehashed semantic poison can pass hash consistency and disagree with fresh oracle. Metadata traversal remains."
+  },
+  {
+    "id": "external-models",
+    "anchor": "Section II",
+    "premises": "Pinned external manuscripts/statement files; differing arithmetic/border conventions.",
+    "verification": "Attributed source scope only; no local proof replay.",
+    "citations": [
+      "oai-grid",
+      "oai-models",
+      "oai-scope",
+      "oai-ap",
+      "oai-ap-scope",
+      "anthropic",
+      "anthropic-statement",
+      "alpoge",
+      "sutherland",
+      "sutherland-short"
+    ],
+    "evidence": [
+      "audit/source-traceability.json"
+    ],
+    "limit": "No common RH/complexity theorem or local Lean/comparator pass."
+  },
+  {
+    "id": "corpus",
+    "anchor": "scoped corpus integration",
+    "premises": "Exact pinned maps, formalization catalogs and PDF-tree path inventories.",
+    "verification": "721/730 map paths, 373/375 headings, 778/788 tree PDFs; three withdrawal notices.",
+    "citations": [
+      "oai-corpus"
+    ],
+    "evidence": [
+      "code/corpus_index.py",
+      "tests/test_corpus_index.py",
+      "corpus/summary.json",
+      "corpus/withdrawals.json"
+    ],
+    "limit": "Unreviewed means unreviewed; catalog membership is not proof acceptance. 751 is not reproduced."
+  },
+  {
+    "id": "filter",
+    "anchor": "Section VII-A",
+    "premises": "Chosen synthetic model, carriers, parameters, zero-table assumptions and tail estimate in historical source.",
+    "verification": "Documentation/source inspection only.",
+    "citations": [
+      "acs-filter"
+    ],
+    "evidence": [
+      "audit/source-traceability.json"
+    ],
+    "limit": "No fresh full infinite-filter replay, no global zero-free conclusion."
+  }
+]

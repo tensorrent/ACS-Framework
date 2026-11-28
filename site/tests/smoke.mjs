@@ -44,7 +44,7 @@ const server = createServer(async (req, res) => {
 await new Promise(r => server.once('listening', r));
 const origin = `http://127.0.0.1:${server.address().port}`;
 
-const browser = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] });
+const browser = await chromium.launch({ ...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE } : {}), args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] });
 const problems = [];
 await mkdir(shots, { recursive: true });
 for (const page of (await pages(root)).filter(p => !p.startsWith('visualizations/'))) {
@@ -69,6 +69,18 @@ for (const page of (await pages(root)).filter(p => !p.startsWith('visualizations
       }));
       if (state.overflow > 1) problems.push(`${tag}: page scrolls sideways by ${state.overflow}px`);
       for (const s of state.scenes) if (!s.ok) problems.push(`${tag}: scene ${s.id} state ${s.state}`);
+      if (await tab.locator('#reviewed-evidence').count()) {
+        const review = tab.locator('#reviewed-evidence');
+        if (await review.locator('figure img').count() !== 2) problems.push(`${tag}: reviewed figure count`);
+        for (const link of await review.locator('a').evaluateAll(xs => xs.map(x => x.href))) {
+          if (!link.startsWith(origin)) { problems.push(`${tag}: unexpected external review link`); continue; }
+          const response = await tab.request.get(link);
+          if (!response.ok()) problems.push(`${tag}: review link ${response.status()} ${link.slice(origin.length)}`);
+        }
+        await review.scrollIntoViewIfNeeded();
+        await review.screenshot({ path: join(shots, `review-${view.name}-${scheme}.png`) });
+        await tab.evaluate(() => window.scrollTo(0, 0));
+      }
       await tab.screenshot({ path: join(shots, `${page.replace(/[/.]/g, '_')}-${view.name}-${scheme}.png`), fullPage: false });
       await context.close();
     }
@@ -76,5 +88,5 @@ for (const page of (await pages(root)).filter(p => !p.startsWith('visualizations
 }
 await browser.close();
 server.close();
-console.log(JSON.stringify({ pages: (await pages(root)).length, problems }, null, 2));
+console.log(JSON.stringify({ browserVersion: browser.version(), executableOverride: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE ?? null, pages: (await pages(root)).length, problems }, null, 2));
 process.exit(problems.length ? 1 : 0);

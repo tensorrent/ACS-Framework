@@ -1,0 +1,161 @@
+{
+  "sources": [
+    {
+      "file": "openai-grid-intro.tex",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/build/intro.tex",
+      "sha256": "45f083163cb07ab76cb3afdba012ed61db4057b91d90cfc6d999d1a01957ad06",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "openai-grid-models.tex",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/build/models.tex",
+      "sha256": "f3db30ee060cb4b0f38e12c9d11fa1d52eaaa0c4dd19784ae7158f47792acd4f",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "openai-grid-grid.tex",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/build/grid.tex",
+      "sha256": "7b3373ca030fef7a14f2240df36f86532f6cf52ade50d3fcf204129268fa4bd3",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "openai-ap-main.tex",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/main.tex",
+      "sha256": "c9961320845d9c2c62e1385954ede23c7a76b3efb09d33333299d0b3eb8ac481",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "anthropic-license.txt",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "anthropic-notice.txt",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp/NOTICE",
+      "sha256": "42b2fe65085baead3d52c97df1d951f82b3d6d7e14e2ac42692b37f31b236fd2",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "anthropic-readme.md",
+      "url": "https://api.github.com/repos/anthropics/formal-math/contents/vp-vnp/README.md?ref=db8472ee0fe3ebea21765160a6e3a04f5eaba4c5",
+      "sha256": "25ae4c61e91fa1e04cedeecf2ea41a3d5c134d56462d5aa959534d5248c7965a",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "anthropic-statement.lean",
+      "url": "https://api.github.com/repos/anthropics/formal-math/contents/vp-vnp/Statement.lean?ref=db8472ee0fe3ebea21765160a6e3a04f5eaba4c5",
+      "sha256": "f090345dafa13c7629ff0c0737bb1c2fe5d60e8b2d08372281cbb2e65b506ffd",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "anthropic-paper.pdf",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp/paper.pdf",
+      "sha256": "882f5eefb1e067cc8c99ddfe660c10d1d67f9fcee7b69364bd0bab06c0c1f97c",
+      "retrieved_utc": "2026-11-27T20:23:38.573889+00:00",
+      "body_in_public_package": false
+    },
+    {
+      "file": "alpoge-remark.pdf",
+      "url": "https://alpo.ge/remark.pdf",
+      "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d",
+      "retrieved_utc": "2026-11-27T20:23:39.082922+00:00",
+      "body_in_public_package": false
+    },
+    {
+      "file": "sutherland-grh.html",
+      "url": "https://math.mit.edu/~drew/grh/",
+      "sha256": "c77830e01e90c059f2b7f7919a328d647720c51db886cd89e3bddfc2110d1d69",
+      "retrieved_utc": "2026-11-27T20:23:38.596258+00:00",
+      "body_in_public_package": false
+    },
+    {
+      "file": "sutherland-shortgrh.html",
+      "url": "https://math.mit.edu/~drew/shortgrh/",
+      "sha256": "b19fb2febcf84f1cf0edfaf1981f0c13398f3affadea00f72c0c98a8c93e08d9",
+      "retrieved_utc": "2026-11-27T20:23:42.156680+00:00",
+      "body_in_public_package": false
+    },
+    {
+      "file": "copyright-circ33.pdf",
+      "url": "https://www.copyright.gov/circs/circ33.pdf",
+      "sha256": "4abb8e07b87a560612f11839fabe7c066afeffc8bdb8816c755f7e47fa07dbf2",
+      "retrieved_utc": "2026-11-27T20:23:41.606624+00:00",
+      "body_in_public_package": false
+    },
+    {
+      "file": "openai-lean-scope-003.md",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/003.md",
+      "sha256": "41e52ed718260e6feb1db218f8e97287e703cb63c6f16e6c36f5563e6e2395ce",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "openai-lean-scope-159.md",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/159.md",
+      "sha256": "747337764c8eddc074ba0400f11389a4678a38c63c4c608ccec72c347f1f2ab5",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "openai-lean-scope-376.md",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/376.md",
+      "sha256": "364be27f3ccd8f7b09e2ae9ab18ffcb5c5ad26665d44711abea51d2cd7b51bcc",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "openai-lean-scope-379.md",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+      "sha256": "46db2c1905f4687a732cba2eb11f50777fb5b64aefc99b9f5a3b4824cb7e1a8c",
+      "snapshot_evidenced_date": "2026-11-27",
+      "body_in_public_package": false
+    },
+    {
+      "file": "docs/frontier/2026-11-22-paper-b-followup/ACS_RIESZ_CLOSEOUT_2026-11-22.md",
+      "source_revision": "5e63f92db0fb0642899692d057509ca6698fbb45",
+      "sha256": "5976e93614ee66e3b344449b6e6a411d0cb6b57b3e7bec3ad2907fdad0ebcd8a",
+      "reviewed_date": "2026-11-28",
+      "public_link": null,
+      "status": "local comparison source; not republished",
+      "body_in_public_package": false
+    },
+    {
+      "file": "docs/frontier/2026-11-22-paper-b-followup/check_riesz_finite_window.py",
+      "source_revision": "5e63f92db0fb0642899692d057509ca6698fbb45",
+      "sha256": "84042842b72cd1844a064cd30742732e2d8746e1e09408a48ba7e9246ea61e5d",
+      "reviewed_date": "2026-11-28",
+      "public_link": null,
+      "status": "local comparison source; not republished",
+      "body_in_public_package": false
+    },
+    {
+      "file": "code/sparse_spectral_20261121/README.md",
+      "source_revision": "5e63f92db0fb0642899692d057509ca6698fbb45",
+      "sha256": "e77d91cdb7d992b9fca76ba48156a7ed6c9cf291a2f095dbdfbac1a76e970c9f",
+      "reviewed_date": "2026-11-28",
+      "public_link": null,
+      "status": "local comparison source; not republished",
+      "body_in_public_package": false
+    },
+    {
+      "file": "code/sparse_spectral_20261121/original/tuned_neighborhood_iv.py",
+      "source_revision": "5e63f92db0fb0642899692d057509ca6698fbb45",
+      "sha256": "55e41b3f88cb3639057fa680f0366183b3b98df01fbbc3fc690054138ad998e9",
+      "reviewed_date": "2026-11-28",
+      "public_link": null,
+      "status": "local comparison source; not republished",
+      "body_in_public_package": false
+    }
+  ],
+  "source_access": "Preserved hash-verified snapshots inspected; live upstream head checked separately. No external proof replay.",
+  "build_systems_reference_verified": "Microsoft Research official final PDF, 29 pages, Article 79, PACMPL 2 ICFP, 2018, DOI 10.1145/3236774."
+}

@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0-review",
+  "status": "local review draft; no deposit or publication",
+  "title": "Scoped Evidence and Reusable Computation: Centered Riesz Bounds, Finite Tensor Contractions, and Auditable Mathematical Corpora",
+  "abstract": "Mathematical releases combine manuscripts, formal statements, proof artifacts, and execution records whose evidential scopes differ. We examine connections between a centered Riesz expression in the Asymmetric Codependent Systems research program and finite sum-product computations associated with grid tensors and arithmetic progressions. We reconstruct the explicit formula and its sharp bound conditional on the Riemann hypothesis. An exact rational interval implementation certifies the arithmetic inequality from one through one hundred, including the endpoint and a continuous near-endpoint cover, without zero data or that hypothesis. A finite content-keyed reuse invariant identifies the assumptions under which cached subgraphs agree with fresh evaluation. Small integer-grid and progression examples agree with independent enumeration; changed-schema and poisoned-cache controls expose the limits of reuse. A second audit checks symbolic derivatives, independently factored prime-power coverage, and high-precision numerical diagnostics. These calculations establish neither asymptotic circuit lower bounds nor proof-checker acceptance. Separately attributed external statements, a versioned metadata index with explicit withdrawal notices, and claim-level provenance keep mathematical assumptions distinct from finite evidence. The contribution extends an existing verification record and provides reproducible review controls; it is not a new proof of the Riemann hypothesis or a priority claim for general memoization.",
+  "authors": [
+    {
+      "given_name": "Bradley",
+      "family_name": "Wallace",
+      "confirmation": "final authorship/contribution confirmation pending"
+    }
+  ],
+  "review_date": "2026-11-28",
+  "first_publication_date": null,
+  "doi": null,
+  "orcid": null,
+  "manuscript_deposit": {
+    "status": "separate prospective decision",
+    "venue": null,
+    "agreement_executed": false
+  },
+  "evidence_code_deposit": {
+    "status": "draft only",
+    "platform": "not submitted",
+    "license": "artifact-specific requested policy; no executed grant"
+  },
+  "rights": "RIGHTS.md; per-file flags in release-manifest.json; third-party terms preserved"
+}

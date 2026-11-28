@@ -1,0 +1,15 @@
+# Reviewed Paper B companion: centered Riesz scope and endpoint extension
+
+See [artifact-specific use policy](../RIGHTS.md). This newly authored companion is not covered by a default ACS/SIP grant. The archived Paper B manuscripts and prior licenses are unchanged.
+
+Applies to `papers/core_trilogy/Riemann_Spectral_Critical_Line.tex`, the Paper B follow-up at `docs/frontier/2026-11-22-paper-b-followup/`, and the sparse-spectral study. The [full reviewed manuscript](../manuscript/evidence_bridges.tex) gives the proofs and computational assumptions; [rational certificate](../receipts/rational-riesz.json) and [tests](../tests/test_rational_riesz.py) give executable checks.
+
+The arithmetic ramp is `P(x)=sum_(n<=x) Lambda(n)(x/n-1)` and includes every prime power. With the exact main term, trivial-zero correction and `x^(-1/2)` centering, `F(0)=B=2+gamma-log(4*pi)`. Under RH, pairing nontrivial zeros gives positive cosine weights `2m/(1/4+gamma^2)` with total mass B, hence `|F(u)|<=B` for every nonnegative u. Equality is attained at zero. Positivity of weights does not imply positivity of F. Removing RH removes the positive-cosine conclusion. Absolute tail control uses the quadratic denominator; it does not transfer to an unsmoothed reciprocal-zero series.
+
+The new independently implemented rational interval certificate covers the continuous x interval `[1,100]`. At x=1 the bound is an identity. The interval `(1,65/64]` uses a derivative upper bound for H and an explicit lower bound for K. There are 128 direct interval cells up to x=2 and 35 concavity-controlled prime-power gaps up to 100. Exact rational outward enclosures, not point sampling, establish their signs. Omitting Lambda(4) makes the certificate fail on the gap from 3 to 5, a direct falsifier of the mistaken primes-without-powers interpretation.
+
+The unchanged earlier mpmath interval entry point is separately rerun on `[2,100000]`, with 9700 certified tangent pieces and no subdivisions. Joining the domains extends that evidence to `[1,100000]` using two implementations on different subdomains; only `[1,100]` has the new independent rational certificate. Neither finite interval proves an all-scale premise. The full paper proves separately why all-scale boundedness would exclude off-line zeros.
+
+The infinite-filter neighborhood uses a different kernel, synthetic perturbation model, specified carrier ranges and analytic tail bounds. It does not establish the prime-power interval inequality or an all-scale RH criterion. Old collision witnesses must be classified against the count caps used when generated; a later tighter class can exclude them without invalidating the original coarse-class counterexample. Reviewed background notes were unavailable; this scope is based on tracked source documentation, not a fresh full filter replay.
+
+The external Alpöge/GRH artifact has independently reported verification at the pinned Sutherland snapshots. That external outcome is attributed to those checks, not to this finite interval experiment. The OpenAI family 003 seven-eighths half-plane statement is weaker than RH and cannot alone supply the conditional cosine premise.

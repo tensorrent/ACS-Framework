@@ -13,7 +13,7 @@ Public review draft. All rights reserved in the newly authored material, subject
 
 ## Release and permission workflow
 
-The author has authorized a proposed public ACS review package, superseding earlier access-by-request visibility for this version only. This agent prepares files locally; the root reviewer must inspect the exact payload before any remote write. No submission, merge, or deployment is authorized here. Requests for licensed use must identify requester, purpose, files, scope, duration and applicable terms. Representative authority requires written evidence. Changed scope or additional permissions require separate approval. No earlier private archive or unrelated SIP grant is changed.
+The author has authorized public visibility for this ACS review version. That visibility decision does not change the terms of prior versions and is not permission for journal submission or reuse. Requests for licensed use must identify requester, purpose, files, scope, duration and applicable terms. Representative authority requires written evidence. Changed scope or additional permissions require separate approval. No earlier private archive or unrelated SIP grant is changed.
 
 ## Legal scope and source traceability
 

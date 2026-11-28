@@ -3,17 +3,17 @@ e8b5056f990d420801f56c99b2dc9b3382be958e193fe53da7ebcdcb0a6be44e  docs/README.md
 6766f57df7ad8bcc183cc335fc41c1d78c31c27c8f95b297e5df481f568cf3f3  docs/evidence-bridges/2026-11-28/CITATION.cff
 c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4  docs/evidence-bridges/2026-11-28/OPENAI-APACHE-2.0.txt
 62e2012007ae9d9226faaff06c9400828bdbfee48f91257607a71c0ccb6fe6ef  docs/evidence-bridges/2026-11-28/README.md
-b0c2dafd85831606823a2014785bf21fe7a09451976dc04f620bfc9c963154c1  docs/evidence-bridges/2026-11-28/RIGHTS.md
+c52d46adbae873758ee1eccc66b9b628b145f97adbae333434d92986ccc308ec  docs/evidence-bridges/2026-11-28/RIGHTS.md
 c3ecb888d3f8ef061af1249781f79ba40cf68f2d22ea85b79c2d295b3b34f7e1  docs/evidence-bridges/2026-11-28/THIRD-PARTY-NOTICES.md
 ddfd458eb225a30eebdb21563fe17dbdebd0e2ea921e31da362514eab7c60c59  docs/evidence-bridges/2026-11-28/acs-addenda/README.md
 d5ff8ab3c5a9b28073a61e4a247a9b93d06b4e74e24719027a63e3f82f34f700  docs/evidence-bridges/2026-11-28/acs-addenda/corpus-crosswalk.json
 fc033e4381484bf620a4098bccc4344606a88381dd7eb83f1735b10a4d322e47  docs/evidence-bridges/2026-11-28/acs-addenda/reuse-addendum.md
 1351d1fca2e53818cc1ee7289a5f8858b12d683492a83d46259d42bbad764621  docs/evidence-bridges/2026-11-28/acs-addenda/riesz-addendum.md
-b2d9dd814204853b2ecc75d33be082041ab9bfabb2f340c266337c71e2aa99c2  docs/evidence-bridges/2026-11-28/audit/ARCHIVE-DRAFT.md
+ca6b35c3c62aad905509f77f49a442d8d3ed9d93055c6e7cd52163f4cc9e6138  docs/evidence-bridges/2026-11-28/audit/ARCHIVE-DRAFT.md
 5782771955dc9e856ba7f2dd0603bebc639e844e372107239e0ee6ab570b533a  docs/evidence-bridges/2026-11-28/audit/CHANGELOG.md
 651e4c2cf08a240ff39407600df9034498d89202f2126ff5a6333e586c6bb9e1  docs/evidence-bridges/2026-11-28/audit/IEEE-GUIDANCE.md
 84ca6c9729f29788d15f870049855a9cc5024e9e038070749faa5a272745efd8  docs/evidence-bridges/2026-11-28/audit/RELATED-WORK.md
-69528b34e5e782becf73c4c81d56aba9bb0b3f4c76977cce3c631b1104dadc2f  docs/evidence-bridges/2026-11-28/audit/REVIEW-REPORT.md
+2e15ae76c6e51bd5aa7b7a62470c269075c5e0e17846e87b887696650e6985d1  docs/evidence-bridges/2026-11-28/audit/REVIEW-REPORT.md
 1dbd7ba4aab22fc67111de67dff32a79a4c7d12f4083c04b1b1fbde707cec9c6  docs/evidence-bridges/2026-11-28/audit/claims.json
 1136c58a10e09c11b514ad6578c9bd7bab982a4cb12ff1147117045c38837f9e  docs/evidence-bridges/2026-11-28/audit/provenance.json
 87b13644d23bfb6c6381f52aa65a585bb5f8094b9ccf34b66cc9209115c474c9  docs/evidence-bridges/2026-11-28/audit/source-traceability.json
@@ -43,7 +43,7 @@ ab20e6b9f25374cedb1a47aa904070063b2071ac90b36318a11d906ff929979d  docs/evidence-
 58d914ef3ebfa84b334107655298c8661553406fb8b7b020d54bd4d16d4c8b76  docs/evidence-bridges/2026-11-28/figures/riesz-margins.svg
 974b1bd40d9303c5c548827acac74c8c6fce39b52d122bba24e7f28bdb58db4c  docs/evidence-bridges/2026-11-28/manuscript/evidence_bridges.pdf
 cbedc172c89f4c1c780dabd23e2a73a955e408462a7781c7b00e70445eb5fcd2  docs/evidence-bridges/2026-11-28/manuscript/evidence_bridges.tex
-6b64131262ca05ff7845e7a12f65ea461a69ac01e8bc48d2e4addd487cfe4699  docs/evidence-bridges/2026-11-28/receipts/browser-verification.json
+3af806e84bc8ebf943e48880374f6998caaec3b4f85306cdee69a1c062592c2f  docs/evidence-bridges/2026-11-28/receipts/browser-verification.json
 cdb16951d3f253fdad1b1e6e83c1cb0513b4f2b0d8b93ba73df7557aecb12fee  docs/evidence-bridges/2026-11-28/receipts/corpus-index.log
 922df3cfa1685caf787d17d22819d33f91f4802571fa2890be3b2139140c292d  docs/evidence-bridges/2026-11-28/receipts/dag-experiments.json
 8145725aec57ed9e6e59a6b79f2a29690612fc7ded45e2d57d05edec2cfc4c05  docs/evidence-bridges/2026-11-28/receipts/dag-experiments.log
@@ -80,6 +80,6 @@ a41ec188b554c4b0edaaacbe6ae2a35f448bea11d10ae7d488785e75d4f9b832  site/assets/ev
 58d914ef3ebfa84b334107655298c8661553406fb8b7b020d54bd4d16d4c8b76  site/assets/evidence-bridges/riesz-margins.svg
 a240a49f8373362e8479ee16c613e51970ffbc073244e9af34945387de55ebf9  site/assets/manifest.json
 e83a3f6bd38c9c5966d09341e2faa7f1445ac721e95756cf548b14ae655dde92  site/data/evidence-bridges.json
-d64dc5141796fadc0457d8761f86f40553844b09effa014aae936f7a8536cb53  site/index.html
+323063f48df2bc40728b7cd395416fe7791ddd0eecf8e99e19aa3bf3ffd4c345  site/index.html
 b1824f07357d526c807da4a4eefc60bbb216342841097ad0e18a0a7659e86b0a  site/styles.css
 76d5cb1c7d1a357c81b79d519e1cba4b33f1415b250a67267b12e5fad51149ef  site/tests/smoke.mjs

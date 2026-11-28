@@ -55,8 +55,8 @@
     },
     {
       "path": "docs/evidence-bridges/2026-11-28/RIGHTS.md",
-      "bytes": 5236,
-      "sha256": "b0c2dafd85831606823a2014785bf21fe7a09451976dc04f620bfc9c963154c1",
+      "bytes": 5132,
+      "sha256": "c52d46adbae873758ee1eccc66b9b628b145f97adbae333434d92986ccc308ec",
       "version": "0.2.0-review",
       "archive_track": "evidence-code",
       "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
@@ -103,8 +103,8 @@
     },
     {
       "path": "docs/evidence-bridges/2026-11-28/audit/ARCHIVE-DRAFT.md",
-      "bytes": 1091,
-      "sha256": "b2d9dd814204853b2ecc75d33be082041ab9bfabb2f340c266337c71e2aa99c2",
+      "bytes": 1073,
+      "sha256": "ca6b35c3c62aad905509f77f49a442d8d3ed9d93055c6e7cd52163f4cc9e6138",
       "version": "0.2.0-review",
       "archive_track": "evidence-code",
       "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
@@ -135,8 +135,8 @@
     },
     {
       "path": "docs/evidence-bridges/2026-11-28/audit/REVIEW-REPORT.md",
-      "bytes": 5172,
-      "sha256": "69528b34e5e782becf73c4c81d56aba9bb0b3f4c76977cce3c631b1104dadc2f",
+      "bytes": 5131,
+      "sha256": "2e15ae76c6e51bd5aa7b7a62470c269075c5e0e17846e87b887696650e6985d1",
       "version": "0.2.0-review",
       "archive_track": "evidence-code",
       "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
@@ -375,8 +375,8 @@
     },
     {
       "path": "docs/evidence-bridges/2026-11-28/receipts/browser-verification.json",
-      "bytes": 1066,
-      "sha256": "6b64131262ca05ff7845e7a12f65ea461a69ac01e8bc48d2e4addd487cfe4699",
+      "bytes": 1706,
+      "sha256": "3af806e84bc8ebf943e48880374f6998caaec3b4f85306cdee69a1c062592c2f",
       "version": "0.2.0-review",
       "archive_track": "evidence-code",
       "rights_flag": "newly authored review material: RIGHTS.md requested policy; no executed general-use license"
@@ -671,8 +671,8 @@
     },
     {
       "path": "site/index.html",
-      "bytes": 37833,
-      "sha256": "d64dc5141796fadc0457d8761f86f40553844b09effa014aae936f7a8536cb53",
+      "bytes": 37976,
+      "sha256": "323063f48df2bc40728b7cd395416fe7791ddd0eecf8e99e19aa3bf3ffd4c345",
       "version": "0.2.0-review",
       "archive_track": "site-integration",
       "rights_flag": "preexisting material retains repository terms; newly authored additions separately noticed by RIGHTS.md; no blanket relicensing"
@@ -702,5 +702,7 @@
     "Bradley Wallace contribution/authorship confirmation before submission",
     "Venue-specific format and rights agreement not selected or executed"
   ],
-  "scope": "Inventory of new/changed reviewed files only, not the full preexisting repository."
+  "scope": "Inventory of new/changed reviewed files only, not the full preexisting repository.",
+  "final_review_utc": "2026-11-28T16:31:33.363595+00:00",
+  "final_review_scope": "Recovered exact two review commits and verified payload; 25 Mac package tests, build and navigation checks, targeted Mac Chrome evidence check. Full CI browser matrix and journal review remain separate."
 }

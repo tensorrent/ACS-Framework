@@ -23,5 +23,35 @@
     "site-smoke.log": "00980a2f3c067c09f7e561232bec9197ecaba810fff2b540dd570af5db01f60a",
     "browser-install.log": "2c0e84e5819a41b9dd81cb617d438a9b15d7162efc339713e1f17c6afb90df4c",
     "site-smoke-installed-chromium.log": "a7632a9d50b5ad9e1784f3b46a3157cfe2df12b0ed80a2a65ea0b5ef5f8e6958"
+  },
+  "mac_targeted_preview": {
+    "date_utc": "2026-11-28",
+    "browser": "Chrome on macOS",
+    "scope": "built ACS index reviewed-evidence section; not exact CI browser suite",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "combinations_passed": 4,
+    "images_loaded_each": 2,
+    "horizontal_overflow_px_each": 0,
+    "reviewed_section_links_seen": 8,
+    "existing_scene_states": [
+      "running",
+      "running",
+      "running"
+    ],
+    "console_error_count_observed": 0,
+    "package_unittest_passed": 25
   }
 }

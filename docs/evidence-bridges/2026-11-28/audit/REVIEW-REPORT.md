@@ -1,6 +1,6 @@
 # Technical review — 28 November 2026
 
-Status: locally reviewed research draft; human author/referee review and root payload approval remain outstanding. This is not an IEEE approval or a formal proof-verification result.
+Status: reviewed research draft; final author and referee review for journal submission remain outstanding. This is not an IEEE approval or a formal proof-verification result.
 
 ## Findings and corrections
 
@@ -24,10 +24,10 @@ The target is the existing `site/` application and `scripts/build_site.py` pipel
 
 The frozen publication verifier already fails on eight source checksums at the public baseline. Those exceptions are retained in `receipts/site-and-baseline.json`; they are not silently excluded or described as a passing publication audit. The review does not overwrite canonical manuscript/PDF bytes or repair unrelated baseline files. Site build, navigation and browser checks are recorded separately.
 
-Remaining limits: external Lean/comparator checks were not rerun; full filter study was not replayed; unavailable notes/export were not inspected; no complete repository-wide re-refereeing or first-publication reconstruction is claimed. The proposed public payload requires root's exact-file review before push. Archive metadata is a draft for separate evidence/code and manuscript decisions, with no DOI or public date assigned.
+Remaining limits: external Lean/comparator checks were not rerun; full filter study was not replayed; unavailable notes/export were not inspected; no complete repository-wide re-refereeing or first-publication reconstruction is claimed. Pre-publication payload verification preserved the distinction between the prior dated commits and the final release preparation. Archive metadata is a draft for separate evidence/code and manuscript decisions, with no DOI or public date assigned.
 
 ## Observed verification result
 
 The existing static build and navigation entry points pass (five generated assets; 226 navigation links). All 25 package tests and all 44 exact experiment runs pass. The PDF has seven pages and 17 resolved citations; all pages were rendered and visually inspected. Nine underfull line warnings remain, with no missing fonts, overfull boxes or unresolved references.
 
-Browser smoke verification is **blocked before launch**, not passed: the runtime's browser is missing, its official download returns HTTP 403, and the installed Chromium launcher has no backing executable. The exact CI Node/Playwright versions were not recreated. The new smoke assertions are provided, but desktop/phone rendering and dynamic-link execution remain a pre-push check on a functioning browser executor. No alternate-host or sandbox bypass was attempted.
+The cloud automated browser suite was blocked before launch (missing browser executable and download failure). A separate Mac Chrome check loaded the reviewed evidence section at 1440 × 900 and 390 × 844 in both themes, with two loaded figures, no horizontal overflow, and no console errors recorded. This is a targeted browser check, not a run of the full automated CI suite.

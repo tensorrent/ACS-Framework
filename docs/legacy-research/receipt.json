@@ -1,0 +1,37 @@
+{
+  "ordinate_projection": {
+    "center_ordinates": [
+      "-20",
+      "-20",
+      "20",
+      "20"
+    ],
+    "real_parts_differ": true,
+    "shifted_ordinates": [
+      "-20",
+      "-20",
+      "20",
+      "20"
+    ],
+    "synthetic_only": true
+  },
+  "phase_bound": {
+    "asserted_minimum": "5/16",
+    "beta": "51/100",
+    "contradicts_claimed_bound": true,
+    "exact_phase_magnitude": "400000/16000001",
+    "gamma": "20",
+    "t": "20"
+  },
+  "positivity": {
+    "nonzero_u": [
+      2,
+      -1
+    ],
+    "u_transpose_P_u": 0,
+    "v": [
+      1,
+      2
+    ]
+  }
+}

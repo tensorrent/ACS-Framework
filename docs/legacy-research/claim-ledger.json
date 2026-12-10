@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-10",
+  "scope": "Review branch only; historical repos, canonical papers, and the public homepage were not edited.",
+  "provenance": {
+    "nonlinear": {
+      "commit": "6356eef9c69c9760fd320b92e423ff714d71f72a",
+      "date_utc": "2025-09-04",
+      "manuscript_git_blob": "7f6060f5f59c1d1f26a3e0b5a16c047f6bcccf15",
+      "url": "https://github.com/Koba42COO/Nonlinear-Approach-to-the-Riemann-Hypothesis/blob/6356eef9c69c9760fd320b92e423ff714d71f72a/A%20Nonlinear%20Approach%20to%20the%20Riemann%20Hypothesis"
+    },
+    "independent_research": {
+      "commit": "081f9bd3857b0ce4ff0fdf8726b65f9c1bf69873",
+      "date_utc": "2025-12-08",
+      "research_readme_git_blob": "58c2a58bb5d6999394af37d2e1a2b81a735cdeb6",
+      "url": "https://github.com/Koba42COO/bradley-wallace-independent-research/blob/081f9bd3857b0ce4ff0fdf8726b65f9c1bf69873/RESEARCH_README.md"
+    },
+    "acs_basis": {
+      "commit": "857e53acef78a1de7a604366a4c5a373b82b6906",
+      "amended_paper_b_doi": "10.5281/zenodo.25057739"
+    }
+  },
+  "rows": [
+    {
+      "id": "LEGACY-PHASE-001",
+      "tier": "T4",
+      "status": "explicitly_falsified",
+      "source": "https://github.com/Koba42COO/Nonlinear-Approach-to-the-Riemann-Hypothesis/blob/6356eef9c69c9760fd320b92e423ff714d71f72a/A%20Nonlinear%20Approach%20to%20the%20Riemann%20Hypothesis#L330-L347",
+      "witness": "phase_bound"
+    },
+    {
+      "id": "LEGACY-MATRIX-002",
+      "tier": "T4",
+      "status": "explicitly_falsified",
+      "source": "https://github.com/Koba42COO/Nonlinear-Approach-to-the-Riemann-Hypothesis/blob/6356eef9c69c9760fd320b92e423ff714d71f72a/A%20Nonlinear%20Approach%20to%20the%20Riemann%20Hypothesis#L374-L380",
+      "witness": "positivity"
+    },
+    {
+      "id": "LEGACY-REALITY-003",
+      "tier": "T4",
+      "status": "invalid_discriminator",
+      "source": "https://github.com/Koba42COO/Nonlinear-Approach-to-the-Riemann-Hypothesis/blob/6356eef9c69c9760fd320b92e423ff714d71f72a/A%20Nonlinear%20Approach%20to%20the%20Riemann%20Hypothesis#L363-L375",
+      "reference": "https://dlmf.nist.gov/25.10.i"
+    },
+    {
+      "id": "LEGACY-HEADLINE-004",
+      "status": "solution_claim_withdrawn_numeric_claims_unverified",
+      "source": "https://github.com/Koba42COO/bradley-wallace-independent-research/blob/081f9bd3857b0ce4ff0fdf8726b65f9c1bf69873/RESEARCH_README.md#L18-L36",
+      "current_reference": "https://doi.org/10.5281/zenodo.25057739"
+    },
+    {
+      "id": "LEGACY-OBSERVABLE-005",
+      "status": "synthetic_scope_control",
+      "witness": "ordinate_projection",
+      "limitation": "No claim about the actual zeta spectrum"
+    }
+  ]
+}

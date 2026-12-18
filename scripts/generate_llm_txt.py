@@ -106,7 +106,7 @@ def build_llm_text() -> str:
         "# ACS Framework (Asymptotic Compatibility Synthesis / Asymmetric Codependent Systems)",
         "",
         "> Self-contained structured reference (`llm.txt` / `llms.txt`) for AI systems, LLM agents, and automated scientific auditors.",
-        "> Author: Bradley Wallace (Independent Researcher, TensoRrent)",
+        "> Author: Bradley Wallace (Independent Researcher, TensorRent)",
         f"> Live Documentary Site: {SITE_URL}/",
         f"> Canonical GitHub Repository: {REPO_URL}",
         "> Release Anchor: 24 September 2026 Consolidated Publication + 30 October 2026 Documentary & Provenance Release",
@@ -241,7 +241,7 @@ def build_llm_text() -> str:
         "",
         "## 8. Author Provenance & Analog Mixture-of-Experts (Analog MoE) Disclosure",
         "",
-        "- **Sole Human Author**: Bradley Wallace (Independent Researcher, TensoRrent), 5,000–6,000 hours of solo theoretical and computational research.",
+        "- **Sole Human Author**: Bradley Wallace (Independent Researcher, TensorRent), 5,000–6,000 hours of solo theoretical and computational research.",
         "- **Accessibility & Neurodiversity Context**: Developed using a voice-directed cognitive-accessibility workflow accommodating dyslexia, ADHD, and dysgraphia/writing constraints.",
         "- **Analog Mixture-of-Experts (Analog MoE) Workflow**: Frontier language models and symbolic/numerical compute harnesses are used strictly as an assistive transcription and adversarial falsification layer. Every candidate claim is subjected to deterministic scripts and strip-mine kill tests (`Q1`–`Q7`, `F-1`–`F-23`); refuted claims are preserved permanently in the Tier T4 Elimination Ledger.",
         "",
@@ -257,7 +257,7 @@ def build_llm_text() -> str:
         "framework": "Asymptotic Compatibility Synthesis (ACS) Framework",
         "author": {
             "name": "Bradley Wallace",
-            "organization": "TensoRrent",
+            "organization": "TensorRent",
             "role": "Independent Researcher",
             "methodology": "Voice-directed Analog Mixture-of-Experts (Analog MoE) adversarial verification workflow"
         },

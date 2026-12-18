@@ -1,0 +1,118 @@
+{
+  "papers/ACS_Deterministic_AI_Stack_PDR.pdf": {
+    "old_sha256": "735b2e66b567d0fef4b06362dc7f16e60dfe643498926b213671414562924d52",
+    "candidate_sha256": "ec8057687081bda5d221b0872fe4425b9c16c9cf8121882269eaca6822a6d860",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/ACS_Deterministic_AI_Stack_PDR.tex": {
+    "old_sha256": "9ca9ad1c5f2be99ee4d3eab41e674588d5325ed77ad601e807527e56455dfdfb",
+    "candidate_sha256": "7038624a057aed3378d0be50b2b57f31c5796f5af3969b652eb99885813b34a9",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/Form_Function_and_Asymmetry.pdf": {
+    "old_sha256": "4324930f2106e6532192fbcd3391f8d4ab5e075cd0eb0c857df2d7700ef4d8da",
+    "candidate_sha256": "8efd56a5303eaff2152a78d8753668dc70ab49179af3bfdf7b8718924f0ae18a",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/Form_Function_and_Asymmetry.tex": {
+    "old_sha256": "fd1d336538478be39e704e3487d6a4f4c849bd31d23c9dba9c16ddf67249a9cb",
+    "candidate_sha256": "7bb05362297a26314b6171be22e1bc009bbf2ff1efb2bc03133a742916124b54",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/core_trilogy/Holographic_Spectral_Inversion.pdf": {
+    "old_sha256": "2032a573ee98e1678f12e3405af4605801ca3cd7a8d3e645d4c6f6d67d2ed29b",
+    "candidate_sha256": "96018bb428fbdfea9bede72bc70d5579d025c410dca03988f618a3edb61dc31b",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/core_trilogy/Holographic_Spectral_Inversion.tex": {
+    "old_sha256": "605e0a25a084312a736743d79f780bbded90e4a8d090ebb968bc8931239771a3",
+    "candidate_sha256": "ce15f3659d80ac4b5c19cc2c10253f08342c23f8a8b343894068edb9e63f9846",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/core_trilogy/Palatini_Gauge_Attractor.pdf": {
+    "old_sha256": "a298af859b517f4be95927dbfd046ea025090ac8b649060042b54541eb935d50",
+    "candidate_sha256": "c0a3ecb4d2ed37f09a86f4d2a82b2880ebf393236b7dbb2f43c51f0be4c56d00",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/core_trilogy/Palatini_Gauge_Attractor.tex": {
+    "old_sha256": "59ded8c2a835c88f0bef0ff97c8560823969de65ee687fe63d4366e78f3ab599",
+    "candidate_sha256": "99b18a285dcea025de7a3295c3fd82d673d23dd126ad861fb76abc286cb8e65f",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf": {
+    "old_sha256": "8834fe4aa59bb91ecec3c3300e456e81f8d3a63ecc5556a748808f1277bceba6",
+    "candidate_sha256": "335d6de2c08374b21db92a93f1b5045465d33ab05298ae855285fcf21263258b",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d",
+    "scope_repair": "Restored exact historical caveat accidentally truncated by the September disclosure insertion."
+  },
+  "papers/core_trilogy/Riemann_Spectral_Critical_Line.tex": {
+    "old_sha256": "f133bc4878d67cff48b0d7c060df2b6b934ee4efaf152e96f1eb63597a452c63",
+    "candidate_sha256": "8c5b09eb84cda485bdb864dac6fb845039bb95bac8ab82b1a3ef8b7ec1d87d64",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d",
+    "scope_repair": "Restored exact historical caveat accidentally truncated by the September disclosure insertion."
+  },
+  "papers/core_trilogy/Spectral_Witness_Refinement.pdf": {
+    "old_sha256": "4d4a0a34a3f3b4777cd444f86a0d7225f47cfd8870666a1365813f6b773f78a1",
+    "candidate_sha256": "ec31a78cd5cbc91ea80201994701fe5de1661c48a88791f6b1ecb9fa64ab5a65",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/core_trilogy/Spectral_Witness_Refinement.tex": {
+    "old_sha256": "6052df1a9d0d211c943df538270e507c1bc82dbc5e67f36baefa481df1ab32ee",
+    "candidate_sha256": "9a1d1c7cb65874ffe68012849015bed6706f2f10f3bd37865e475b5222a8ab87",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d"
+  },
+  "papers/methodology/Spectral_Rigidity_Shuffle_Knife.pdf": {
+    "old_sha256": "50b2b986d598c2042ef2bdb5e80464564b9ad3d477070f50fc6410d85e0c7757",
+    "candidate_sha256": "719001848ee93503f43949b2c2df58e7f7ac7a3f841767140c859fd1151c7dac",
+    "basis": "December Shuffle Knife disclosure",
+    "introducing_source_commit": "04dbfa3899174740a2a5d38de8975141b1a693a6"
+  },
+  "papers/methodology/Spectral_Rigidity_Shuffle_Knife.tex": {
+    "old_sha256": "48362f117e05debcb9e505e8c3710243344aa5f6021e89c715e401c1ced000e1",
+    "candidate_sha256": "92c9c0a6974bfd3d2a9f5689871d45967ab94191636c7fa2dbcc53737ca9775d",
+    "basis": "December Shuffle Knife disclosure",
+    "introducing_source_commit": "04dbfa3899174740a2a5d38de8975141b1a693a6"
+  },
+  "papers/updates/ACS_Action_Identifiability.pdf": {
+    "old_sha256": "ff736cb9680a9355d4b7e8aa322b8b011326819db09be543deef26f0862f230f",
+    "candidate_sha256": "094bccb1759665499320271ebcae2171586e7995c130e889850e12a7fa6a9f88",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d",
+    "citation_repair": true
+  },
+  "papers/updates/ACS_Action_Identifiability.tex": {
+    "old_sha256": "b3634014c1b012d4fccb4e4bf9e675a7e3ca22112e1269dcb947059ca885e322",
+    "candidate_sha256": "316217eb4196968b02ba45456ecad16ca91f0b50431b8877cbbcd78dcbfa7d44",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d",
+    "citation_repair": true
+  },
+  "papers/updates/ACS_Condensate_Carrier_Boundary.pdf": {
+    "old_sha256": "fc171eb18bad122a10a29f0da9989be1c0be2aef55786d72dc54d62ae554572d",
+    "candidate_sha256": "947522334478525254a794cda9fb8a14458ac5e155dd4eaa8549862fe9a49db3",
+    "basis": "Fresh build of corresponding amended source",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d",
+    "citation_repair": true,
+    "scope_repair": "Restored the frozen experimental-confirmation limitation omitted by the disclosure replacement."
+  },
+  "papers/updates/ACS_Condensate_Carrier_Boundary.tex": {
+    "old_sha256": "2ed642b7e583cc0189c25772ea0f81f8bad867a2c19c6c53b859bdf64079186b",
+    "candidate_sha256": "f2d71866fe1762bd1afb58543897203575a5f88df2b0b8acfe564aafd9048dd8",
+    "basis": "September provenance disclosure",
+    "introducing_source_commit": "389afe2646ca4e2cfdd2b2c6a7c1dc7fe57bea9d",
+    "citation_repair": true,
+    "scope_repair": "Restored the frozen experimental-confirmation limitation omitted by the disclosure replacement."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "canon_certificate": "verified",
+  "canon_scope": "dependency-order graph only",
+  "scalar_checks": "independent Node exact replay and deliberately mutated count rejected",
+  "sha256": {
+    "graph-state-witt-replay.mjs": "cf8825880950112a996e60830cc1a88b69e42d537a00305d7c683ff17f241da7",
+    "graph-state-witt-results.json": "86136cf936d4c22dd1b00a9601e589cd8bad3827f90bdb60b38a01449a1d6296",
+    "graph-state-canon-request.json": "7624830c42b3910143a88722621a829e582b71cc27591517e6664f97f6021a52",
+    "graph-state-canon-response.json": "626c84413ed77c53767b2863629991dba1f4c090d596953238894728b5148520"
+  }
+}

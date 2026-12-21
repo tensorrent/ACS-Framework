@@ -20,3 +20,7 @@ The installed AISO Canon CLI verified the eight-node dependency graph for this r
 
 ## What this does not say
 This reproduces a finite polynomial identity from a **specific proposed model**. Its value is showing that which weights a representation retains matters for distinguishing these marked maps. It neither constructs absolute shtukas over Spec(ℤ) nor establishes a correspondence with [arithmetic tensor geometry](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026). The two tested maps are from the proposal; neither is asserted here to be the global ATG realization.
+
+## Tooling follow-up
+
+See [AISO Graph State tooling record](Graph-State-Tooling.md) for the finite exhaustion, composition and product data; exact replay; negative controls; and the separate Canon receipt.

@@ -1,0 +1,500 @@
+{
+  "scope": "Published CP103-W finite-field formulas; no global ATG translation or third-party tool benchmark",
+  "inputs": {
+    "primes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+    ],
+    "alphabets": "all multisets of length 1 or 2 from 0 through min(p,6)-1",
+    "m": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "n": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "q": "every nonzero element",
+    "operations": [
+      "B",
+      "D"
+    ]
+  },
+  "groundTruth": "The recorded start of step two equals q^m in the field. Reuse isn't inherently invalid.",
+  "totals": {
+    "nominal_controls": 56704,
+    "reuse_attempts": 56704,
+    "valid_reuse": 10352,
+    "endpoint_mismatches": 46352,
+    "check": {
+      "first_order": {
+        "caught": 33596,
+        "missed": 12756,
+        "invalid_rejections": 0
+      },
+      "full_output": {
+        "caught": 34058,
+        "missed": 12294,
+        "invalid_rejections": 0
+      },
+      "endpoint": {
+        "caught": 46352,
+        "missed": 0,
+        "invalid_rejections": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "p": 3,
+      "map": "B",
+      "nominal_controls": 288,
+      "reuse_attempts": 288,
+      "valid_reuse": 216,
+      "endpoint_mismatches": 72,
+      "check": {
+        "first_order": {
+          "caught": 0,
+          "missed": 72,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 0,
+          "missed": 72,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 72,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 3,
+      "map": "D",
+      "nominal_controls": 288,
+      "reuse_attempts": 288,
+      "valid_reuse": 216,
+      "endpoint_mismatches": 72,
+      "check": {
+        "first_order": {
+          "caught": 0,
+          "missed": 72,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 0,
+          "missed": 72,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 72,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 5,
+      "map": "B",
+      "nominal_controls": 1280,
+      "reuse_attempts": 1280,
+      "valid_reuse": 640,
+      "endpoint_mismatches": 640,
+      "check": {
+        "first_order": {
+          "caught": 128,
+          "missed": 512,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 128,
+          "missed": 512,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 640,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 5,
+      "map": "D",
+      "nominal_controls": 1280,
+      "reuse_attempts": 1280,
+      "valid_reuse": 640,
+      "endpoint_mismatches": 640,
+      "check": {
+        "first_order": {
+          "caught": 128,
+          "missed": 512,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 140,
+          "missed": 500,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 640,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 7,
+      "map": "B",
+      "nominal_controls": 2592,
+      "reuse_attempts": 2592,
+      "valid_reuse": 864,
+      "endpoint_mismatches": 1728,
+      "check": {
+        "first_order": {
+          "caught": 920,
+          "missed": 808,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 952,
+          "missed": 776,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 1728,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 7,
+      "map": "D",
+      "nominal_controls": 2592,
+      "reuse_attempts": 2592,
+      "valid_reuse": 864,
+      "endpoint_mismatches": 1728,
+      "check": {
+        "first_order": {
+          "caught": 920,
+          "missed": 808,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 988,
+          "missed": 740,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 1728,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 11,
+      "map": "B",
+      "nominal_controls": 4320,
+      "reuse_attempts": 4320,
+      "valid_reuse": 648,
+      "endpoint_mismatches": 3672,
+      "check": {
+        "first_order": {
+          "caught": 2400,
+          "missed": 1272,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 2500,
+          "missed": 1172,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 3672,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 11,
+      "map": "D",
+      "nominal_controls": 4320,
+      "reuse_attempts": 4320,
+      "valid_reuse": 648,
+      "endpoint_mismatches": 3672,
+      "check": {
+        "first_order": {
+          "caught": 2400,
+          "missed": 1272,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 2400,
+          "missed": 1272,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 3672,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 13,
+      "map": "B",
+      "nominal_controls": 5184,
+      "reuse_attempts": 5184,
+      "valid_reuse": 1080,
+      "endpoint_mismatches": 4104,
+      "check": {
+        "first_order": {
+          "caught": 2775,
+          "missed": 1329,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 2800,
+          "missed": 1304,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 4104,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 13,
+      "map": "D",
+      "nominal_controls": 5184,
+      "reuse_attempts": 5184,
+      "valid_reuse": 1080,
+      "endpoint_mismatches": 4104,
+      "check": {
+        "first_order": {
+          "caught": 2775,
+          "missed": 1329,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 2775,
+          "missed": 1329,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 4104,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 17,
+      "map": "B",
+      "nominal_controls": 6912,
+      "reuse_attempts": 6912,
+      "valid_reuse": 864,
+      "endpoint_mismatches": 6048,
+      "check": {
+        "first_order": {
+          "caught": 4875,
+          "missed": 1173,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 5000,
+          "missed": 1048,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 6048,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 17,
+      "map": "D",
+      "nominal_controls": 6912,
+      "reuse_attempts": 6912,
+      "valid_reuse": 864,
+      "endpoint_mismatches": 6048,
+      "check": {
+        "first_order": {
+          "caught": 4875,
+          "missed": 1173,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 4875,
+          "missed": 1173,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 6048,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 19,
+      "map": "B",
+      "nominal_controls": 7776,
+      "reuse_attempts": 7776,
+      "valid_reuse": 864,
+      "endpoint_mismatches": 6912,
+      "check": {
+        "first_order": {
+          "caught": 5700,
+          "missed": 1212,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 5800,
+          "missed": 1112,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 6912,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    },
+    {
+      "p": 19,
+      "map": "D",
+      "nominal_controls": 7776,
+      "reuse_attempts": 7776,
+      "valid_reuse": 864,
+      "endpoint_mismatches": 6912,
+      "check": {
+        "first_order": {
+          "caught": 5700,
+          "missed": 1212,
+          "invalid_rejections": 0
+        },
+        "full_output": {
+          "caught": 5700,
+          "missed": 1212,
+          "invalid_rejections": 0
+        },
+        "endpoint": {
+          "caught": 6912,
+          "missed": 0,
+          "invalid_rejections": 0
+        }
+      }
+    }
+  ],
+  "witnesses": {
+    "same_full_output": {
+      "p": 3,
+      "map": "B",
+      "m": 2,
+      "n": 2,
+      "q": 2,
+      "expected": 1,
+      "observed": 2,
+      "A": [
+        0,
+        1
+      ],
+      "direct": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "actual": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "checks": {
+        "first_order": false,
+        "full_output": false,
+        "endpoint": true
+      }
+    },
+    "first_order_sees": {
+      "p": 5,
+      "map": "B",
+      "m": 2,
+      "n": 2,
+      "q": 2,
+      "expected": 4,
+      "observed": 2,
+      "A": [
+        0,
+        1
+      ],
+      "direct": [
+        1,
+        0,
+        0,
+        0,
+        4
+      ],
+      "actual": [
+        1,
+        1,
+        3,
+        4,
+        1
+      ],
+      "checks": {
+        "first_order": true,
+        "full_output": true,
+        "endpoint": true
+      }
+    },
+    "same_first_order": {
+      "p": 5,
+      "map": "D",
+      "m": 2,
+      "n": 2,
+      "q": 2,
+      "expected": 4,
+      "observed": 2,
+      "A": [
+        1,
+        4
+      ],
+      "direct": [
+        1
+      ],
+      "actual": [
+        1,
+        0,
+        4
+      ],
+      "checks": {
+        "first_order": false,
+        "full_output": true,
+        "endpoint": true
+      }
+    }
+  }
+}

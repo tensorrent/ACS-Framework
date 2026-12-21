@@ -15,3 +15,9 @@ The coefficient checks use normalized denominator polynomials of the generated s
 The [replay tool](graph-state-witt-replay.mjs) uses only Node core. Running it without arguments emits the complete report with ranges, counts, and witnesses. A deliberate count change was rejected. The [AISO receipt](graph-state-witt-receipt.json) binds script, data, and [Canon request](graph-state-canon-request.json)/[reply](graph-state-canon-response.json). Installed Canon verified dependency order; it did not verify the arithmetic. The arithmetic checks above replay separately.
 
 This records a finite test of published CP103-W formulas. No claim is made about a global absolute-shtuka translation or about what an unrestricted arithmetic-tensor realization preserves.
+
+## Head-to-head: same cases, three checks
+
+![First-order misses 12,756 wrong routes; full output misses 12,294; typed endpoints miss none in this finite corpus.](witt-endpoint-comparison.svg)
+
+Here is the [complete endpoint ablation](Endpoint-Comparison.md), with a standalone replay, per-field data, exact witnesses, and an AISO receipt.

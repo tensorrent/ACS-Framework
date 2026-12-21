@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Same low weights, different maps</title><desc id="desc">Of 8118 exact finite-field specializations, 8004 nonzero inputs distinguished the two Witt-model maps at revealing weights. The 114 all-zero inputs did not distinguish them.</desc>
+<rect width="1200" height="675" fill="#101826"/>
+<g font-family="DejaVu Sans" fill="#f1f6ff">
+<text x="64" y="64" font-size="25" font-weight="bold" fill="#8dd9ff">ACS FRAMEWORK / AISO • SOURCE-FORMULA CHECK</text>
+<text x="64" y="142" font-size="49" font-weight="bold">Same low weights. Different maps.</text>
+<text x="64" y="194" font-size="26" fill="#aac1d9">Two marked maps in the CP103-W Witt model</text>
+<rect x="64" y="242" width="1072" height="235" rx="16" fill="#182537" stroke="#38516c" stroke-width="2"/>
+<text x="100" y="295" font-size="25" fill="#aac1d9">Exact finite-field cases</text>
+<text x="100" y="378" font-size="67" font-weight="bold">8,118</text>
+<text x="100" y="429" font-size="24" fill="#aac1d9">14 prime fields · 57 settings</text>
+<path d="M526 275V444" stroke="#38516c" stroke-width="2"/>
+<text x="563" y="295" font-size="25" fill="#aac1d9">Distinguished at revealing weights</text>
+<text x="563" y="378" font-size="67" font-weight="bold" fill="#8dd9ff">8,004</text>
+<text x="563" y="429" font-size="24" fill="#aac1d9">Every nonzero test input</text>
+<text x="64" y="544" font-size="28" font-weight="bold">Over F₃, both agree through weight 1. At weight 2: B = 1, D = 0.</text>
+<text x="64" y="597" font-size="21" fill="#aac1d9">Tests the model’s published formulas, not equivalence with arithmetic tensor geometry.</text>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+# Supplement 304 — December 26, 2026
+
+Verified canonical research log section 1105. This scoped result does not establish the global bridge. The wider attempted census is unchanged.
+
+## 1105. Independently checked native added-action law and exact twelve-mark block criterion
+
+The pinned candidate and separate root-level mathematical audit and finite controls passed. For the two specified genuine harmonic packets, an integral action of the larger translation group is constructible on amplified copies of the smaller packet by a regular tag and a rounded native letter gauge. It preserves the installed original marks as the reference configuration, while the added action may move them. The fixed within-color translated word-list frequencies have the same Gaussian covariance limit uniformly over lists of fixed length; a one-color list can be matched by a coordinate bijection chosen for that list. The added action commutes with simultaneous color permutations, and entails a large half-cut orbit, excluding any assertion that the original marks force a small cover for arbitrary added actions.
+
+For one word per color, the fixed scalar rank argument of CP120-S extends by offsetting the complete auxiliary tuple directions by the phases of each such word. This does not extend to several nonnested translates treated as independent new colors or to prices of added arrows. The full-group average loss of one fixed within-color coordinate matching across all words has liminf at least 1/4, by the maximum observed harmonic variance and the conditional Gaussian sign law. It is not an obstruction to arbitrary dense integral maps.
+
+The actual remaining original twelve-mark comparison is exactly the common unimodular block-convolution problem: choose a single concatenation W of all amplified tag-fiber blocks, and require all twelve off-cut horizontal matrix ranks built from Q_cl W_(t+d) C_c(d), and all six simultaneous color operator differences, to be o(N). All original signs and common tag labels are retained. This equivalence leaves the comparison feasible or infeasible; it does not choose W. First-color nested marks alone admit vanishing-loss matches. Neither added-action construction nor independent fixed word-list matching solves the other eight marks.
+
+The root replay independently checks 1,772 finite tag-action compositions and 252 direct outgoing-matrix comparisons with ordinary rational ranks and modular depth-two image cardinalities. These finite controls audit the algebra, not the asymptotic harmonic theorem by sampling. Source arrows and uncapped prices are not inferred. Global closure remains open.
+
+Receipt: original proof SHA-256 8b75808fd139751333c7f4d9ac58e1b4fc1503d38ea68256552cbf2899df98b1 manifest aaa4dbe6400c98ce7e77d197296ce6a20df0bf81ed2326053df729fe07350804; independent root review 77f7a9de5c305247e460ec48bb6c3156b9eca5b209803e15de4a6233c96c83a6, root manifest bda18d8d4e30528ea8dc780d779456a4e743bc643d14f4b5f3ff5ea6d6fdb76e, audit archive dfa7f8ab9e1b2fead663abeb8f4486ad2ce949992f00fa98cee266a63f50e4a5.

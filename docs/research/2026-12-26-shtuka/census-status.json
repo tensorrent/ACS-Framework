@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-26",
+  "registered_wider_scope": 34998,
+  "historical_verified_attempted_exclusions": 34997,
+  "registered_unattempted": 1,
+  "complete_exclusion_theorem": false,
+  "unrestricted_global_bridge": "open",
+  "restricted_support_implication": {
+    "patterns": 28,
+    "separate_scope": true
+  },
+  "aggregate_replay_in_this_export": false,
+  "raw_full_registry_in_export": false,
+  "public_evidence_file_count": 10070,
+  "public_evidence_uncompressed_bytes": 199109990,
+  "public_evidence_archive_sha256": "ca9d4d3a7ff1ad9520174b35bbb1b672bad5e620b78590e3bf429945160cc89c",
+  "scope_warning": "Historical verified count, not an independently rerun aggregate theorem. One entry remains unattempted. Do not add restricted scope to the wider count.",
+  "public_evidence_parts": [
+    {
+      "file": "mathematical-evidence.zip.part01",
+      "bytes": 17000000,
+      "sha256": "0f9856180676adf214f74cd77f69624ed1fdfdda707e818d5620a62c8065e1f4"
+    },
+    {
+      "file": "mathematical-evidence.zip.part02",
+      "bytes": 15337194,
+      "sha256": "ddc648bc4245e96a5c43f01aff538d1f743f6fc604686d9bbdab3409c69e506b"
+    }
+  ]
+}

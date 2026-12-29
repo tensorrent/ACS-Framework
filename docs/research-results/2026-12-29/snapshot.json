@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-29",
+  "timezone": "America/New_York",
+  "status": "review-draft",
+  "global_comparison": "open",
+  "corpus": {
+    "evidence_grade": "integrity/provenance",
+    "pdf_instances": 805,
+    "distinct_pdf_contents": 232,
+    "additional_identical_copies": 573,
+    "distinct_document_pages": 3637,
+    "curated_pdfs": 76,
+    "curated_pages": 1161,
+    "curated_in_both_review_collections": 76,
+    "headings_matched": 40,
+    "archives_crc_passed": 10,
+    "proof_by_proof_review_complete": false
+  },
+  "m31": {
+    "evidence_grade": "historical provenance",
+    "registered": 34998,
+    "attempted": 34997,
+    "mapped": 34964,
+    "missing_historical_links": 33,
+    "unattempted": 1,
+    "anonymous_graph": {
+      "scope_nodes": 474,
+      "chunk_nodes": 211,
+      "edges": 314,
+      "components": 371,
+      "linked_components": 209,
+      "isolated_scope_nodes": 162,
+      "cycles": 0,
+      "direct_scope_pairs": 147,
+      "reachable_scope_pairs": 147
+    }
+  },
+  "synthetic_controls": {
+    "scope": "illustrative finite geometry; not source mathematics",
+    "visibility": {
+      "total_pairs": 169,
+      "one_aperture": 37,
+      "three_apertures": 67,
+      "open": 169,
+      "collective_targets_each": 13,
+      "three_aperture_common_targets": 0,
+      "reflection_checks": 169
+    },
+    "degree_two_bipartite_graphs": {
+      "total": 90,
+      "connected": 72,
+      "disconnected": 18
+    }
+  }
+}

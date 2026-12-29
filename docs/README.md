@@ -4,6 +4,8 @@
 
 ## Current findings and checks
 
+- [Research reports](research-results/README.md): dated evidence and scope reviews, including corpus integrity, graph provenance and elementary observation controls (review draft).
+
 - [24 September 2026 publication](publication/2026-09-24/README.md): the current consolidated results, corrections, limits, and reproducibility scope.
 - [Reproduction guide](REPRODUCTION.md): portable checks, manuscript builds, and optional research suites.
 - [Publication amendments](publication/2026-09-24/amendments.json): a specific update for each of the 33 earlier manuscripts.

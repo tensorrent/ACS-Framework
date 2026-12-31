@@ -12,8 +12,9 @@ and the full machine-parseable JSON payload into:
 import json
 from pathlib import Path
 
+from site_config import SITE_URL
+
 ROOT = Path(__file__).resolve().parents[1]
-SITE_URL = "https://tensorrent.github.io/ACS-Framework"
 REPO_URL = "https://github.com/tensorrent/ACS-Framework"
 
 INVARIABLES = [

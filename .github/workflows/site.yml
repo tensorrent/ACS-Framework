@@ -47,6 +47,10 @@ jobs:
           diff -r site/node_modules/katex/dist/fonts site/vendor/katex/fonts
       - name: Build and check the site offline
         run: python3 scripts/build_site.py
+      - name: Site tests
+        run: |
+          python3 -m unittest discover -s site/tests
+          node --test site/tests/site.test.mjs
       - name: Browser smoke test (desktop and phone, light and dark)
         shell: bash
         run: |

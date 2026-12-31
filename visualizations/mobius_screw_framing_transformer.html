@@ -11,6 +11,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Framing Transformer — Möbius-Screw Electron</title>
+<meta name="description" content="Interactive plates for the framed (2,1) torus curve: twist, writhe, self-linking and the SU(2) lift, computed live, including why the self-linking number does not explain g = 2.">
 <style>
   html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; }
@@ -26,7 +27,7 @@
     --panel-2:  #18232a;
     --ink:      #dbe4e8;
     --ink-dim:  #90a3ad;
-    --ink-faint:#5f7380;
+    --ink-faint:#8094a0;
     --rule:     #24333c;
     --brass:    #d6a04a;
     --brass-dim:#8a6526;
@@ -49,7 +50,7 @@
       --panel-2:  #f3f6f7;
       --ink:      #15212a;
       --ink-dim:  #556975;
-      --ink-faint:#8296a1;
+      --ink-faint:#566a76;
       --rule:     #d0d9dd;
       --brass:    #8d640f;
       --brass-dim:#b99548;
@@ -61,13 +62,13 @@
   }
   :root[data-theme="dark"] {
     --ground:#0d1317; --panel:#131c22; --panel-2:#18232a;
-    --ink:#dbe4e8; --ink-dim:#90a3ad; --ink-faint:#5f7380; --rule:#24333c;
+    --ink:#dbe4e8; --ink-dim:#90a3ad; --ink-faint:#8094a0; --rule:#24333c;
     --brass:#d6a04a; --brass-dim:#8a6526; --verd:#55ab9f; --verd-dim:#2f6b64;
     --crit:#d9706a; --grid:#1b262d;
   }
   :root[data-theme="light"] {
     --ground:#e9edef; --panel:#ffffff; --panel-2:#f3f6f7;
-    --ink:#15212a; --ink-dim:#556975; --ink-faint:#8296a1; --rule:#d0d9dd;
+    --ink:#15212a; --ink-dim:#556975; --ink-faint:#566a76; --rule:#d0d9dd;
     --brass:#8d640f; --brass-dim:#b99548; --verd:#1f6d65; --verd-dim:#63a49c;
     --crit:#a63b36; --grid:#e2e8ea;
   }
@@ -181,7 +182,9 @@
     flex-direction: column;
   }
   .canvas-holder { position: relative; width: 100%; background: var(--panel); }
-  canvas { display: block; width: 100%; touch-action: none; }
+  /* Only the drag-to-rotate plate takes sideways drags; vertical swipes always scroll the page. */
+  #cv-shape { touch-action: pan-y; cursor: grab; }
+  canvas { display: block; width: 100%; }
 
   figcaption {
     font-family: var(--mono);
@@ -367,11 +370,11 @@
   }
 </style>
 
-<div class="wrap">
+<main class="wrap">
 
   <header class="masthead">
     <div class="eyebrow">
-      <span>ACS Framework</span><span class="sep">/</span>
+      <span data-site-home>ACS Framework</span><span class="sep">/</span>
       <span>Flag Condensate</span><span class="sep">/</span>
       <span>Framed unknot</span><span class="sep">/</span>
       <span>26 Jul 2026</span>
@@ -417,7 +420,7 @@
       </p>
     </div>
     <figure>
-      <div class="canvas-holder"><canvas id="cv-shape" height="460"></canvas></div>
+      <div class="canvas-holder"><canvas id="cv-shape" role="img" aria-label="Framed (2,1) torus curve with its two-coloured ribbon; drag sideways to rotate" height="460"></canvas></div>
       <div class="controls">
         <div class="ctrl">
           <label for="s-tube">a / R</label>
@@ -482,7 +485,7 @@
       </p>
     </div>
     <figure>
-      <div class="canvas-holder"><canvas id="cv-cwf" height="300"></canvas></div>
+      <div class="canvas-holder"><canvas id="cv-cwf" role="img" aria-label="Twist, writhe and their sum plotted against the aspect ratio a over R" height="300"></canvas></div>
       <div class="controls">
         <div class="ctrl">
           <label for="s-cwf">a / R</label>
@@ -542,7 +545,7 @@ q(4π) = ( <b>−1</b>, 0, 0, 0 )   <span class="c">← the meridian half-angle 
       </div>
     </div>
     <figure>
-      <div class="canvas-holder"><canvas id="cv-lift" height="330"></canvas></div>
+      <div class="canvas-holder"><canvas id="cv-lift" role="img" aria-label="Four quaternion components plotted over one circuit of the curve" height="330"></canvas></div>
       <figcaption>
         Quaternion components across one circuit, φ from 0 to 4π. The longitude
         factor returns to +1 and contributes nothing; the sign is carried entirely by
@@ -573,7 +576,7 @@ q(4π) = ( <b>−1</b>, 0, 0, 0 )   <span class="c">← the meridian half-angle 
       </p>
     </div>
     <figure>
-      <div class="canvas-holder"><canvas id="cv-parity" height="300"></canvas></div>
+      <div class="canvas-holder"><canvas id="cv-parity" role="img" aria-label="Round circle with n framing twists and the resulting holonomy sign" height="300"></canvas></div>
       <div class="controls">
         <div class="ctrl">
           <label for="s-n">Framing twists n</label>
@@ -755,7 +758,7 @@ A = ½ ∮ r × dl<br><br>
       on this curve and the correction that follows.
     </p>
   </footer>
-</div>
+</main>
 
 <script>
 "use strict";
@@ -888,7 +891,7 @@ function fit(cv) {
   const bThroat = document.getElementById("t-throat"), rThroat = document.getElementById("r-throat");
 
   let yaw = 0.7, pitch = -0.52, dragging = false, lx = 0, ly = 0;
-  let auto = true, showFrame = true, t0 = performance.now();
+  let auto = !window.matchMedia("(prefers-reduced-motion: reduce)").matches, showFrame = true, t0 = performance.now();
 
   function rot(v) {
     const cy = Math.cos(yaw), sy = Math.sin(yaw);
@@ -1011,11 +1014,15 @@ function fit(cv) {
   cv.addEventListener("pointerup", e => { dragging = false; cv.releasePointerCapture(e.pointerId); });
   cv.addEventListener("pointercancel", () => { dragging = false; });
 
-  sTube.addEventListener("input", () => vTube.textContent = parseFloat(sTube.value).toFixed(3));
+  sTube.addEventListener("input", () => {
+    vTube.textContent = parseFloat(sTube.value).toFixed(3);
+    bThroat.setAttribute("aria-pressed", String(sTube.value >= 0.9));
+  });
   sWide.addEventListener("input", () => vWide.textContent = parseFloat(sWide.value).toFixed(2));
   bFrame.addEventListener("click", () => {
     showFrame = !showFrame; bFrame.setAttribute("aria-pressed", String(showFrame));
   });
+  bSpin.setAttribute("aria-pressed", String(auto));
   bSpin.addEventListener("click", () => {
     auto = !auto; bSpin.setAttribute("aria-pressed", String(auto));
   });

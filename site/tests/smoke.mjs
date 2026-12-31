@@ -46,6 +46,7 @@ const origin = `http://127.0.0.1:${server.address().port}`;
 
 const browser = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] });
 const problems = [];
+const warnings = [];
 await mkdir(shots, { recursive: true });
 for (const page of (await pages(root)).filter(p => !p.startsWith('visualizations/'))) {
   for (const view of VIEWS) {
@@ -60,6 +61,9 @@ for (const page of (await pages(root)).filter(p => !p.startsWith('visualizations
       await tab.goto(`${origin}/${page}`, { waitUntil: 'networkidle' });
       await tab.waitForTimeout(800);
       const state = await tab.evaluate(() => ({
+        // main clips sideways overflow, so page width alone cannot show a card that is cut off.
+        clipped: [...document.querySelectorAll('main article, main .readout-bar, main .paper-links, main h1, main h2, main h3')]
+          .filter(el => el.getBoundingClientRect().right > window.innerWidth + 1).map(el => el.className || el.textContent.trim().slice(0, 40)),
         overflow: document.documentElement.scrollWidth - window.innerWidth,
         scenes: [...document.querySelectorAll('[data-scene]')].map(el => ({
           id: el.dataset.scene,
@@ -68,6 +72,7 @@ for (const page of (await pages(root)).filter(p => !p.startsWith('visualizations
         })),
       }));
       if (state.overflow > 1) problems.push(`${tag}: page scrolls sideways by ${state.overflow}px`);
+      for (const c of state.clipped) warnings.push(`${tag}: cut off at the right edge: ${c}`);
       for (const s of state.scenes) if (!s.ok) problems.push(`${tag}: scene ${s.id} state ${s.state}`);
       await tab.screenshot({ path: join(shots, `${page.replace(/[/.]/g, '_')}-${view.name}-${scheme}.png`), fullPage: false });
       await context.close();
@@ -76,5 +81,5 @@ for (const page of (await pages(root)).filter(p => !p.startsWith('visualizations
 }
 await browser.close();
 server.close();
-console.log(JSON.stringify({ pages: (await pages(root)).length, problems }, null, 2));
+console.log(JSON.stringify({ pages: (await pages(root)).length, problems, warnings }, null, 2));
 process.exit(problems.length ? 1 : 0);

@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ACS Framework — Asymptotic Compatibility Synthesis Documentary &amp; Canonical Archive</title>
   <meta name="description" content="Self-contained interactive scientific documentary, T1–T4 claim and elimination ledger, and 35-paper canonical archive for the Asymptotic Compatibility Synthesis (ACS) Framework by Bradley Wallace (TensorRent).">
+  <script>
+    // Apply the saved theme before first paint.
+    try { const t = localStorage.getItem('acs-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}
+  </script>
   <link rel="stylesheet" href="./vendor/katex/katex.min.css">
   <link rel="stylesheet" href="./styles.css">
   <link rel="alternate" type="text/plain" title="ACS Framework Structured LLM Corpus (llm.txt)" href="./llm.txt">
@@ -21,6 +25,7 @@
   <script type="module" src="./app.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#overview">
@@ -45,7 +50,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <!-- Hero & Executive Overview -->
     <section id="overview" class="hero">
       <div class="container">
@@ -59,7 +64,7 @@
           epistemic ledger where falsified closures (<strong>T4</strong>) are preserved alongside machine-checked proofs (<strong>T1</strong>).
         </p>
 
-        <div class="hero-equation-box">
+        <div class="hero-equation-box" tabindex="0" role="group" aria-label="Core bridge equation, scrolls sideways">
           <div class="hero-equation-label">Core Bridge · Baker–Campbell–Hausdorff to Teleparallel Equivalence (BCH–TE Morphism, Tier T1/T2)</div>
           <div data-math="\Phi_{\text{BCH}\to\text{TE}}\bigl(\log(e^{\varepsilon A}e^{\varepsilon B}) - \varepsilon(A+B)\bigr) = \frac{\varepsilon^2}{2}\,\Phi_{\text{BCH}\to\text{TE}}([A,B]) + \mathcal{O}(\varepsilon^3) = \frac{\varepsilon^2}{2}\,T^{a}{}_{\mu\nu}\,e_{a}\otimes dx^\mu\wedge dx^\nu + \mathcal{O}(\varepsilon^3), \quad \mathbb{T} = -\mathring{R} + 2\mathring{\nabla}_\mu(T_\nu{}^{\nu\mu})" data-display="block"></div>
         </div>
@@ -93,7 +98,7 @@
 
         <div class="scope-grid">
           <div class="scope-panel verified-spine">
-            <h3><span class="tier-badge tier-T1">T1 / T2</span> Verified Analytical &amp; Continuum Spine</h3>
+            <h2 class="scope-title"><span class="tier-badge tier-T1">T1 / T2</span> Verified Analytical &amp; Continuum Spine</h2>
             <ul>
               <li><strong>BCH–TE Morphism (T1):</strong> Exact mapping from second-order BCH Lie commutator to axial/vector Cartan torsion, verified to <span class="mono">9.14e-16</span> machine precision.</li>
               <li><strong>Möbius <span data-math="\mathbb{Z}_2"></span> Holonomy (T1):</strong> Non-orientable <span data-math="\pi"></span>-twist framing enforces <span data-math="\mathbf{F}(\theta+2\pi)=-\mathbf{F}(\theta)"></span> and <span data-math="4\pi"></span> spinor periodicity vs <span data-math="2\pi"></span> orientable control.</li>
@@ -102,7 +107,7 @@
             </ul>
           </div>
           <div class="scope-panel non-claims">
-            <h3><span class="tier-badge tier-T4">T3 / T4</span> Explicit Non-Claims &amp; Scope Boundaries</h3>
+            <h2 class="scope-title"><span class="tier-badge tier-T4">T3 / T4</span> Explicit Non-Claims &amp; Scope Boundaries</h2>
             <ul>
               <li><strong>No Proof of the Riemann Hypothesis:</strong> ACS does <em>not</em> prove RH and constructs no self-adjoint Hilbert–Pólya operator; global spectral closure is formally falsified (<strong>T4</strong>).</li>
               <li><strong><span data-math="\mathfrak{sl}(3,\mathbb{R})"></span> Selection is T3 Numerical:</strong> Strict algebraic rank uniqueness is falsified by the rank-2 exceptional Lie algebra <span data-math="\mathfrak{g}_2"></span> (<span data-math="\dim\mathfrak{g}_2 = 14 > 8"></span>, <strong>T4</strong>).</li>
@@ -129,12 +134,12 @@
         <div class="scenes-stack">
           <!-- Scene 1: Mobius Framing -->
           <article class="scene-card">
-            <div class="scene-viewport" data-scene="mobius-framing">
+            <div class="scene-viewport" data-scene="mobius-framing" data-scene-label="Interactive 3D strip with k half-turns; the slider values are described in the readout">
               <div class="scene-hud">
                 <span class="scene-chip">SCENE 01 · MÖBIUS FRAMING BUNDLE</span>
                 <span class="scene-chip">TIER T1 ANALYTICAL</span>
               </div>
-              <img class="scene-fallback" src="assets/mobius-framing.svg" alt="Deterministic fallback diagram of the Möbius framing bundle and Z2 spinor double cover">
+              <img class="scene-fallback" src="assets/mobius-framing.svg" alt="Still diagram shown when 3D is unavailable: the (2,1) Möbius-screw framed loop, a centre line with a ribbon edge on each side">
             </div>
             <div class="scene-panel">
               <div>
@@ -157,7 +162,7 @@
                   <label for="ctrl-mobius-phase"><span>Transport Azimuth <span data-math="\theta / \pi \in [0, 4]"></span></span></label>
                   <input id="ctrl-mobius-phase" type="range" min="0" max="4" step="0.05" value="0.65">
                 </div>
-                <div id="readout-mobius" class="readout-bar">Initializing Möbius holonomy readout…</div>
+                <div id="readout-mobius" class="readout-bar" role="status"></div>
                 <div class="paper-links">
                   <a class="btn-link primary" href="visualizations/mobius_screw_framing_transformer.html">Launch Full Framing Simulator</a>
                   <a class="btn-link" href="papers/notes/Framing_Transformer_Spin_Parity.pdf">Framing Transformer (PDF)</a>
@@ -168,12 +173,12 @@
 
           <!-- Scene 2: Palatini Attractor -->
           <article class="scene-card">
-            <div class="scene-viewport" data-scene="palatini-attractor">
+            <div class="scene-viewport" data-scene="palatini-attractor" data-scene-label="Interactive 3D surface with a marker at the chosen e-fold count; the values are described in the readout">
               <div class="scene-hud">
                 <span class="scene-chip">SCENE 02 · PALATINI–STAROBINSKY ATTRACTOR</span>
                 <span class="scene-chip">TIER T2 CONTINUUM</span>
               </div>
-              <img class="scene-fallback" src="assets/palatini-attractor.svg" alt="Deterministic fallback diagram of the Palatini-Starobinsky inflationary attractor and tracker flow">
+              <img class="scene-fallback" src="assets/palatini-attractor.svg" alt="Still diagram shown when 3D is unavailable: the sl(3,R) closure attractor inside sl(4,R), with its 5+3 split of torsion and Lorentz generators">
             </div>
             <div class="scene-panel">
               <div>
@@ -195,7 +200,7 @@
                   <label for="ctrl-palatini-xi"><span>Non-Minimal Coupling <span data-math="\log_{10}\xi \in [1, 5]"></span></span></label>
                   <input id="ctrl-palatini-xi" type="range" min="1" max="5" step="0.1" value="3.5">
                 </div>
-                <div id="readout-palatini" class="readout-bar">Initializing Palatini phase-flow readout…</div>
+                <div id="readout-palatini" class="readout-bar" role="status"></div>
                 <div class="paper-links">
                   <a class="btn-link primary" href="papers/core_trilogy/Palatini_Gauge_Attractor.pdf">Paper A · Palatini Attractor (PDF)</a>
                   <a class="btn-link" href="papers/updates/ACS_Action_Identifiability.pdf">Scalar Identifiability (PDF)</a>
@@ -206,12 +211,12 @@
 
           <!-- Scene 3: Critical Seam -->
           <article class="scene-card">
-            <div class="scene-viewport" data-scene="critical-seam">
+            <div class="scene-viewport" data-scene="critical-seam" data-scene-label="Interactive 3D relief with a probe line at the chosen real part; the values are described in the readout">
               <div class="scene-hud">
                 <span class="scene-chip">SCENE 03 · CRITICAL-LINE SYMMETRY SEAM</span>
                 <span class="scene-chip">TIER T3 NUMERICAL / T4 AUDIT</span>
               </div>
-              <img class="scene-fallback" src="assets/critical-seam.svg" alt="Deterministic fallback diagram of the critical-line symmetry seam and surrogate discriminant relief">
+              <img class="scene-fallback" src="assets/critical-seam.svg" alt="Still diagram shown when 3D is unavailable: a closed circle at real part one half beside an outward spiral at real part 0.68">
             </div>
             <div class="scene-panel">
               <div>
@@ -234,7 +239,7 @@
                   <label for="ctrl-seam-relief"><span>Discriminant Relief Scale</span></label>
                   <input id="ctrl-seam-relief" type="range" min="0.5" max="1.6" step="0.05" value="1.0">
                 </div>
-                <div id="readout-seam" class="readout-bar">Initializing critical-seam probe readout…</div>
+                <div id="readout-seam" class="readout-bar" role="status"></div>
                 <div class="paper-links">
                   <a class="btn-link primary" href="visualizations/acs_q_plane_confinement_simulator.html">Launch q-Plane Simulator</a>
                   <a class="btn-link" href="papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf">Paper B · Critical Line (PDF)</a>
@@ -392,19 +397,20 @@
 
         <div class="filter-toolbar">
           <div class="pill-group" role="group" aria-label="Filter claims by verification tier">
-            <button type="button" class="filter-pill active" data-tier-filter="ALL">All Tiers</button>
-            <button type="button" class="filter-pill" data-tier-filter="T1">T1 · Machine-Verified</button>
-            <button type="button" class="filter-pill" data-tier-filter="T2">T2 · Proved in Paper</button>
-            <button type="button" class="filter-pill" data-tier-filter="T3">T3 · Numerical</button>
-            <button type="button" class="filter-pill" data-tier-filter="T4">T4 · Falsified</button>
+            <button type="button" class="filter-pill active" aria-pressed="true" data-tier-filter="ALL">All Tiers</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-tier-filter="T1">T1 · Machine-Verified</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-tier-filter="T2">T2 · Proved in Paper</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-tier-filter="T3">T3 · Numerical</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-tier-filter="T4">T4 · Falsified</button>
           </div>
           <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-            <span id="claims-count" class="mono" style="font-size:0.78rem;color:var(--fg-muted);">Loading claims…</span>
+            <span id="claims-count" role="status" class="mono" style="font-size:0.78rem;color:var(--fg-muted);">Loading claims…</span>
             <input id="claims-search" type="search" class="search-input" placeholder="Search claims, metrics, scripts…" aria-label="Search claims">
           </div>
         </div>
 
         <div id="claims-grid" class="claims-grid"></div>
+        <noscript><p class="list-note">The filterable ledger needs JavaScript. The same entries are in <a href="data/claims.json">claims.json</a> or <a href="llm.txt">llm.txt</a>.</p></noscript>
       </div>
     </section>
 
@@ -422,21 +428,22 @@
 
         <div class="filter-toolbar">
           <div class="pill-group" role="group" aria-label="Filter manuscripts by collection">
-            <button type="button" class="filter-pill active" data-group-filter="ALL">All (35)</button>
-            <button type="button" class="filter-pill" data-group-filter="Current consolidations">Current Consolidations (2)</button>
-            <button type="button" class="filter-pill" data-group-filter="Foundational papers">Foundational Trilogy (4)</button>
-            <button type="button" class="filter-pill" data-group-filter="Companion notes">Companion Notes (13)</button>
-            <button type="button" class="filter-pill" data-group-filter="Methodology">Methodology (5)</button>
-            <button type="button" class="filter-pill" data-group-filter="Later research sequence">Later FF06 Sequence (8)</button>
-            <button type="button" class="filter-pill" data-group-filter="Monographs and engineering">Monographs &amp; PDR (3)</button>
+            <button type="button" class="filter-pill active" aria-pressed="true" data-group-filter="ALL">All (35)</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-group-filter="Current consolidations">Current Consolidations (2)</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-group-filter="Foundational papers">Foundational Trilogy (4)</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-group-filter="Companion notes">Companion Notes (13)</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-group-filter="Methodology">Methodology (5)</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-group-filter="Later research sequence">Later FF06 Sequence (8)</button>
+            <button type="button" class="filter-pill" aria-pressed="false" data-group-filter="Monographs and engineering">Monographs &amp; PDR (3)</button>
           </div>
           <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
-            <span id="catalog-count" class="mono" style="font-size:0.78rem;color:var(--fg-muted);">Loading catalog…</span>
+            <span id="catalog-count" role="status" class="mono" style="font-size:0.78rem;color:var(--fg-muted);">Loading catalog…</span>
             <input id="catalog-search" type="search" class="search-input" placeholder="Search 35 manuscripts by title or topic…" aria-label="Search manuscripts">
           </div>
         </div>
 
         <div id="catalog-grid" class="catalog-grid"></div>
+        <noscript><p class="list-note">The filterable library needs JavaScript. The same entries are in <a href="data/catalog.json">catalog.json</a> or <a href="llm.txt">llm.txt</a>.</p></noscript>
       </div>
     </section>
 
@@ -447,11 +454,11 @@
           <h2 class="section-title">Research Corrections and Amendments</h2>
           <p class="section-desc">These dated notes preserve earlier claims and document what was corrected. They do not claim a proof of the Riemann Hypothesis.</p>
         </div>
-        <ul>
+        <ul class="corrections-list">
           <li><a href="https://github.com/tensorrent/ACS-Framework/tree/1636cdffa261a5e154a2a84067425d8864a621f6/docs/legacy-research">December 10: Legacy RH research review</a>. Exact counterexamples to earlier phase-bound and matrix-positivity claims, with a replayable checker.</li>
           <li><a href="https://github.com/tensorrent/ACS-Framework/blob/a31faf5f2b03ce2306abdfe7966b2623d75125b0/docs/legacy-research/Prime-Shadow-Correction-2026-12-14.md">December 14: The Shape Behind the Line</a>. An append-only correction to the October 2025 Prime Shadow draft, with a testable overlay proposal and a boundary on what zero heights can identify.</li>
           <li><a href="https://github.com/tensorrent/ACS-Framework/blob/a31faf5f2b03ce2306abdfe7966b2623d75125b0/docs/legacy-research/projection-receipt.json">Exact-arithmetic projection receipt</a>. A synthetic example with identical ordinates and different real parts, not a claim about the actual zeta zeros.</li>
-                  <li><a href="research/zeta-moire-line/">December 16: The Zeta Moiré Line</a>. A dated research note with an exact non-identifiability result and an independently reproduced finite-window experiment.</li>
+          <li><a href="research/zeta-moire-line/">December 16: The Zeta Moiré Line</a>. A dated research note with an exact non-identifiability result and an independently reproduced finite-window experiment.</li>
         </ul>
       </div>
     </section>
@@ -481,9 +488,9 @@
           <div class="scope-panel">
             <h3>Headless Browser Smoke &amp; GitHub Pages Pipeline</h3>
             <ul>
-              <li><strong>Playwright Matrix (<span class="mono">site/tests/smoke.mjs</span>):</strong> Opens every built page at desktop (<span class="mono">1440×900</span>) and phone (<span class="mono">390×844</span>) viewports across both <span class="mono">light</span> and <span class="mono">dark</span> color schemes.</li>
+              <li><strong>Playwright Matrix (<span class="mono">site/tests/smoke.mjs</span>):</strong> Opens the main page, research notes and disclosures at desktop (<span class="mono">1440×900</span>) and phone (<span class="mono">390×844</span>) viewports across both <span class="mono">light</span> and <span class="mono">dark</span> color schemes.</li>
               <li><strong>Zero-External-Request Gate:</strong> Fails immediately on any console error, uncaught exception, horizontal overflow (<span class="mono">scrollWidth - innerWidth &gt; 1</span>), or network request leaving <span class="mono">127.0.0.1</span>.</li>
-              <li><strong>SHA-Pinned GitHub Actions (<span class="mono">.github/workflows/site.yml</span>):</strong> Runs navigation checks, builds the site, executes the Playwright smoke matrix, archives screenshots, and deploys to GitHub Pages.</li>
+              <li><strong>SHA-Pinned GitHub Actions (<span class="mono">.github/workflows/site.yml</span>):</strong> Checks the vendored files, builds the site and its link audit, executes the Playwright smoke matrix, archives screenshots, and deploys to GitHub Pages.</li>
             </ul>
           </div>
           <div class="scope-panel">

@@ -1,13 +1,20 @@
 // ACS Framework — Self-contained Documentary Application (ES Module)
 // Zero external runtime dependencies; uses vendored three@0.186.1 and katex@0.19.0.
 
-import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+// three.js is loaded on demand (see initScenes) so a browser that cannot load it still gets the
+// maths, ledger, library, timeline and slider readouts.
+let THREE;
+let OrbitControls;
+
+const THEME_KEY = 'acs-theme';
 
 function renderMathIn(root = document) {
-  if (!window.katex) return;
   for (const el of root.querySelectorAll('[data-math]')) {
     const tex = el.getAttribute('data-math') || '';
+    if (!window.katex) {
+      el.textContent = tex; // Show the source rather than a blank gap.
+      continue;
+    }
     const displayMode = el.getAttribute('data-display') === 'block';
     try {
       window.katex.render(tex, el, { displayMode, throwOnError: false, strict: false });
@@ -31,10 +38,64 @@ function initThemeToggle() {
     const explicit = document.documentElement.dataset.theme;
     const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     const currentDark = explicit ? explicit === 'dark' : systemDark;
-    document.documentElement.dataset.theme = currentDark ? 'light' : 'dark';
+    const next = currentDark ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try {
+      localStorage.setItem(THEME_KEY, next);
+    } catch {
+      // Storage can be blocked; the choice then lasts for this page view only.
+    }
     updateLabel();
   });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', updateLabel);
   updateLabel();
+}
+
+// Slider readouts are plain arithmetic, so they work with or without WebGL.
+export function mobiusReadout(k, phasePi) {
+  // Snap float noise at the zero crossings so they never print as "-0.000".
+  const c = Math.cos((k * phasePi * Math.PI) / 2);
+  const frame = Math.abs(c) < 5e-4 ? 0 : c;
+  const odd = k % 2 === 1;
+  const topology = odd ? 'Non-orientable Z_2 double cover (4π period)' : 'Orientable cylinder (2π period)';
+  return `k = ${k} half-turn${k === 1 ? '' : 's'} | θ = ${phasePi.toFixed(2)}π | cos(kθ/2) = ${frame.toFixed(3)} | Hol(γ) = (-1)^k = ${odd ? '-1' : '+1'} | ${topology}`;
+}
+
+export function palatiniReadout(efolds, logXi) {
+  const ns = 1 - 2 / efolds;
+  const rMetric = 12 / (efolds * efolds);
+  const rPalatini = 2 / (Math.pow(10, logXi) * efolds * efolds);
+  return `N = ${efolds} e-folds | n_s = ${ns.toFixed(4)} | r_R2 = ${rMetric.toFixed(4)} | r_Palatini(ξ=10^${logXi.toFixed(1)}) = ${rPalatini.toExponential(2)} | Tracker: φ^(-2)`;
+}
+
+export function seamReadout(sigma) {
+  const defect = Math.abs(sigma - 0.5);
+  // The slider moves in steps of 0.01, so only 0.50 itself is on the seam.
+  const status = defect < 0.005
+    ? 'On Critical Seam (σ = 1/2, ξ(s)=ξ(1-s) self-dual)'
+    : `Off-axis slice |σ - 1/2| = ${defect.toFixed(3)} (reflection-paired with ${(1 - sigma).toFixed(2)})`;
+  return `Probe σ = ${sigma.toFixed(2)} | ${status} | Tier: T3 Numerical / T4 Global Closure Falsified`;
+}
+
+function initReadouts() {
+  const wire = (readoutId, inputIds, text) => {
+    const out = document.getElementById(readoutId);
+    const inputs = inputIds.map(id => document.getElementById(id));
+    if (!out || inputs.some(i => !i)) return;
+    const update = () => {
+      out.textContent = text(...inputs.map(i => Number(i.value)));
+    };
+    for (const i of inputs) i.addEventListener('input', update);
+    update();
+  };
+  wire('readout-mobius', ['ctrl-mobius-twist', 'ctrl-mobius-phase'], mobiusReadout);
+  wire('readout-palatini', ['ctrl-palatini-efolds', 'ctrl-palatini-xi'], palatiniReadout);
+  wire('readout-seam', ['ctrl-seam-sigma'], seamReadout);
+}
+
+function disposeObject(obj) {
+  obj.geometry?.dispose();
+  for (const m of [obj.material].flat()) m?.dispose();
 }
 
 function createRenderer(host) {
@@ -87,16 +148,17 @@ function buildMobiusScene(host) {
 
   function rebuildGeometry(halfTurns, phasePi) {
     if (meshObj) {
-      meshObj.geometry.dispose();
+      disposeObject(meshObj);
       rootGroup.remove(meshObj);
     }
     if (wireObj) {
-      wireObj.geometry.dispose();
+      disposeObject(wireObj);
       rootGroup.remove(wireObj);
     }
     while (markerGroup.children.length) {
-      const c = markerGroup.children.pop();
-      if (c.geometry) c.geometry.dispose();
+      const c = markerGroup.children[markerGroup.children.length - 1];
+      markerGroup.remove(c);
+      disposeObject(c);
     }
 
     const uSteps = 120;
@@ -170,14 +232,6 @@ function buildMobiusScene(host) {
     const rodGeom = new THREE.BufferGeometry().setFromPoints([pEdgeNeg, pCenter, pEdgePos]);
     const rod = new THREE.Line(rodGeom, new THREE.LineBasicMaterial({ color: 0xfbbf24 }));
     markerGroup.add(rod);
-
-    const readout = document.getElementById('readout-mobius');
-    if (readout) {
-      const holonomy = Math.cos((halfTurns * theta) / 2);
-      const sheet = holonomy >= 0 ? '+1 (Primary Sheet)' : '-1 (Spinor Inverted Sheet)';
-      const topology = halfTurns % 2 === 1 ? 'Non-orientable Z_2 double cover (4π period)' : 'Orientable cylinder (2π period)';
-      readout.textContent = `k = ${halfTurns} half-turn(s) | θ = ${phasePi.toFixed(2)}π | cos(kθ/2) = ${holonomy.toFixed(3)} | Holonomy: ${sheet} | ${topology}`;
-    }
   }
 
   const twistInput = document.getElementById('ctrl-mobius-twist');
@@ -217,8 +271,9 @@ function buildPalatiniScene(host) {
 
   function rebuildFlow(efolds, logXi) {
     while (rootGroup.children.length) {
-      const c = rootGroup.children.pop();
-      if (c.geometry) c.geometry.dispose();
+      const c = rootGroup.children[rootGroup.children.length - 1];
+      rootGroup.remove(c);
+      disposeObject(c);
     }
 
     // 3D Potential trough + phase space trajectories converging to the attractor spine
@@ -299,15 +354,6 @@ function buildPalatiniScene(host) {
     );
     marker.position.set(xN, 0, zN);
     rootGroup.add(marker);
-
-    const readout = document.getElementById('readout-palatini');
-    if (readout) {
-      const xi = Math.pow(10, logXi);
-      const ns = 1 - 2 / efolds;
-      const rMetric = 12 / (efolds * efolds);
-      const rPalatini = 2 / (xi * efolds * efolds);
-      readout.textContent = `N = ${efolds} e-folds | n_s = ${ns.toFixed(4)} | r_R2 = ${rMetric.toFixed(4)} | r_Palatini(ξ=10^${logXi.toFixed(1)}) = ${rPalatini.toExponential(2)} | Tracker: φ^(-2)`;
-    }
   }
 
   const efoldsInput = document.getElementById('ctrl-palatini-efolds');
@@ -355,8 +401,9 @@ function buildCriticalSeamScene(host) {
 
   function rebuildSeam(sigmaProbe, reliefScale) {
     while (rootGroup.children.length) {
-      const c = rootGroup.children.pop();
-      if (c.geometry) c.geometry.dispose();
+      const c = rootGroup.children[rootGroup.children.length - 1];
+      rootGroup.remove(c);
+      disposeObject(c);
     }
 
     const sSteps = 48;
@@ -427,13 +474,6 @@ function buildCriticalSeamScene(host) {
       new THREE.LineBasicMaterial({ color: 0xfbbf24 })
     );
     rootGroup.add(probeLine);
-
-    const readout = document.getElementById('readout-seam');
-    if (readout) {
-      const defect = Math.abs(sigmaProbe - 0.5);
-      const status = defect < 0.015 ? 'On Critical Seam (σ = 1/2, ξ(s)=ξ(1-s) self-dual)' : `Off-axis slice |σ - 1/2| = ${defect.toFixed(3)} (reflection-paired with ${(1 - sigmaProbe).toFixed(2)})`;
-      readout.textContent = `Probe σ = ${sigmaProbe.toFixed(2)} | ${status} | Tier: T3 Numerical / T4 Global Closure Falsified`;
-    }
   }
 
   const sigmaInput = document.getElementById('ctrl-seam-sigma');
@@ -450,7 +490,26 @@ function buildCriticalSeamScene(host) {
   return { renderer, scene, camera, controls, rootGroup };
 }
 
-function initScenes() {
+async function loadThree() {
+  try {
+    [THREE, { OrbitControls }] = await Promise.all([
+      import('three'),
+      import('three/addons/controls/OrbitControls.js'),
+    ]);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function initScenes() {
+  const hosts = [...document.querySelectorAll('[data-scene]')];
+  if (!hosts.length) return;
+  if (!(await loadThree())) {
+    for (const host of hosts) host.dataset.state = 'fallback';
+    return;
+  }
+
   const builders = {
     'mobius-framing': buildMobiusScene,
     'palatini-attractor': buildPalatiniScene,
@@ -460,7 +519,7 @@ function initScenes() {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const activeScenes = [];
 
-  for (const host of document.querySelectorAll('[data-scene]')) {
+  for (const host of hosts) {
     const id = host.dataset.scene;
     const builder = builders[id];
     if (!builder) {
@@ -469,11 +528,23 @@ function initScenes() {
     }
     try {
       const instance = builder(host);
-      host.prepend(instance.renderer.domElement);
+      const canvas = instance.renderer.domElement;
+      host.prepend(canvas);
+      // OrbitControls turns off touch scrolling, which would trap a phone reader on the canvas.
+      // Vertical swipes scroll the page; sideways drags turn the scene.
+      canvas.style.touchAction = 'pan-y';
+      canvas.setAttribute('role', 'img');
+      canvas.setAttribute('aria-label', host.dataset.sceneLabel || id);
+      const render = () => instance.renderer.render(instance.scene, instance.camera);
+      if (reducedMotion) {
+        // No animation loop here, so drags have to draw their own frame.
+        instance.controls.enableDamping = false;
+        instance.controls.addEventListener('change', render);
+      }
       instance.controls.update();
-      instance.renderer.render(instance.scene, instance.camera);
+      render();
       host.dataset.state = 'running';
-      activeScenes.push({ host, ...instance });
+      activeScenes.push({ host, visible: true, ...instance });
 
       const ro = new ResizeObserver(() => {
         const w = Math.max(host.clientWidth || 640, 280);
@@ -481,7 +552,7 @@ function initScenes() {
         instance.camera.aspect = w / h;
         instance.camera.updateProjectionMatrix();
         instance.renderer.setSize(w, h, false);
-        instance.renderer.render(instance.scene, instance.camera);
+        render();
       });
       ro.observe(host);
     } catch {
@@ -490,35 +561,99 @@ function initScenes() {
   }
 
   if (!reducedMotion && activeScenes.length > 0) {
+    let running = false;
     const tick = () => {
-      for (const s of activeScenes) {
+      const visible = activeScenes.filter(s => s.visible);
+      if (!visible.length) {
+        running = false;
+        return;
+      }
+      for (const s of visible) {
         s.rootGroup.rotation.z += 0.0018;
         s.controls.update();
         s.renderer.render(s.scene, s.camera);
       }
       requestAnimationFrame(tick);
     };
-    requestAnimationFrame(tick);
+    const start = () => {
+      if (running) return;
+      running = true;
+      requestAnimationFrame(tick);
+    };
+    // Only draw scenes that are on screen; three permanent WebGL loops drain a phone battery.
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        for (const e of entries) activeScenes.find(s => s.host === e.target).visible = e.isIntersecting;
+        start();
+      }, { rootMargin: '100px' });
+      for (const s of activeScenes) io.observe(s.host);
+    }
+    start();
   }
 }
 
-async function initDataExplorers() {
-  try {
-    const [claimsRes, catalogRes, timelineRes] = await Promise.all([
-      fetch('./data/claims.json'),
-      fetch('./data/catalog.json'),
-      fetch('./data/timeline.json'),
-    ]);
-    const claimsData = await claimsRes.json();
-    const catalogData = await catalogRes.json();
-    const timelineData = await timelineRes.json();
+const HTML_ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+export const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => HTML_ESCAPES[ch]);
 
-    renderClaimsExplorer(claimsData.claims || []);
-    renderCatalogExplorer(catalogData.papers || []);
-    renderTimeline(timelineData.events || []);
-  } catch (err) {
-    console.warn('Data explorer initialization warning:', err);
+// Case- and accent-insensitive, so "mobius" finds "Möbius"; curly primes match straight ones.
+export const fold = value =>
+  String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[′’]/g, "'").toLowerCase();
+
+export const matches = (fields, query) => {
+  const hay = fold(fields.join(' '));
+  return fold(query).split(/\s+/).filter(Boolean).every(word => hay.includes(word));
+};
+
+async function loadJson(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+  return res.json();
+}
+
+async function initDataExplorers() {
+  // Each list loads on its own, so one missing file cannot blank the other two.
+  const load = async (path, render, targetId, countId, name) => {
+    try {
+      render(await loadJson(path));
+    } catch (err) {
+      console.warn('Data explorer initialization warning:', err);
+      const target = document.getElementById(targetId);
+      const count = countId && document.getElementById(countId);
+      if (count) count.textContent = 'Not loaded';
+      if (target) {
+        target.innerHTML = `<p class="list-note" role="alert">The ${name} could not be loaded. Reload the page, or open <a href="${path}">the data file</a>.</p>`;
+      }
+    }
+  };
+  await Promise.all([
+    load('data/claims.json', d => renderClaimsExplorer(d.claims || []), 'claims-grid', 'claims-count', 'claim ledger'),
+    load('data/catalog.json', d => renderCatalogExplorer(d.papers || []), 'catalog-grid', 'catalog-count', 'manuscript list'),
+    load('data/timeline.json', d => renderTimeline(d.events || []), 'timeline-list', null, 'timeline'),
+  ]);
+}
+
+const noMatches = what =>
+  `<p class="list-note">No ${what} match. <button type="button" class="filter-pill" data-reset>Clear search and filter</button></p>`;
+
+function setActive(buttons, active) {
+  for (const b of buttons) {
+    b.classList.toggle('active', b === active);
+    b.setAttribute('aria-pressed', String(b === active));
   }
+}
+
+// Lists render above #pipeline, #provenance and others after the browser has already jumped to the
+// link target. Put the reader back on it unless they have started moving.
+function keepHashTarget() {
+  // On reload or Back the browser restores the reader's own position; leave that alone.
+  let moved = ['reload', 'back_forward'].includes(performance.getEntriesByType?.('navigation')[0]?.type);
+  for (const type of ['wheel', 'touchmove', 'keydown', 'pointerdown']) {
+    window.addEventListener(type, () => { moved = true; }, { once: true, passive: true });
+  }
+  return () => {
+    if (moved || location.hash.length < 2) return;
+    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+  };
 }
 
 function renderClaimsExplorer(claims) {
@@ -534,31 +669,29 @@ function renderClaimsExplorer(claims) {
   const update = () => {
     const filtered = claims.filter(c => {
       const matchTier = activeTier === 'ALL' || c.tier === activeTier;
-      const hay = `${c.id} ${c.claim} ${c.domain} ${c.metric} ${c.scope} ${c.axis}`.toLowerCase();
-      const matchQuery = !query || hay.includes(query);
-      return matchTier && matchQuery;
+      return matchTier && matches([c.id, c.claim, c.domain, c.metric, c.scope, c.axis, c.script], query);
     });
 
     if (countEl) {
       countEl.textContent = `Showing ${filtered.length} of ${claims.length} audited claims`;
     }
 
-    grid.innerHTML = filtered
+    grid.innerHTML = !filtered.length ? noMatches('claims') : filtered
       .map(
         c => `
-      <article class="claim-card" data-tier="${c.tier}">
+      <article class="claim-card" data-tier="${esc(c.tier)}">
         <div class="claim-meta">
-          <span class="tier-badge tier-${c.tier}">${c.tier} · ${c.axis}</span>
-          <span class="claim-id">${c.id} · ${c.domain}</span>
+          <span class="tier-badge tier-${esc(c.tier)}">${esc(c.tier)} · ${esc(c.axis)}</span>
+          <span class="claim-id">${esc(c.id)} · ${esc(c.domain)}</span>
         </div>
-        <h3 class="claim-title">${c.claim}</h3>
-        <div class="equation-block mono">${c.metric}</div>
-        <p class="claim-summary">${c.scope}</p>
+        <h3 class="claim-title">${esc(c.claim)}</h3>
+        <div class="equation-block mono">${esc(c.metric)}</div>
+        <p class="claim-summary">${esc(c.scope)}</p>
         <div class="claim-footer">
-          <span>${c.script}</span>
+          <span>${esc(c.script)}</span>
           <div style="display:flex;gap:0.4rem;">
-            <a href="${c.pdf}" class="btn-link primary">PDF</a>
-            <a href="${c.tex}" class="btn-link">LaTeX</a>
+            <a href="${esc(c.pdf)}" class="btn-link primary" aria-label="PDF for ${esc(c.id)}">PDF</a>
+            <a href="${esc(c.tex)}" class="btn-link" aria-label="LaTeX for ${esc(c.id)}">LaTeX</a>
           </div>
         </div>
       </article>
@@ -569,18 +702,29 @@ function renderClaimsExplorer(claims) {
 
   for (const btn of pillButtons) {
     btn.addEventListener('click', () => {
-      for (const b of pillButtons) b.classList.remove('active');
-      btn.classList.add('active');
+      setActive(pillButtons, btn);
       activeTier = btn.getAttribute('data-tier-filter') || 'ALL';
       update();
     });
   }
 
   searchInput?.addEventListener('input', e => {
-    query = (e.target.value || '').trim().toLowerCase();
+    query = e.target.value || '';
     update();
   });
 
+  grid.addEventListener('click', e => {
+    if (!e.target.closest('[data-reset]')) return;
+    activeTier = 'ALL';
+    query = '';
+    if (searchInput) searchInput.value = '';
+    setActive(pillButtons, pillButtons.find(b => b.dataset.tierFilter === 'ALL'));
+    update();
+    searchInput?.focus();
+  });
+
+  // Firefox restores the search text on reload, so start from what the box holds.
+  query = searchInput?.value || '';
   update();
 }
 
@@ -597,27 +741,25 @@ function renderCatalogExplorer(papers) {
   const update = () => {
     const filtered = papers.filter(p => {
       const matchGroup = activeGroup === 'ALL' || p.group === activeGroup;
-      const hay = `${p.label} ${p.group} ${p.summary} ${p.pdf} ${p.source}`.toLowerCase();
-      const matchQuery = !query || hay.includes(query);
-      return matchGroup && matchQuery;
+      return matchGroup && matches([p.label, p.group, p.summary, p.pdf, p.source], query);
     });
 
     if (countEl) {
       countEl.textContent = `Showing ${filtered.length} of ${papers.length} canonical manuscripts`;
     }
 
-    grid.innerHTML = filtered
+    grid.innerHTML = !filtered.length ? noMatches('manuscripts') : filtered
       .map(
         p => `
-      <article class="paper-card" data-group="${p.group}">
+      <article class="paper-card" data-group="${esc(p.group)}">
         <div class="paper-top">
-          <span class="paper-group-tag">${p.group}</span>
+          <span class="paper-group-tag">${esc(p.group)}</span>
         </div>
-        <h3 class="paper-title">${p.label}</h3>
-        <p class="paper-summary">${p.summary}</p>
+        <h3 class="paper-title">${esc(p.label)}</h3>
+        <p class="paper-summary">${esc(p.summary)}</p>
         <div class="paper-links">
-          <a class="btn-link primary" href="${p.pdf}">PDF Manuscript</a>
-          <a class="btn-link" href="${p.source}">LaTeX Source (.tex)</a>
+          <a class="btn-link primary" href="${esc(p.pdf)}" aria-label="PDF Manuscript: ${esc(p.label)}">PDF Manuscript</a>
+          <a class="btn-link" href="${esc(p.source)}" aria-label="LaTeX Source (.tex): ${esc(p.label)}">LaTeX Source (.tex)</a>
         </div>
       </article>
     `
@@ -627,18 +769,28 @@ function renderCatalogExplorer(papers) {
 
   for (const btn of groupButtons) {
     btn.addEventListener('click', () => {
-      for (const b of groupButtons) b.classList.remove('active');
-      btn.classList.add('active');
+      setActive(groupButtons, btn);
       activeGroup = btn.getAttribute('data-group-filter') || 'ALL';
       update();
     });
   }
 
   searchInput?.addEventListener('input', e => {
-    query = (e.target.value || '').trim().toLowerCase();
+    query = e.target.value || '';
     update();
   });
 
+  grid.addEventListener('click', e => {
+    if (!e.target.closest('[data-reset]')) return;
+    activeGroup = 'ALL';
+    query = '';
+    if (searchInput) searchInput.value = '';
+    setActive(groupButtons, groupButtons.find(b => b.dataset.groupFilter === 'ALL'));
+    update();
+    searchInput?.focus();
+  });
+
+  query = searchInput?.value || '';
   update();
 }
 
@@ -649,13 +801,13 @@ function renderTimeline(events) {
     .map(
       ev => `
     <article class="timeline-step">
-      <div class="timeline-period">${ev.date} · ${ev.phase}</div>
-      <h3 class="timeline-title">${ev.title}</h3>
-      <p class="timeline-summary">${ev.detail}</p>
+      <div class="timeline-period">${esc(ev.date)} · ${esc(ev.phase)}</div>
+      <h3 class="timeline-title">${esc(ev.title)}</h3>
+      <p class="timeline-summary">${esc(ev.detail)}</p>
       <div class="paper-links">
-        ${ev.path ? `<a class="btn-link primary" href="${ev.path}">Dated research note</a>` : ''}
-        <a class="btn-link${ev.path ? '' : ' primary'}" href="${ev.pdf}">Primary PDF</a>
-        <a class="btn-link" href="${ev.tex}">LaTeX</a>
+        ${ev.path ? `<a class="btn-link primary" href="${esc(ev.path)}">Dated research note</a>` : ''}
+        <a class="btn-link${ev.path ? '' : ' primary'}" href="${esc(ev.pdf)}" aria-label="Primary PDF: ${esc(ev.title)}">Primary PDF</a>
+        <a class="btn-link" href="${esc(ev.tex)}" aria-label="LaTeX: ${esc(ev.title)}">LaTeX</a>
       </div>
     </article>
   `
@@ -663,9 +815,10 @@ function renderTimeline(events) {
     .join('');
 }
 
-window.addEventListener('DOMContentLoaded', () => {
+if (typeof window !== 'undefined') window.addEventListener('DOMContentLoaded', () => {
   initThemeToggle();
   renderMathIn(document);
+  initReadouts();
   initScenes();
-  initDataExplorers();
+  initDataExplorers().then(keepHashTarget());
 });

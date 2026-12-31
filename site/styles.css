@@ -12,12 +12,12 @@
   --bg-canvas: #0b101d;
   --fg: #141923;
   --fg-muted: #4a5568;
-  --fg-subtle: #697586;
+  --fg-subtle: #5b6678;
   --border: #d8d2c5;
   --border-strong: #b8b09f;
-  --accent: #0f62fe;
-  --accent-soft: rgba(15, 98, 254, 0.10);
-  --cyan: #0891b2;
+  --accent: #0a53d8;
+  --accent-soft: rgba(10, 83, 216, 0.09);
+  --cyan: #0e7490;
   --amber: #b45309;
   --emerald: #047857;
   --rose: #be123c;
@@ -121,12 +121,44 @@ html, body {
   padding: 0;
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
   background-color: var(--bg);
   color: var(--fg);
   font-family: var(--font-sans);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Clip here, not on html/body: a clipped body becomes its own scroll box and breaks the sticky header. */
+main {
+  overflow-x: clip;
+}
+
+main:focus {
+  outline: none;
+}
+
+html[data-theme="light"] { color-scheme: light; }
+html[data-theme="dark"] { color-scheme: dark; }
+
+.skip-link {
+  position: absolute;
+  left: -999rem;
+  z-index: 60;
+  padding: 0.6rem 1rem;
+  background: var(--bg-elevated);
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 img, svg, canvas, video {
@@ -158,12 +190,8 @@ code, pre, .mono {
 
 /* Header & Navigation */
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 50;
   background: var(--bg-elevated);
   border-bottom: 1px solid var(--border);
-  backdrop-filter: blur(10px);
 }
 
 .header-inner {
@@ -171,8 +199,21 @@ code, pre, .mono {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.75rem 0;
+  padding-block: 0.75rem;
   flex-wrap: wrap;
+}
+
+/* The header follows the reader only where it fits on one row; wrapped, it would cover the page. */
+@media (min-width: 1240px) {
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  html {
+    scroll-padding-top: 3rem;
+  }
 }
 
 .brand {
@@ -362,7 +403,8 @@ code, pre, .mono {
   border-top: 3px solid var(--emerald);
 }
 
-.scope-panel h3 {
+.scope-panel h3,
+.scope-title {
   margin: 0 0 0.65rem;
   font-size: 0.98rem;
   display: flex;
@@ -471,7 +513,7 @@ code, pre, .mono {
 
 @media (max-width: 920px) {
   .scene-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -485,7 +527,10 @@ code, pre, .mono {
   justify-content: center;
 }
 
+/* Out of flow, so the drawing buffer's size can never stretch the card (rotating a phone did). */
 .scene-viewport canvas {
+  position: absolute;
+  inset: 0;
   width: 100% !important;
   height: 100% !important;
   display: block;
@@ -704,6 +749,58 @@ code, pre, .mono {
   padding: 0.42rem 0.75rem;
   font-size: 0.85rem;
   min-width: min(100%, 240px);
+}
+
+.list-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 1.25rem;
+  color: var(--fg-muted);
+  background: var(--bg-elevated);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.list-note a,
+.corrections-list a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.corrections-list {
+  padding-left: 1.15rem;
+  max-width: 80ch;
+}
+
+.corrections-list li + li {
+  margin-top: 0.6rem;
+}
+
+/* Finger-sized targets, and 16px inputs so iOS does not zoom the page on focus. */
+@media (pointer: coarse) {
+  .site-nav a,
+  .theme-btn,
+  .filter-pill,
+  .btn-link {
+    min-height: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .search-input {
+    min-height: 2.75rem;
+    font-size: 1rem;
+  }
+
+  .control-row input[type="range"] {
+    min-height: 2.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+  }
 }
 
 /* Claims & Elimination Ledger Cards */

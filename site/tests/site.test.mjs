@@ -52,6 +52,10 @@ test('data is escaped before it becomes HTML', () => {
   assert.equal(app.esc('a < b & "c" <img>'), 'a &lt; b &amp; &quot;c&quot; &lt;img&gt;');
 });
 
+// Accepts any 2D drawing call, so chart code runs without a real canvas.
+const ctx2d = new Proxy({}, { get: (t, k) => k in t ? t[k] : (k === 'createImageData' || k === 'getImageData')
+    ? (w, h) => ({ data: new Uint8ClampedArray(4 * w * h), width: w, height: h }) : k === 'measureText' ? () => ({ width: 1 }) : () => ({ addColorStop() {} }), set: (t, k, v) => { t[k] = v; return true; } });
+
 let run = 0;
 async function openHome({ hash = '', failing = [], storage = {} } = {}) {
   const window = new dom.Window({ url: `https://example.test/${hash}`, settings: { disableJavaScriptFileLoading: true, disableCSSFileLoading: true } });
@@ -194,8 +198,6 @@ test('q-plane simulator: runs on the vendored three.js, and without WebGL keeps 
   const window = new dom.Window({ url: 'https://example.test/visualizations/q.html', settings: { disableJavaScriptFileLoading: true } });
   const { document } = window;
   document.write(html.replace(/<script[\s\S]*?<\/script>/g, ''));
-  const ctx2d = new Proxy({}, { get: (t, k) => k in t ? t[k] : (k === 'createImageData' || k === 'getImageData')
-    ? (w, h) => ({ data: new Uint8ClampedArray(4 * w * h), width: w, height: h }) : k === 'measureText' ? () => ({ width: 1 }) : () => ({ addColorStop() {} }), set: (t, k, v) => { t[k] = v; return true; } });
   window.HTMLCanvasElement.prototype.getContext = type => (type === '2d' ? ctx2d : null);
   const frames = [];
   Object.assign(globalThis, { window, document, requestAnimationFrame: f => frames.push(f), self: window });
@@ -228,4 +230,41 @@ test('q-plane simulator: runs on the vendored three.js, and without WebGL keeps 
   }
   for (const input of document.querySelectorAll('input[type="range"], select')) assert.ok(input.labels.length || document.querySelector(`label[for="${input.id}"]`), `${input.id} has no label`);
   hooks.deregister();
+});
+
+test('framing simulator: every control updates its readout', { skip }, async () => {
+  const html = await readFile(join(built, 'visualizations/mobius_screw_framing_transformer.html'), 'utf8');
+  const window = new dom.Window({ url: 'https://example.test/visualizations/m.html', settings: { disableJavaScriptFileLoading: true } });
+  const { document } = window;
+  document.write(html.replace(/<script[\s\S]*?<\/script>/g, ''));
+  window.HTMLCanvasElement.prototype.getContext = () => ctx2d;
+  const frames = [];
+  Object.assign(globalThis, { window, document, getComputedStyle: el => window.getComputedStyle(el), devicePixelRatio: 1,
+    MutationObserver: window.MutationObserver, matchMedia: q => window.matchMedia(q), requestAnimationFrame: f => frames.push(f) });
+  for (const [, code] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new Function(code)();
+  const step = () => { for (const f of frames.splice(0)) f(performance.now()); };
+  const text = id => document.getElementById(id).textContent;
+  const set = (id, value) => {
+    const input = document.getElementById(id);
+    input.value = value;
+    input.dispatchEvent(new window.Event('input', { bubbles: true }));
+    step();
+  };
+  assert.equal(text('r-sl'), '−2.000000');
+  const twist = text('r-tw');
+  set('s-cwf', '0.6');
+  assert.notEqual(text('r-tw'), twist);
+  assert.match(text('r-sl'), /^−(2\.0000|1\.9999)/);
+  const throat = document.getElementById('t-throat');
+  throat.click(); step();
+  assert.equal(throat.getAttribute('aria-pressed'), 'true');
+  assert.equal(text('v-tube'), '0.970');
+  set('s-tube', '0.3'); // moving the slider away has to release the button
+  assert.equal(throat.getAttribute('aria-pressed'), 'false');
+  for (const id of ['t-frame', 't-spin']) {
+    const b = document.getElementById(id);
+    const was = b.getAttribute('aria-pressed');
+    b.click();
+    assert.notEqual(b.getAttribute('aria-pressed'), was);
+  }
 });

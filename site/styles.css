@@ -130,6 +130,7 @@ html, body {
 
 /* Clip here, not on html/body: a clipped body becomes its own scroll box. */
 main {
+  overflow-x: hidden; /* Safari before 16 has no clip */
   overflow-x: clip;
 }
 
